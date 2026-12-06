@@ -1,0 +1,1625 @@
+import { DarsDefinition } from '../types/elkpd';
+
+export const DARS_3: DarsDefinition = {
+  darsNumber: 3,
+  titleAr: 'الأَدَوَاتُ الْمَدْرَسِيَّةُ',
+  titleId: 'Al-Adawat Al-Madrasiyyah (Peralatan Sekolah)',
+  subtitle: 'Nama peralatan belajar, warna-warna (أَلْوَانٌ), dan kalimat kepemilikan.',
+  imageUrl: '/src/assets/images/dars3_adawat_1795087183478.jpg',
+  mahfudzat: {
+    ar: 'خَيْرُ جَلِيسٍ فِي الزَّمَانِ كِتَابٌ',
+    id: 'Sebaik-baik teman duduk di setiap zaman adalah buku.',
+    moral:
+      'Buku dan alat tulis bukan sekadar perlengkapan sekolah, melainkan sahabat setia penambah ilmu dan wawasan sepanjang masa.',
+  },
+  tiers: {
+    LOW: {
+      objectivesPerMaharah: {
+        istima:
+          'Siswa mampu menyimak 5 audio peralatan sekolah tanpa teks dan memilih jawaban berbahasa Arab murni (أ، ب، ج).',
+        kalam:
+          'Siswa mampu melakukan 1 percakapan interaktif sederhana (4 giliran) bersama AI mengenai perlengkapan belajar di dalam tas.',
+        qiraah:
+          'Siswa mampu membaca 1 teks peralatan sekolah satu paragraf tanpa audio, lalu menjawab 5 soal pilihan ganda dan 3 soal mencocokkan gambar dengan mufradat.',
+        kitabah:
+          'Siswa mampu melengkapi 1 kata rumpang dan menulis 1–2 kalimat sederhana tentang alat tulis dengan bantuan kosakata.',
+      },
+      materiTitle: 'Materi Dasar Peralatan Sekolah (الأَدَوَاتُ وَالأَلْوَانُ)',
+      materiSummary:
+        'Pada tingkat dasar, kita mengenal peralatan belajar di dalam tas (كِتَابٌ، قَلَمٌ، كُرَّاسَةٌ، مِسْطَرَةٌ، حَقِيبَةٌ) serta cara menyatakan kepemilikan dengan kata عِنْدِي dan فِي حَقِيبَتِي.',
+      grammar: {
+        title: 'Kaidah Inti: Kata Kepemilikan عِنْدِي & Keselarasan Warna Dasar',
+        explanation:
+          'Gunakan عِنْدِي (saya mempunyai) diikuti nama benda. Untuk benda mudzakkar gunakan warna mudzakkar (أَحْمَرُ، أَزْرَقُ، أَسْوَدُ), sedangkan untuk benda muannats gunakan warna muannats (حَمْرَاءُ، زَرْقَاءُ، سَوْدَاءُ).',
+        examples: [
+          { ar: 'عِنْدِي قَلَمٌ أَزْرَقُ وَكِتَابٌ جَدِيدٌ.', id: 'Saya punya pulpen biru dan buku baru.' },
+          { ar: 'فِي حَقِيبَتِي كُرَّاسَةٌ جَمِيلَةٌ وَمِسْطَرَةٌ طَوِيلَةٌ.', id: 'Di dalam tasku ada buku tulis yang bagus dan penggaris panjang.' },
+        ],
+      },
+      vocab: [
+        { ar: 'حَقِيبَةٌ', translit: 'Haqībatun', id: 'Tas sekolah', iconKey: 'bag' },
+        { ar: 'كِتَابٌ', translit: 'Kitābun', id: 'Buku paket / bacaan', iconKey: 'book' },
+        { ar: 'كُرَّاسَةٌ', translit: 'Kurrāsatun', id: 'Buku tulis', iconKey: 'notebook' },
+        { ar: 'قَلَمٌ', translit: 'Qalamun', id: 'Pulpen / pena', iconKey: 'pen' },
+        { ar: 'قَلَمُ الرَّصَاصِ', translit: 'Qalamur-rashāsh', id: 'Pensil', iconKey: 'pencil' },
+        { ar: 'مِسْطَرَةٌ', translit: 'Mistharatun', id: 'Penggaris', iconKey: 'ruler' },
+        { ar: 'مِمْحَاةٌ', translit: 'Mimhātun', id: 'Penghapus', iconKey: 'eraser' },
+        { ar: 'مِقْلَمَةٌ', translit: 'Miqlamatun', id: 'Kotak pensil', iconKey: 'box' },
+      ],
+      istima: {
+        objectiveAr: 'أَنْ يَسْتَمِعَ الطَّالِبُ إِلَى الأَدَوَاتِ الْمَدْرَسِيَّةِ وَيَخْتَارَ الْإِجَابَةَ الْعَرَبِيَّةَ الصَّحِيحَةَ.',
+        objectiveId:
+          'Siswa mampu menyimak 5 audio peralatan sekolah secara penuh tanpa teks, lalu memilih jawaban berbahasa Arab yang tepat.',
+        instruction:
+          'Dengarkan audio dengan saksama pada setiap nomor (tanpa teks), lalu pilih jawaban أ، ب، atau ج yang sesuai.',
+        questions: [
+          {
+            id: 'd3_l_i1',
+            number: 1,
+            audioTextAr: 'عِنْدِي حَقِيبَةٌ جَدِيدَةٌ. مَاذَا عِنْدَ الْمُتَكَلِّمِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'سَاعَةٌ كَبِيرَةٌ', iconKey: 'clock' },
+              { id: 'b', textAr: 'حَقِيبَةٌ جَدِيدَةٌ', iconKey: 'bag' },
+              { id: 'c', textAr: 'مِسْطَرَةٌ طَوِيلَةٌ', iconKey: 'ruler' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Audio menyebutkan عِنْدِي حَقِيبَةٌ جَدِيدَةٌ (tas baru).',
+          },
+          {
+            id: 'd3_l_i2',
+            number: 2,
+            audioTextAr: 'فِي مِقْلَمَتِي قَلَمٌ أَزْرَقُ. مَاذَا فِي مِقْلَمَةِ الْمُتَكَلِّمِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'قَلَمٌ أَحْمَرُ', iconKey: 'pencil' },
+              { id: 'b', textAr: 'مِمْحَاةٌ بَيْضَاءُ', iconKey: 'eraser' },
+              { id: 'c', textAr: 'قَلَمٌ أَزْرَقُ', iconKey: 'pen' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Audio menyebutkan قَلَمٌ أَزْرَقُ (pulpen biru).',
+          },
+          {
+            id: 'd3_l_i3',
+            number: 3,
+            audioTextAr: 'هَذَا كِتَابُ اللُّغَةِ الْعَرَبِيَّةِ. مَاذَا سَمِعْتَ فِي الصَّوْتِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'كِتَابُ اللُّغَةِ الْعَرَبِيَّةِ', iconKey: 'book' },
+              { id: 'b', textAr: 'كُرَّاسَةُ الرَّسْمِ', iconKey: 'notebook' },
+              { id: 'c', textAr: 'مِقْلَمَةٌ جَمِيلَةٌ', iconKey: 'box' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Audio menyebut هَذَا كِتَابُ اللُّغَةِ الْعَرَبِيَّةِ (buku Bahasa Arab).',
+          },
+          {
+            id: 'd3_l_i4',
+            number: 4,
+            audioTextAr: 'عِنْدَ فَاطِمَةَ مِسْطَرَةٌ طَوِيلَةٌ. مَاذَا عِنْدَ فَاطِمَةَ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'حَقِيبَةٌ سَوْدَاءُ', iconKey: 'bag' },
+              { id: 'b', textAr: 'مِسْطَرَةٌ طَوِيلَةٌ', iconKey: 'ruler' },
+              { id: 'c', textAr: 'مِقَصٌّ صَغِيرٌ', iconKey: 'scissors' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Fatimah memiliki penggaris panjang (مِسْطَرَةٌ طَوِيلَةٌ).',
+          },
+          {
+            id: 'd3_l_i5',
+            number: 5,
+            audioTextAr: 'فَوْقَ الْمَكْتَبِ مِمْحَاةٌ بَيْضَاءُ. مَاذَا فَوْقَ الْمَكْتَبِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'كِتَابٌ أَخْضَرُ', iconKey: 'book' },
+              { id: 'b', textAr: 'قَلَمُ الرَّصَاصِ', iconKey: 'pencil' },
+              { id: 'c', textAr: 'مِمْحَاةٌ بَيْضَاءُ', iconKey: 'eraser' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Di atas meja terdapat penghapus putih (مِمْحَاةٌ بَيْضَاءُ).',
+          },
+        ],
+      },
+      kalam: {
+        objectiveAr: 'أَنْ يُجْرِيَ الطَّالِبُ مُحَادَثَةً تَفَاعُلِيَّةً بَسِيطَةً عَنِ الأَدَوَاتِ الْمَدْرَسِيَّةِ.',
+        objectiveId:
+          'Siswa mampu melakukan 1 percakapan interaktif sederhana (4 giliran) bersama AI mengenai perlengkapan belajar di dalam tas.',
+        instruction:
+          'Putar pertanyaan pembuka dari AI, lalu balas dengan suara bahasa Arab yang jelas selama 4 giliran.',
+        scenarioTitle: 'Percakapan Interaktif Peralatan Sekolah Dasar',
+        themeAr: 'الأَدَوَاتُ الْمَدْرَسِيَّةُ',
+        themeId: 'Peralatan Sekolah Dasar',
+        openingAiPromptAr: 'أَهْلًا! مَاذَا فِي حَقِيبَتِكَ الْيَوْمَ؟ هَلْ عِنْدَكَ قَلَمٌ وَكِتَابٌ؟',
+        openingAiPromptId: 'Halo! Apa saja yang ada di dalam tasmu hari ini? Apakah kamu membawa pulpen dan buku?',
+        topicContextForAi: 'Dars 3 Alat Tulis Sekolah Dasar (LOW): tas, buku, pulpen, buku tulis, penggaris, warna.',
+        helperVocabAr: ['فِي حَقِيبَتِي', 'عِنْدِي', 'كِتَابٌ', 'قَلَمٌ', 'كُرَّاسَةٌ', 'أَزْرَقُ'],
+        samplePhrasesAr: [
+          'فِي حَقِيبَتِي كِتَابٌ وَقَلَمٌ',
+          'عِنْدِي قَلَمٌ أَزْرَقُ',
+          'عِنْدِي كُرَّاسَةٌ جَدِيدَةٌ',
+        ],
+        maxStudentTurns: 4,
+      },
+      qiraah: {
+        objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً قَصِيرَةً عَنِ الأَدَوَاتِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+        objectiveId:
+          'Siswa mampu membaca 1 paragraf tentang peralatan sekolah secara mandiri tanpa audio, menjawab 5 soal pilihan ganda, dan mencocokkan 3 gambar.',
+        instruction:
+          'Bacalah teks satu paragraf berikut secara mandiri, lalu selesaikan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+        passage: {
+          id: 'd3_l_p1',
+          titleAr: 'فِي حَقِيبَتِي أَدَوَاتِي',
+          titleId: 'Di Dalam Tasku Ada Peralatanku',
+          paragraphAr:
+            'عِنْدِي حَقِيبَةٌ زَرْقَاءُ جَمِيلَةٌ أَحْمِلُهَا إِلَى الْمَدْرَسَةِ كُلَّ صَبَاحٍ. فِي حَقِيبَتِي كِتَابُ اللُّغَةِ الْعَرَبِيَّةِ وَكُرَّاسَةٌ جَدِيدَةٌ لِلْكِتَابَةِ. وَفِي مِقْلَمَتِي قَلَمٌ أَسْوَدُ وَمِسْطَرَةٌ طَوِيلَةٌ وَمِمْحَاةٌ بَيْضَاءُ، وَأَنَا أُحِبُّ أَدَوَاتِي الْمَدْرَسِيَّةَ وَأُحَافِظُ عَلَيْهَا.',
+        },
+        mcqQuestions: [
+          {
+            id: 'd3_l_q1',
+            number: 1,
+            questionAr: 'مَا لَوْنُ الْحَقِيبَةِ فِي النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'حَمْرَاءُ' },
+              { id: 'b', textAr: 'زَرْقَاءُ' },
+              { id: 'c', textAr: 'صَفْرَاءُ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Teks menyebutkan حَقِيبَةٌ زَرْقَاءُ (biru).',
+          },
+          {
+            id: 'd3_l_q2',
+            number: 2,
+            questionAr: 'أَيْنَ الْقَلَمُ الأَسْوَدُ وَالْمِسْطَرَةُ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فِي الْمِقْلَمَةِ' },
+              { id: 'b', textAr: 'فِي الْمَسْجِدِ' },
+              { id: 'c', textAr: 'فِي الْمَقْصَفِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Pulpen hitam dan penggaris berada di dalam kotak pensil (فِي مِقْلَمَتِي).',
+          },
+          {
+            id: 'd3_l_q3',
+            number: 3,
+            questionAr: 'مَا لَوْنُ الْمِمْحَاةِ فِي النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'سَوْدَاءُ' },
+              { id: 'b', textAr: 'خَضْرَاءُ' },
+              { id: 'c', textAr: 'بَيْضَاءُ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Penghapusnya berwarna putih (وَمِمْحَاةٌ بَيْضَاءُ).',
+          },
+          {
+            id: 'd3_l_q4',
+            number: 4,
+            questionAr: 'مَاذَا فِي حَقِيبَةِ الطَّالِبِ لِلْكِتَابَةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'كُرَّاسَةٌ جَدِيدَةٌ' },
+              { id: 'b', textAr: 'سَاعَةٌ جِدَارِيَّةٌ' },
+              { id: 'c', textAr: 'سَبُّورَةٌ كَبِيرَةٌ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Di dalam tas terdapat buku tulis baru untuk menulis (كُرَّاسَةٌ جَدِيدَةٌ لِلْكِتَابَةِ).',
+          },
+          {
+            id: 'd3_l_q5',
+            number: 5,
+            questionAr: 'مَا مَعْنَى كَلِمَةِ «جَدِيدَةٌ»؟',
+            optionsAr: [
+              { id: 'a', textAr: 'قَدِيمَةٌ' },
+              { id: 'b', textAr: 'حَدِيثَةٌ' },
+              { id: 'c', textAr: 'مَكْسُورَةٌ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'جَدِيدَةٌ berarti baru (حَدِيثَةٌ).',
+          },
+        ],
+        imageMatchQuestions: [
+          {
+            id: 'd3_l_img1',
+            number: 1,
+            imageKey: 'backpack',
+            optionsAr: [
+              { id: 'a', textAr: 'مِقْلَمَةٌ' },
+              { id: 'b', textAr: 'حَقِيبَةٌ' },
+              { id: 'c', textAr: 'كُرَّاسَةٌ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Gambar menunjukkan tas ransel sekolah (حَقِيبَةٌ).',
+          },
+          {
+            id: 'd3_l_img2',
+            number: 2,
+            imageKey: 'fountain_pen',
+            optionsAr: [
+              { id: 'a', textAr: 'قَلَمٌ' },
+              { id: 'b', textAr: 'مِسْطَرَةٌ' },
+              { id: 'c', textAr: 'مِمْحَاةٌ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Gambar menunjukkan pena/pulpen untuk menulis (قَلَمٌ).',
+          },
+          {
+            id: 'd3_l_img3',
+            number: 3,
+            imageKey: 'ruler',
+            optionsAr: [
+              { id: 'a', textAr: 'كِتَابٌ' },
+              { id: 'b', textAr: 'مَبْرَاةٌ' },
+              { id: 'c', textAr: 'مِسْطَرَةٌ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Gambar menunjukkan penggaris berskala ukuran (مِسْطَرَةٌ).',
+          },
+        ],
+      },
+      kitabah: {
+        objectiveAr: 'أَنْ يَكْمِلَ الطَّالِبُ الْكَلِمَةَ النَّاقِصَةَ وَيَكْتُبَ جُمْلَةً بَسِيطَةً عَنِ الأَدَوَاتِ.',
+        objectiveId: 'Siswa mampu mengisi 1 kata rumpang dan menulis kalimat sederhana tentang alat tulis.',
+        instruction: 'Perhatikan rumpang dan gambar alat tulis, lalu ketikkan jawabanmu memakai papan ketik Arab.',
+        tasks: [
+          {
+            id: 'd3_l_k1',
+            mode: 'picture-guided',
+            instruction: 'Lengkapi 1 kata rumpang yang menyebutkan nama alat tulis berwarna biru.',
+            imageUrl: '/src/assets/images/dars3_adawat_1795087183478.jpg',
+            imageCaption: 'Buku, pulpen, dan perlengkapan sekolah',
+            blankPrompt: {
+              beforeAr: 'عِنْدِي كِتَابٌ وَ',
+              afterAr: 'أَزْرَقُ.',
+              blankLabel: 'Ketik: قَلَمٌ',
+            },
+            helperVocabAr: ['قَلَمٌ', 'دَفْتَرٌ'],
+            exampleAr: 'قَلَمٌ',
+            expectedAnswersAr: ['قلم', 'عندي كتاب وقلم ازرق'],
+            rubricTopic: 'Melengkapi kata rumpang alat tulis',
+          },
+          {
+            id: 'd3_l_k2',
+            mode: 'picture-guided',
+            instruction: 'Salin atau tulis 1 kalimat pendek tentang isi tas sekolahmu.',
+            imageUrl: '/src/assets/images/dars3_adawat_1795087183478.jpg',
+            imageCaption: 'Isi tas dan kotak pensil siswa',
+            helperVocabAr: ['فِي حَقِيبَتِي', 'كِتَابٌ', 'كُرَّاسَةٌ جَدِيدَةٌ', 'قَلَمٌ'],
+            exampleAr: 'فِي حَقِيبَتِي كُرَّاسَةٌ جَدِيدَةٌ وَقَلَمٌ.',
+            expectedAnswersAr: ['في حقيبتي كراسة جديدة', 'في حقيبتي كتاب', 'في حقيبتي'],
+            minSentencesHint: 'Cukup 1 kalimat sederhana yang jelas.',
+            rubricTopic: 'Menulis 1 kalimat peralatan di tas',
+          },
+        ],
+      },
+      evaluasi: {
+        istimaQuestions: [
+          {
+            id: 'd3_l_ev_i1',
+            number: 1,
+            audioPromptAr: 'فِي مِقْلَمَتِي قَلَمُ الرَّصَاصِ وَمِمْحَاةٌ. مَاذَا فِي الْمِقْلَمَةِ؟',
+            options: [
+              { id: 'a', textAr: 'سَبُّورَةٌ وَخَرِيطَةٌ' },
+              { id: 'b', textAr: 'قَلَمُ الرَّصَاصِ وَمِمْحَاةٌ' },
+              { id: 'c', textAr: 'مَكْتَبٌ وَكُرْسِيٌّ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Di dalam kotak pensil ada pensil dan penghapus.',
+          },
+          {
+            id: 'd3_l_ev_i2',
+            number: 2,
+            audioPromptAr: 'عِنْدِي كِتَابٌ، لَوْنُهُ أَخْضَرُ. مَا لَوْنُ الْكِتَابِ؟',
+            options: [
+              { id: 'a', textAr: 'أَخْضَرُ' },
+              { id: 'b', textAr: 'أَحْمَرُ' },
+              { id: 'c', textAr: 'أَصْفَرُ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Audio menyebut لَوْنُهُ أَخْضَرُ (hijau).',
+          },
+          {
+            id: 'd3_l_ev_i3',
+            number: 3,
+            audioPromptAr: 'هَذِهِ حَقِيبَةٌ زَرْقَاءُ لِسَلْمَى. مَا لَوْنُ حَقِيبَةِ سَلْمَى؟',
+            options: [
+              { id: 'a', textAr: 'سَوْدَاءُ' },
+              { id: 'b', textAr: 'بَيْضَاءُ' },
+              { id: 'c', textAr: 'زَرْقَاءُ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'حَقِيبَةٌ زَرْقَاءُ berarti tas berwarna biru.',
+          },
+          {
+            id: 'd3_l_ev_i4',
+            number: 4,
+            audioPromptAr: 'فَوْقَ الْمَكْتَبِ مِسْطَرَةٌ قَصِيرَةٌ. مَاذَا فَوْقَ الْمَكْتَبِ؟',
+            options: [
+              { id: 'a', textAr: 'حَقِيبَةٌ كَبِيرَةٌ' },
+              { id: 'b', textAr: 'مِسْطَرَةٌ قَصِيرَةٌ' },
+              { id: 'c', textAr: 'مِقَصٌّ كَبِيرٌ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Di atas meja ada penggaris pendek (مِسْطَرَةٌ قَصِيرَةٌ).',
+          },
+          {
+            id: 'd3_l_ev_i5',
+            number: 5,
+            audioPromptAr: 'يَكْتُبُ أَحْمَدُ فِي الْكُرَّاسَةِ بِالْقَلَمِ الأَسْوَدِ. بِمَاذَا يَكْتُبُ أَحْمَدُ؟',
+            options: [
+              { id: 'a', textAr: 'بِالْقَلَمِ الأَسْوَدِ' },
+              { id: 'b', textAr: 'بِالْمِسْطَرَةِ' },
+              { id: 'c', textAr: 'بِالْمِمْحَاةِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Ahmad menulis dengan pulpen hitam (بِالْقَلَمِ الأَسْوَدِ).',
+          },
+          {
+            id: 'd3_l_ev_i6',
+            number: 6,
+            audioPromptAr: 'عَلَى الْحَائِطِ سَاعَةٌ وَخَرِيطَةُ إِنْدُونِيسِيَا. مَاذَا عَلَى الْحَائِطِ؟',
+            options: [
+              { id: 'a', textAr: 'حَقِيبَةٌ وَقَلَمٌ' },
+              { id: 'b', textAr: 'كِتَابٌ وَمِمْحَاةٌ' },
+              { id: 'c', textAr: 'سَاعَةٌ وَخَرِيطَةٌ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Di dinding ada jam dan peta Indonesia.',
+          },
+          {
+            id: 'd3_l_ev_i7',
+            number: 7,
+            audioPromptAr: 'نَمْسَحُ السَّبُّورَةَ بِالطَّلَّاسَةِ. بِمَاذَا نَمْسَحُ السَّبُّورَةَ؟',
+            options: [
+              { id: 'a', textAr: 'بِالْمِقْلَمَةِ' },
+              { id: 'b', textAr: 'بِالطَّلَّاسَةِ' },
+              { id: 'c', textAr: 'بِالْحَقِيبَةِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'الطَّلَّاسَةُ adalah penghapus papan tulis.',
+          },
+          {
+            id: 'd3_l_ev_i8',
+            number: 8,
+            audioPromptAr: 'أَبْرِي قَلَمَ الرَّصَاصِ بِالْمَبْرَاةِ. مَاذَا نَسْتَعْمِلُ لِبَرْيِ قَلَمِ الرَّصَاصِ؟',
+            options: [
+              { id: 'a', textAr: 'الْمَبْرَاةَ' },
+              { id: 'b', textAr: 'الْمِسْطَرَةَ' },
+              { id: 'c', textAr: 'الْكُرَّاسَةَ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'مَبْرَاةٌ berarti rautan pensil.',
+          },
+          {
+            id: 'd3_l_ev_i9',
+            number: 9,
+            audioPromptAr: 'فِي حَقِيبَةِ زَيْدٍ مُعْجَمٌ عَرَبِيٌّ جَدِيدٌ. مَاذَا فِي حَقِيبَةِ زَيْدٍ؟',
+            options: [
+              { id: 'a', textAr: 'لُعْبَةٌ صَغِيرَةٌ' },
+              { id: 'b', textAr: 'طَعَامٌ كَثِيرٌ' },
+              { id: 'c', textAr: 'مُعْجَمٌ عَرَبِيٌّ جَدِيدٌ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'مُعْجَمٌ berarti kamus.',
+          },
+          {
+            id: 'd3_l_ev_i10',
+            number: 10,
+            audioPromptAr: 'أُرَتِّبُ كُتُبِي وَأَقْلَامِي قَبْلَ النَّوْمِ كُلَّ لَيْلَةٍ. مَتَى يُرَتِّبُ كُتُبَهُ؟',
+            options: [
+              { id: 'a', textAr: 'فِي السَّاحَةِ ظُهْرًا' },
+              { id: 'b', textAr: 'قَبْلَ النَّوْمِ كُلَّ لَيْلَةٍ' },
+              { id: 'c', textAr: 'بَعْدَ الِامْتِحَانِ فَقَطْ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Ia merapikan buku dan pulpennya setiap malam sebelum tidur.',
+          },
+        ],
+        qiraah: {
+          objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً قَصِيرَةً عَنِ الأَدَوَاتِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+          objectiveId: 'Bacalah 1 paragraf evaluasi alat tulis berikut tanpa audio, lalu kerjakan 5 soal pilihan ganda dan 3 soal gambar.',
+          instruction: 'Baca teks dengan cermat, lalu selesaikan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+          passage: {
+            id: 'd3_l_ev_p1',
+            titleAr: 'مِقْلَمَةُ فَاطِمَةَ',
+            titleId: 'Kotak Pensil Fatimah',
+            paragraphAr:
+              'هَذِهِ مِقْلَمَةُ فَاطِمَةَ، هِيَ حَمْرَاءُ وَجَمِيلَةٌ. فِي الْمِقْلَمَةِ قَلَمُ الرَّصَاصِ وَمِمْحَاةٌ بَيْضَاءُ وَمَبْرَاةٌ صَغِيرَةٌ. وَفِي حَقِيبَتِهَا كِتَابٌ أَخْضَرُ وَكُرَّاسَةٌ جَدِيدَةٌ لِدَرْسِ اللُّغَةِ الْعَرَبِيَّةِ، وَفَاطِمَةُ طَالِبَةٌ مُرَتَّبَةٌ تُحَافِظُ عَلَى أَدَوَاتِهَا.',
+          },
+          mcqQuestions: [
+            {
+              id: 'd3_l_ev_q1',
+              number: 1,
+              questionAr: 'مَا لَوْنُ مِقْلَمَةِ فَاطِمَةَ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'زَرْقَاءُ' },
+                { id: 'b', textAr: 'صَفْرَاءُ' },
+                { id: 'c', textAr: 'حَمْرَاءُ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Kotak pensil Fatimah berwarna merah (حَمْرَاءُ).',
+            },
+            {
+              id: 'd3_l_ev_q2',
+              number: 2,
+              questionAr: 'أَيْنَ الْكِتَابُ الأَخْضَرُ وَالْكُرَّاسَةُ الْجَدِيدَةُ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'فِي حَقِيبَتِهَا' },
+                { id: 'b', textAr: 'تَحْتَ الْمَقْعَدِ' },
+                { id: 'c', textAr: 'فِي الْمَلْعَبِ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Buku hijau dan buku tulis baru berada di dalam tasnya (فِي حَقِيبَتِهَا).',
+            },
+            {
+              id: 'd3_l_ev_q3',
+              number: 3,
+              questionAr: 'مَاذَا يُوجَدُ دَاخِلَ مِقْلَمَةِ فَاطِمَةَ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'خَرِيطَةٌ وَسَاعَةٌ' },
+                { id: 'b', textAr: 'قَلَمُ الرَّصَاصِ وَمِمْحَاةٌ وَمَبْرَاةٌ' },
+                { id: 'c', textAr: 'سَبُّورَةٌ وَطَلَّاسَةٌ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Di dalam kotak pensil ada pensil, penghapus putih, dan rautan kecil.',
+            },
+            {
+              id: 'd3_l_ev_q4',
+              number: 4,
+              questionAr: 'مَا لَوْنُ الْكِتَابِ فِي حَقِيبَةِ فَاطِمَةَ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'أَخْضَرُ' },
+                { id: 'b', textAr: 'أَسْوَدُ' },
+                { id: 'c', textAr: 'أَحْمَرُ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Buku paketnya berwarna hijau (كِتَابٌ أَخْضَرُ).',
+            },
+            {
+              id: 'd3_l_ev_q5',
+              number: 5,
+              questionAr: 'مَا مَعْنَى كَلِمَةِ «مُرَتَّبَةٌ» فِي النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'مُتَأَخِّرَةٌ' },
+                { id: 'b', textAr: 'نَائِمَةٌ' },
+                { id: 'c', textAr: 'مُنَظَّمَةٌ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'مُرَتَّبَةٌ bermakna rapi dan teratur (مُنَظَّمَةٌ).',
+            },
+          ],
+          imageMatchQuestions: [
+            {
+              id: 'd3_l_ev_img1',
+              number: 1,
+              imageKey: 'pencil_case',
+              optionsAr: [
+                { id: 'a', textAr: 'مِقْلَمَةٌ' },
+                { id: 'b', textAr: 'سَبُّورَةٌ' },
+                { id: 'c', textAr: 'خَرِيطَةٌ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Gambar menunjukkan kotak pensil dengan ritsleting (مِقْلَمَةٌ).',
+            },
+            {
+              id: 'd3_l_ev_img2',
+              number: 2,
+              imageKey: 'pencil',
+              optionsAr: [
+                { id: 'a', textAr: 'مِسْطَرَةٌ' },
+                { id: 'b', textAr: 'قَلَمُ الرَّصَاصِ' },
+                { id: 'c', textAr: 'كِتَابٌ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Gambar menunjukkan pensil kayu runcing (قَلَمُ الرَّصَاصِ).',
+            },
+            {
+              id: 'd3_l_ev_img3',
+              number: 3,
+              imageKey: 'eraser',
+              optionsAr: [
+                { id: 'a', textAr: 'مِقَصٌّ' },
+                { id: 'b', textAr: 'حَقِيبَةٌ' },
+                { id: 'c', textAr: 'مِمْحَاةٌ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Gambar menunjukkan penghapus pensil (مِمْحَاةٌ).',
+            },
+          ],
+        },
+        kalam: {
+          titleAr: 'الْمُحَادَثَةُ التَّفَاعُلِيَّةُ (التَّقْيِيمُ)',
+          titleId: 'Evaluasi Percakapan Interaktif AI (4 Putaran)',
+          themeAr: 'الأَدَوَاتُ الْمَدْرَسِيَّةُ',
+          themeId: 'Evaluasi Peralatan Sekolah Dasar',
+          instruction: 'Jawab 4 pertanyaan AI secara lisan tentang peralatan belajar yang kamu bawa.',
+          openingAiPromptAr: 'أَهْلًا! مَاذَا عِنْدَكَ فِي مِقْلَمَتِكَ وَحَقِيبَتِكَ؟',
+          openingAiPromptId: 'Halo! Apa saja yang ada di dalam kotak pensil dan tasmu?',
+          topicContextForAi: 'Evaluasi Dars 3 Alat Tulis Sekolah Dasar (LOW).',
+          helperVocabAr: ['عِنْدِي', 'فِي حَقِيبَتِي', 'قَلَمٌ', 'كِتَابٌ', 'أَزْرَقُ'],
+          samplePhrasesAr: ['عِنْدِي كِتَابٌ وَقَلَمٌ أَزْرَقُ', 'فِي حَقِيبَتِي كُرَّاسَةٌ'],
+          maxTurns: 4,
+        },
+        kitabahTasks: [
+          {
+            id: 'd3_l_ev_kit1',
+            mode: 'picture-guided',
+            instruction: 'Isi 1 kata yang hilang untuk melengkapi kalimat tentang isi kotak pensil.',
+            blankPrompt: {
+              beforeAr: 'فِي مِقْلَمَتِي قَلَمٌ وَ',
+              afterAr: 'بَيْضَاءُ.',
+              blankLabel: 'Ketik: مِمْحَاةٌ',
+            },
+            helperVocabAr: ['مِمْحَاةٌ', 'مِسْطَرَةٌ'],
+            exampleAr: 'مِمْحَاةٌ',
+            expectedAnswersAr: ['ممحاة', 'مسطرة', 'في مقلمتي قلم وممحاة بيضاء'],
+            rubricTopic: 'Melengkapi kalimat isi kotak pensil',
+          },
+          {
+            id: 'd3_l_ev_kit2',
+            mode: 'picture-guided',
+            instruction: 'Tuliskan 1 kalimat pendek tentang buku atau alat tulis yang kamu miliki.',
+            helperVocabAr: ['عِنْدِي', 'حَقِيبَةٌ', 'كِتَابٌ', 'أَزْرَقُ'],
+            exampleAr: 'عِنْدِي كِتَابٌ جَدِيدٌ وَقَلَمٌ أَزْرَقُ.',
+            minSentencesHint: 'Cukup 1 kalimat sederhana.',
+            rubricTopic: 'Menulis 1 kalimat alat tulis',
+          },
+        ],
+      },
+    },
+
+    MIDDLE: {
+      objectivesPerMaharah: {
+        istima:
+          'Siswa mampu menyimak 5 audio tentang ciri peralatan kelas, warna mudzakkar/muannats, dan letaknya tanpa teks lalu memilih jawaban berbahasa Arab murni (أ، ب، ج).',
+        kalam:
+          'Siswa mampu melakukan 1 percakapan interaktif 4 giliran bersama AI mengenai peralatan belajar dan warnanya.',
+        qiraah:
+          'Siswa mampu membaca 1 teks menengah satu paragraf tanpa audio, menjawab 5 soal pilihan ganda, dan mencocokkan 3 gambar dengan kosakata alat sekolah.',
+        kitabah:
+          'Siswa mampu menulis 2–3 kalimat kontekstual mengenai peralatan belajar beserta warna dan pemiliknya.',
+      },
+      materiTitle: 'Materi Menengah Peralatan Sekolah (الإِضَافَةُ وَالأَلْوَانُ)',
+      materiSummary:
+        'Kita memperluas kosakata perlengkapan kelas (مِمْحَاةٌ، مَبْرَاةٌ، طَلَّاسَةٌ، فِرْجَارٌ، خَرِيطَةٌ) serta melatih ketepatan kesesuaian warna dan struktur kepemilikan (لِي، عِنْدَهُ، عِنْدَهَا).',
+      grammar: {
+        title: 'Kaidah Inti: Kata Kepemilikan Bersambung (-ي، -كَ، -هُ، -هَا) & Warna',
+        explanation:
+          'Akhiran ـي (milikku), ـكَ (milikmu lk), ـهُ (miliknya lk), ـهَا (miliknya pr) dirangkai ke kata benda: كِتَابُكَ (bukumu), حَقِيبَتُهَا (tasnya pr). Warna menyesuaikan mudzakkar/muannats bendanya.',
+        examples: [
+          { ar: 'مِقْلَمَتُهَا حَمْرَاءُ وَقَلَمُهَا أَسْوَدُ.', id: 'Kotak pensilnya (pr) berwarna merah dan pulpennya hitam.' },
+          { ar: 'فِي فَصْلِنَا سَبُّورَةٌ بَيْضَاءُ وَخَرِيطَةٌ مُلَوَّنَةٌ.', id: 'Di kelas kami terdapat papan tulis putih dan peta berwarna.' },
+        ],
+      },
+      vocab: [
+        { ar: 'مَبْرَاةٌ', translit: 'Mabrātun', id: 'Rautan pensil', iconKey: 'scissors' },
+        { ar: 'طَلَّاسَةٌ', translit: 'Thallāsatun', id: 'Penghapus papan tulis', iconKey: 'eraser' },
+        { ar: 'سَبُّورَةٌ', translit: 'Sabbūratun', id: 'Papan tulis', iconKey: 'board' },
+        { ar: 'مُعْجَمٌ', translit: "Mu'jamun", id: 'Kamus', iconKey: 'book' },
+        { ar: 'فِرْجَارٌ', translit: 'Firjārun', id: 'Jangka (matematika)', iconKey: 'compass' },
+        { ar: 'مِقَصٌّ', translit: 'Miqashshun', id: 'Gunting', iconKey: 'scissors' },
+        { ar: 'مُلَوَّنٌ / مُلَوَّنَةٌ', translit: 'Mulawwanun / Mulawwanatun', id: 'Berwarna-warni', iconKey: 'palette' },
+        { ar: 'بُنِّيٌّ / بُرْتُقَالِيٌّ', translit: 'Bunniyyun / Burtuqāliyyun', id: 'Cokelat / Oranye', iconKey: 'droplet' },
+      ],
+      istima: {
+        objectiveAr: 'أَنْ يَسْتَمِعَ الطَّالِبُ إِلَى وَصْفِ الأَدَوَاتِ وَأَلْوَانِهَا وَيُجِيبَ بِالْعَرَبِيَّةِ.',
+        objectiveId: 'Siswa mampu menangkap informasi detail tentang alat tulis, warna, dan fungsinya dari 5 audio berbahasa Arab murni tanpa teks.',
+        instruction:
+          'Putar audio pada setiap nomor (tanpa teks), simak pertanyaannya, lalu pilih jawaban أ، ب، atau ج yang tepat.',
+        questions: [
+          {
+            id: 'd3_m_i1',
+            number: 1,
+            audioTextAr: 'اشْتَرَتْ زَيْنَبُ حَقِيبَةً بُنِّيَّةً وَكُرَّاسَةً صَفْرَاءَ مِنَ الْمَكْتَبَةِ. مَاذَا اشْتَرَتْ زَيْنَبُ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'حَقِيبَةً حَمْرَاءَ وَقَلَمًا أَسْوَدَ' },
+              { id: 'b', textAr: 'حَقِيبَةً بُنِّيَّةً وَكُرَّاسَةً صَفْرَاءَ' },
+              { id: 'c', textAr: 'مِسْطَرَةً خَضْرَاءَ وَمَبْرَاةً بَيْضَاءَ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Zainab membeli tas cokelat dan buku tulis kuning.',
+          },
+          {
+            id: 'd3_m_i2',
+            number: 2,
+            audioTextAr: 'الطَّلَّاسَةُ فَوْقَ مَكْتَبِ الْمُدَرِّسِ جَانِبَ أَقْلَامِ السَّبُّورَةِ. أَيْنَ الطَّلَّاسَةُ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فَوْقَ مَكْتَبِ الْمُدَرِّسِ' },
+              { id: 'b', textAr: 'تَحْتَ سَبُّورَةِ الْفَصْلِ' },
+              { id: 'c', textAr: 'دَاخِلَ حَقِيبَةِ الطَّالِبِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Penghapus papan tulis berada di atas meja guru.',
+          },
+          {
+            id: 'd3_m_i3',
+            number: 3,
+            audioTextAr: 'يَسْتَعْمِلُ الطُّلَّابُ الْمِسْطَرَةَ وَالْفِرْجَارَ فِي دَرْسِ الرِّيَاضِيَّاتِ. فِي أَيِّ دَرْسٍ يُسْتَعْمَلُ الْفِرْجَارُ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فِي دَرْسِ التَّارِيخِ' },
+              { id: 'b', textAr: 'فِي دَرْسِ اللُّغَةِ الْعَرَبِيَّةِ' },
+              { id: 'c', textAr: 'فِي دَرْسِ الرِّيَاضِيَّاتِ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Penggaris dan jangka digunakan dalam pelajaran Matematika.',
+          },
+          {
+            id: 'd3_m_i4',
+            number: 4,
+            audioTextAr: 'عِنْدَ خَالِدٍ مُعْجَمٌ عَرَبِيٌّ إِنْدُونِيسِيٌّ يَحْمِلُهُ دَائِمًا إِلَى الْمَدْرَسَةِ. مَاذَا يَحْمِلُ خَالِدٌ دَائِمًا؟',
+            optionsAr: [
+              { id: 'a', textAr: 'مِقَصٌّ لِقَصِّ الأَوْرَاقِ' },
+              { id: 'b', textAr: 'مُعْجَمٌ عَرَبِيٌّ إِنْدُونِيسِيٌّ' },
+              { id: 'c', textAr: 'صُنْدُوقُ الأَلْوَانِ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Khalid selalu membawa kamus Arab-Indonesia.',
+          },
+          {
+            id: 'd3_m_i5',
+            number: 5,
+            audioTextAr: 'فِي مِقْلَمَتِي الْجَدِيدَةِ ثَلَاثَةُ أَقْلَامٍ حَمْرَاءَ وَزَرْقَاءَ وَسَوْدَاءَ. مَاذَا يُوجَدُ فِي الْمِقْلَمَةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'ثَلَاثَةُ أَقْلَامٍ بِأَلْوَانٍ مُخْتَلِفَةٍ' },
+              { id: 'b', textAr: 'قَلَمٌ وَاحِدٌ مَكْسُورٌ' },
+              { id: 'c', textAr: 'مِسْطَرَتَانِ طَوِيلَتَانِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Di dalamnya ada tiga pulpen dengan warna berbeda.',
+          },
+        ],
+      },
+      kalam: {
+        objectiveAr: 'أَنْ يَتَحَاوَرَ الطَّالِبُ مَعَ الْمُسَاعِدِ الذَّكِيِّ حَوْلَ الأَدَوَاتِ الْمَدْرَسِيَّةِ وَأَلْوَانِهَا.',
+        objectiveId:
+          'Siswa mampu melakukan 1 percakapan interaktif 4 giliran bersama AI mengenai peralatan belajar, warna, dan kegunaannya.',
+        instruction:
+          'Dengarkan pertanyaan AI lalu balas dengan kalimat Arab yang menyebutkan benda, kepemilikan, dan warnanya selama 4 giliran.',
+        scenarioTitle: 'Percakapan Interaktif Peralatan Sekolah Menengah',
+        themeAr: 'الأَدَوَاتُ وَالأَلْوَانُ',
+        themeId: 'Peralatan Belajar & Warna',
+        openingAiPromptAr: 'أَهْلًا! مَا لَوْنُ حَقِيبَتِكَ، وَمَا الأَدَوَاتُ الَّتِي تَسْتَعْمِلُهَا فِي الْفَصْلِ؟',
+        openingAiPromptId: 'Halo! Apa warna tasmu, dan peralatan apa saja yang kamu gunakan di kelas?',
+        topicContextForAi: 'Dars 3 Alat Tulis & Warna Menengah (MIDDLE): kepemilikan, warna mudzakkar/muannats, fungsi alat.',
+        helperVocabAr: ['حَقِيبَتِي', 'قَلَمُهُ', 'مُعْجَمٌ', 'حَمْرَاءُ', 'بُنِّيٌّ', 'أَسْتَعْمِلُ'],
+        samplePhrasesAr: [],
+        maxStudentTurns: 4,
+      },
+      qiraah: {
+        objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً مُتَوَسِّطَةً عَنِ الأَدَوَاتِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+        objectiveId:
+          'Siswa mampu membaca 1 paragraf menengah tanpa audio, menjawab 5 soal pilihan ganda, dan mencocokkan 3 gambar dengan kosakata peralatan kelas.',
+        instruction: 'Bacalah teks satu paragraf berikut dengan teliti, kemudian selesaikan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+        passage: {
+          id: 'd3_m_p1',
+          titleAr: 'أَدَوَاتُ الْفَصْلِ السَّابِعِ',
+          titleId: 'Peralatan Kelas Tujuh',
+          paragraphAr:
+            'فِي فَصْلِنَا سَبُّورَةٌ بَيْضَاءُ كَبِيرَةٌ وَسَاعَةٌ جِدَارِيَّةٌ وَخَرِيطَةٌ مُلَوَّنَةٌ، وَفَوْقَ مَكْتَبِ الْمُدَرِّسِ طَلَّاسَةٌ وَأَقْلَامُ السَّبُّورَةِ. كُلُّ طَالِبٍ يَحْمِلُ أَدَوَاتِهِ مُرَتَّبَةً فِي حَقِيبَتِهِ؛ فَعِنْدَ نَادِيَةَ مِقْلَمَةٌ حَمْرَاءُ وَمُعْجَمٌ عَرَبِيٌّ جَدِيدٌ، وَعِنْدَ طَارِقٍ فِرْجَارٌ وَمِسْطَرَةٌ طَوِيلَةٌ لِدَرْسِ الرِّيَاضِيَّاتِ.',
+        },
+        mcqQuestions: [
+          {
+            id: 'd3_m_q1',
+            number: 1,
+            questionAr: 'أَيْنَ تَقَعُ الطَّلَّاسَةُ وَأَقْلَامُ السَّبُّورَةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فِي حَقِيبَةِ نَادِيَةَ' },
+              { id: 'b', textAr: 'فَوْقَ مَكْتَبِ الْمُدَرِّسِ' },
+              { id: 'c', textAr: 'عَلَى الْخَرِيطَةِ الْمُلَوَّنَةِ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Penghapus dan spidol papan tulis berada di atas meja guru.',
+          },
+          {
+            id: 'd3_m_q2',
+            number: 2,
+            questionAr: 'مَا لَوْنُ السَّبُّورَةِ فِي الْفَصْلِ السَّابِعِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'بَيْضَاءُ' },
+              { id: 'b', textAr: 'سَوْدَاءُ' },
+              { id: 'c', textAr: 'بُنِّيَّةٌ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Papan tulis di kelas berwarna putih besar (سَبُّورَةٌ بَيْضَاءُ كَبِيرَةٌ).',
+          },
+          {
+            id: 'd3_m_q3',
+            number: 3,
+            questionAr: 'أَكْمِلِ الْجُمْلَةَ حَسَبَ النَّصِّ: عِنْدَ نَادِيَةَ مِقْلَمَةٌ حَمْرَاءُ وَ ....',
+            optionsAr: [
+              { id: 'a', textAr: 'فِرْجَارٌ جَدِيدٌ' },
+              { id: 'b', textAr: 'مِقَصٌّ صَغِيرٌ' },
+              { id: 'c', textAr: 'مُعْجَمٌ عَرَبِيٌّ جَدِيدٌ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Nadia memiliki kotak pensil merah dan kamus Arab baru (وَمُعْجَمٌ عَرَبِيٌّ جَدِيدٌ).',
+          },
+          {
+            id: 'd3_m_q4',
+            number: 4,
+            questionAr: 'لِأَيِّ دَرْسٍ يَحْمِلُ طَارِقٌ الْفِرْجَارَ وَالْمِسْطَرَةَ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'لِدَرْسِ التَّارِيخِ' },
+              { id: 'b', textAr: 'لِدَرْسِ الرِّيَاضِيَّاتِ' },
+              { id: 'c', textAr: 'لِدَرْسِ الرَّسْمِ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Thariq membawa jangka dan penggaris untuk pelajaran Matematika.',
+          },
+          {
+            id: 'd3_m_q5',
+            number: 5,
+            questionAr: 'أَيُّ مَعْلُومَةٍ تُوَافِقُ النَّصَّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فِي الْفَصْلِ سَاعَةٌ جِدَارِيَّةٌ وَخَرِيطَةٌ مُلَوَّنَةٌ' },
+              { id: 'b', textAr: 'نَادِيَةُ تَمْلِكُ حَقِيبَةً خَضْرَاءَ فَقَطْ' },
+              { id: 'c', textAr: 'الطَّلَّاسَةُ مَوْجُودَةٌ فِي الْمَكْتَبَةِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Di kelas terdapat jam dinding dan peta berwarna.',
+          },
+        ],
+        imageMatchQuestions: [
+          {
+            id: 'd3_m_img1',
+            number: 1,
+            imageKey: 'whiteboard',
+            optionsAr: [
+              { id: 'a', textAr: 'مِسْطَرَةٌ' },
+              { id: 'b', textAr: 'سَبُّورَةٌ' },
+              { id: 'c', textAr: 'كُرَّاسَةٌ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Gambar menunjukkan papan tulis putih di ruang kelas (سَبُّورَةٌ).',
+          },
+          {
+            id: 'd3_m_img2',
+            number: 2,
+            imageKey: 'wall_clock',
+            optionsAr: [
+              { id: 'a', textAr: 'سَاعَةٌ جِدَارِيَّةٌ' },
+              { id: 'b', textAr: 'فِرْجَارٌ' },
+              { id: 'c', textAr: 'مُعْجَمٌ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Gambar menunjukkan jam dinding bulat (سَاعَةٌ جِدَارِيَّةٌ).',
+          },
+          {
+            id: 'd3_m_img3',
+            number: 3,
+            imageKey: 'compass_math',
+            optionsAr: [
+              { id: 'a', textAr: 'مِقَصٌّ' },
+              { id: 'b', textAr: 'قَلَمٌ' },
+              { id: 'c', textAr: 'فِرْجَارٌ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Gambar menunjukkan alat jangka untuk menggambar lingkaran (فِرْجَارٌ).',
+          },
+        ],
+      },
+      kitabah: {
+        objectiveAr: 'أَنْ يَكْتُبَ الطَّالِبُ جُمْلَتَيْنِ إِلَى ثَلَاثِ جُمَلٍ عَنِ الأَدَوَاتِ وَأَلْوَانِهَا.',
+        objectiveId: 'Siswa mampu menulis 2–3 kalimat kontekstual mengenai peralatan belajar beserta warna dan kepemilikannya.',
+        instruction: 'Kerjakan tugas menulis ringan di bawah ini dengan memperhatikan keselarasan warna.',
+        tasks: [
+          {
+            id: 'd3_m_k1',
+            mode: 'stimulus-compose',
+            instruction: 'Tuliskan 2–3 kalimat tentang peralatan di kelas atau di dalam tasmu beserta warnanya.',
+            helperVocabAr: ['حَقِيبَتِي', 'مِقْلَمَتِي', 'قَلَمٌ', 'بُنِّيَّةٌ', 'أَزْرَقُ', 'فَوْقَ الْمَكْتَبِ'],
+            structureHint: 'Sesuaikan warna dengan jenis benda (contoh: حَقِيبَةٌ بُنِّيَّةٌ / قَلَمٌ أَزْرَقُ).',
+            exampleAr: 'حَقِيبَتِي بُنِّيَّةٌ وَقَلَمِي أَزْرَقُ. وَعَلَى مَكْتَبِي مُعْجَمٌ عَرَبِيٌّ جَدِيدٌ.',
+            minSentencesHint: 'Tulis 2–3 kalimat yang jelas dan tepat.',
+            rubricTopic: 'Menulis 2–3 kalimat peralatan belajar dan warnanya',
+          },
+        ],
+      },
+      evaluasi: {
+        istimaQuestions: [
+          {
+            id: 'd3_m_ev_i1',
+            number: 1,
+            audioPromptAr: 'يَبْحَثُ سَلْمَانُ عَنْ مَعْنَى الْمُفْرَدَاتِ الْجَدِيدَةِ فِي الْمُعْجَمِ. أَيْنَ يَبْحَثُ سَلْمَانُ عَنْ مَعْنَى الْمُفْرَدَاتِ؟',
+            options: [
+              { id: 'a', textAr: 'فِي الْمِقْلَمَةِ' },
+              { id: 'b', textAr: 'فِي الطَّلَّاسَةِ' },
+              { id: 'c', textAr: 'فِي الْمُعْجَمِ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Salman mencari arti kosakata baru di dalam kamus (فِي الْمُعْجَمِ).',
+          },
+          {
+            id: 'd3_m_ev_i2',
+            number: 2,
+            audioPromptAr: 'عِنْدِي كِتَابٌ أَخْضَرُ وَكُرَّاسَةٌ بُرْتُقَالِيَّةٌ. مَا لَوْنُ الْكِتَابِ وَالْكُرَّاسَةِ؟',
+            options: [
+              { id: 'a', textAr: 'أَخْضَرُ وَبُرْتُقَالِيَّةٌ' },
+              { id: 'b', textAr: 'أَسْوَدُ وَبَيْضَاءُ' },
+              { id: 'c', textAr: 'أَحْمَرُ وَزَرْقَاءُ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Bukunya hijau (أَخْضَرُ) dan buku tulisnya oranye (بُرْتُقَالِيَّةٌ).',
+          },
+          {
+            id: 'd3_m_ev_i3',
+            number: 3,
+            audioPromptAr: 'نُغْلِقُ قَلَمَ السَّبُّورَةِ جَيِّدًا بَعْدَ الِاسْتِعْمَالِ حَتَّى لَا يَجِفَّ. لِمَاذَا نُغْلِقُ قَلَمَ السَّبُّورَةِ بَعْدَ الِاسْتِعْمَالِ؟',
+            options: [
+              { id: 'a', textAr: 'لِيَزْدَادَ طُولُهُ' },
+              { id: 'b', textAr: 'حَتَّى لَا يَجِفَّ' },
+              { id: 'c', textAr: 'لِتَغْيِيرِ لَوْنِهِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Spidol ditutup rapat supaya tintanya tidak mengering (حَتَّى لَا يَجِفَّ).',
+          },
+          {
+            id: 'd3_m_ev_i4',
+            number: 4,
+            audioPromptAr: 'يَسْتَعْمِلُ طَارِقٌ الْمِقَصَّ وَالْغِرَاءَ لِتَزْيِينِ مَجَلَّةِ الْفَصْلِ. مَا الأَدَاتَانِ اللَّتَانِ يَسْتَعْمِلُهُمَا طَارِقٌ؟',
+            options: [
+              { id: 'a', textAr: 'الْفِرْجَارُ وَالْمِمْحَاةُ' },
+              { id: 'b', textAr: 'الْمَبْرَاةُ وَالطَّلَّاسَةُ' },
+              { id: 'c', textAr: 'الْمِقَصُّ وَالْغِرَاءُ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Thariq menggunakan gunting dan lem (الْمِقَصَّ وَالْغِرَاءَ).',
+          },
+          {
+            id: 'd3_m_ev_i5',
+            number: 5,
+            audioPromptAr: 'مِقْلَمَتُهَا وَرْدِيَّةٌ أَمَّا حَقِيبَتُهَا فَبُنِّيَّةٌ. مَا لَوْنُ حَقِيبَتِهَا؟',
+            options: [
+              { id: 'a', textAr: 'بُنِّيَّةٌ' },
+              { id: 'b', textAr: 'وَرْدِيَّةٌ' },
+              { id: 'c', textAr: 'خَضْرَاءُ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Kotak pensilnya merah muda dan tasnya cokelat (بُنِّيَّةٌ).',
+          },
+          {
+            id: 'd3_m_ev_i6',
+            number: 6,
+            audioPromptAr: 'عَلَى رَفِّ الْفَصْلِ مَجَلَّاتٌ مُصَوَّرَةٌ وَقَوَامِيسُ صَغِيرَةٌ. مَاذَا عَلَى رَفِّ الْفَصْلِ؟',
+            options: [
+              { id: 'a', textAr: 'مَسَاطِرُ وَمَبَارٍ' },
+              { id: 'b', textAr: 'مَجَلَّاتٌ مُصَوَّرَةٌ وَقَوَامِيسُ' },
+              { id: 'c', textAr: 'سَاعَاتٌ وَحَقَائِبُ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Di rak kelas ada majalah bergambar dan kamus kecil.',
+          },
+          {
+            id: 'd3_m_ev_i7',
+            number: 7,
+            audioPromptAr: 'يُسَاعِدُنَا الْفِرْجَارُ عَلَى رَسْمِ الدَّائِرَةِ بِدِقَّةٍ. مَا فَائِدَةُ الْفِرْجَارِ؟',
+            options: [
+              { id: 'a', textAr: 'مَسْحُ السَّبُّورَةِ' },
+              { id: 'b', textAr: 'حِفْظُ الْكُتُبِ' },
+              { id: 'c', textAr: 'رَسْمُ الدَّائِرَةِ بِدِقَّةٍ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Jangka membantu menggambar lingkaran secara tepat.',
+          },
+          {
+            id: 'd3_m_ev_i8',
+            number: 8,
+            audioPromptAr: 'نَسْتَعْمِلُ الْمِسْطَرَةَ لِتَسْطِيرِ الدَّفْتَرِ بِخَطٍّ وَاضِحٍ. لِمَاذَا نَسْتَعْمِلُ الْمِسْطَرَةَ؟',
+            options: [
+              { id: 'a', textAr: 'لِتَسْطِيرِ الدَّفْتَرِ' },
+              { id: 'b', textAr: 'لِبَرْيِ الْقَلَمِ' },
+              { id: 'c', textAr: 'لِقَصِّ الْوَرَقِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Penggaris digunakan untuk menggaris buku tulis dengan rapi.',
+          },
+          {
+            id: 'd3_m_ev_i9',
+            number: 9,
+            audioPromptAr: 'تَضَعُ مَرْيَمُ كُتُبَهَا دَاخِلَ الْحَقِيبَةِ بِتَرْتِيبٍ كَيْ لَا تَتَمَزَّقَ أَوْرَاقُهَا. لِمَاذَا تُرَتِّبُ مَرْيَمُ كُتُبَهَا فِي الْحَقِيبَةِ؟',
+            options: [
+              { id: 'a', textAr: 'لِتَثْقُلَ الْحَقِيبَةُ' },
+              { id: 'b', textAr: 'كَيْ لَا تَتَمَزَّقَ أَوْرَاقُهَا' },
+              { id: 'c', textAr: 'لِتَضِيعَ فِي الْمَدْرَسَةِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Maryam menata bukunya supaya halamannya tidak robek.',
+          },
+          {
+            id: 'd3_m_ev_i10',
+            number: 10,
+            audioPromptAr: 'نَسِيَ رَيْحَانُ مِمْحَاتَهُ فِي الْبَيْتِ، فَأَعَارَهُ صَدِيقُهُ عُمَرُ مِمْحَاةً. مَاذَا فَعَلَ عُمَرُ لِمُسَاعَدَةِ رَيْحَانَ؟',
+            options: [
+              { id: 'a', textAr: 'بَاعَ لَهُ حَقِيبَةً' },
+              { id: 'b', textAr: 'أَخَذَ مِنْهُ الْكِتَابَ' },
+              { id: 'c', textAr: 'أَعَارَهُ مِمْحَاةً' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Umar meminjamkan penghapus kepada Raihan.',
+          },
+        ],
+        qiraah: {
+          objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً مُتَوَسِّطَةً عَنِ الأَدَوَاتِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+          objectiveId: 'Bacalah 1 paragraf evaluasi menengah berikut tanpa audio, lalu jawab 5 soal pilihan ganda dan 3 soal gambar.',
+          instruction: 'Baca teks dengan teliti, lalu kerjakan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+          passage: {
+            id: 'd3_m_ev_p1',
+            titleAr: 'حَقِيبَةُ زَيْدٍ الْمُرَتَّبَةُ',
+            titleId: 'Tas Zaid yang Tertata Rapi',
+            paragraphAr:
+              'يَحْمِلُ زَيْدٌ حَقِيبَةً سَوْدَاءَ كُلَّ صَبَاحٍ إِلَى الْمَدْرَسَةِ، وَفِي حَقِيبَتِهِ كُتُبُ الدُّرُوسِ وَمُعْجَمٌ عَرَبِيٌّ وَدَفْتَرٌ أَزْرَقُ. وَفِي مِقْلَمَتِهِ قَلَمَانِ وَمِسْطَرَةٌ وَمَبْرَاةٌ صَغِيرَةٌ لِبَرْيِ قَلَمِ الرَّصَاصِ. وَعِنْدَمَا يَنْسَى زَمِيلُهُ قَلَمًا فِي الْبَيْتِ، يُعِيرُهُ زَيْدٌ قَلَمَهُ الثَّانِيَ بِكُلِّ سُرُورٍ وَيَتَعَاوَنُ مَعَهُ فِي الْفَصْلِ.',
+          },
+          mcqQuestions: [
+            {
+              id: 'd3_m_ev_q1',
+              number: 1,
+              questionAr: 'مَا لَوْنُ حَقِيبَةِ زَيْدٍ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'زَرْقَاءُ' },
+                { id: 'b', textAr: 'سَوْدَاءُ' },
+                { id: 'c', textAr: 'بَيْضَاءُ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Tas Zaid berwarna hitam (حَقِيبَةً سَوْدَاءَ).',
+            },
+            {
+              id: 'd3_m_ev_q2',
+              number: 2,
+              questionAr: 'مَا لَوْنُ الدَّفْتَرِ الَّذِي فِي حَقِيبَةِ زَيْدٍ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'أَزْرَقُ' },
+                { id: 'b', textAr: 'أَحْمَرُ' },
+                { id: 'c', textAr: 'أَصْفَرُ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Buku catatan Zaid berwarna biru (وَدَفْتَرٌ أَزْرَقُ).',
+            },
+            {
+              id: 'd3_m_ev_q3',
+              number: 3,
+              questionAr: 'أَكْمِلِ الْجُمْلَةَ حَسَبَ النَّصِّ: عِنْدَمَا يَنْسَى زَمِيلُهُ قَلَمًا، يُعِيرُهُ زَيْدٌ ....',
+              optionsAr: [
+                { id: 'a', textAr: 'مِسْطَرَتَهُ الطَّوِيلَةَ' },
+                { id: 'b', textAr: 'حَقِيبَتَهُ السَّوْدَاءَ' },
+                { id: 'c', textAr: 'قَلَمَهُ الثَّانِيَ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Zaid meminjamkan pulpen keduanya dengan senang hati.',
+            },
+            {
+              id: 'd3_m_ev_q4',
+              number: 4,
+              questionAr: 'فِيمَ يَسْتَعْمِلُ زَيْدٌ الْمَبْرَاةَ الصَّغِيرَةَ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'لِبَرْيِ قَلَمِ الرَّصَاصِ' },
+                { id: 'b', textAr: 'لِتَسْطِيرِ السَّبُّورَةِ' },
+                { id: 'c', textAr: 'لِقَصِّ الْخَرِيطَةِ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Rautan digunakan untuk meraut pensil (لِبَرْيِ قَلَمِ الرَّصَاصِ).',
+            },
+            {
+              id: 'd3_m_ev_q5',
+              number: 5,
+              questionAr: 'أَيُّ عِبَارَةٍ صَحِيحَةٌ حَسَبَ النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'دَفْتَرُ زَيْدٍ لَوْنُهُ أَحْمَرُ' },
+                { id: 'b', textAr: 'زَيْدٌ يَحْمِلُ قَلَمَيْنِ فِي مِقْلَمَتِهِ' },
+                { id: 'c', textAr: 'زَيْدٌ يَرْفُضُ مُسَاعَدَةَ زَمِيلِهِ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Dalam teks disebutkan فِي مِقْلَمَتِهِ قَلَمَانِ (dua pulpen).',
+            },
+          ],
+          imageMatchQuestions: [
+            {
+              id: 'd3_m_ev_img1',
+              number: 1,
+              imageKey: 'dictionary',
+              optionsAr: [
+                { id: 'a', textAr: 'مُعْجَمٌ' },
+                { id: 'b', textAr: 'مِقَصٌّ' },
+                { id: 'c', textAr: 'مِمْحَاةٌ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Gambar menunjukkan buku kamus tebal (مُعْجَمٌ).',
+            },
+            {
+              id: 'd3_m_ev_img2',
+              number: 2,
+              imageKey: 'notebook',
+              optionsAr: [
+                { id: 'a', textAr: 'سَبُّورَةٌ' },
+                { id: 'b', textAr: 'دَفْتَرٌ' },
+                { id: 'c', textAr: 'سَاعَةٌ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Gambar menunjukkan buku tulis bergaris dengan spiral (دَفْتَرٌ).',
+            },
+            {
+              id: 'd3_m_ev_img3',
+              number: 3,
+              imageKey: 'sharpener',
+              optionsAr: [
+                { id: 'a', textAr: 'خَرِيطَةٌ' },
+                { id: 'b', textAr: 'فِرْجَارٌ' },
+                { id: 'c', textAr: 'مَبْرَاةٌ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Gambar menunjukkan rautan pensil (مَبْرَاةٌ).',
+            },
+          ],
+        },
+        kalam: {
+          titleAr: 'الْمُحَادَثَةُ التَّفَاعُلِيَّةُ (التَّقْيِيمُ)',
+          titleId: 'Evaluasi Percakapan Interaktif AI (4 Putaran)',
+          themeAr: 'الأَدَوَاتُ وَالأَلْوَانُ',
+          themeId: 'Evaluasi Peralatan Belajar & Warna',
+          instruction: 'Jawab 4 pertanyaan AI secara lisan tentang peralatan belajar, warna, dan kegunaannya.',
+          openingAiPromptAr: 'أَهْلًا! صِفْ لِي أَدَوَاتِكَ الْمَدْرَسِيَّةَ وَأَلْوَانَهَا!',
+          openingAiPromptId: 'Halo! Jelaskan kepadaku peralatan sekolahmu dan warna-warnanya!',
+          topicContextForAi: 'Evaluasi Dars 3 Alat Tulis & Warna Menengah (MIDDLE).',
+          helperVocabAr: ['حَقِيبَتِي', 'قَلَمِي', 'مُعْجَمٌ', 'أَزْرَقُ', 'حَمْرَاءُ'],
+          samplePhrasesAr: [],
+          maxTurns: 4,
+        },
+        kitabahTasks: [
+          {
+            id: 'd3_m_ev_kit1',
+            mode: 'stimulus-compose',
+            instruction: 'Tuliskan 2–3 kalimat tentang peralatan belajarmu di rumah atau di sekolah beserta warnanya.',
+            helperVocabAr: ['عِنْدِي', 'حَقِيبَتِي', 'مُعْجَمٌ', 'أَزْرَقُ', 'بُنِّيَّةٌ'],
+            structureHint: 'Perhatikan kesesuaian warna mudzakkar dan muannats.',
+            exampleAr: 'عِنْدِي حَقِيبَةٌ سَوْدَاءُ وَكِتَابٌ أَخْضَرُ. أَسْتَعْمِلُ الْمُعْجَمَ فِي دَرْسِ الْعَرَبِيَّةِ.',
+            minSentencesHint: 'Tulis 2–3 kalimat yang jelas.',
+            rubricTopic: 'Menulis 2–3 kalimat peralatan belajar dan warnanya',
+          },
+        ],
+      },
+    },
+
+    HIGH: {
+      objectivesPerMaharah: {
+        istima:
+          'Siswa mampu menyimak hiwar 6 giliran tentang merawat dan meminjamkan alat belajar lalu menjawab 5 soal audio berbahasa Arab murni tanpa teks (أ، ب، ج).',
+        kalam:
+          'Siswa mampu melakukan 1 percakapan interaktif 5 giliran secara mandiri mengenai adab menjaga buku dan peralatan belajar.',
+        qiraah:
+          'Siswa mampu menganalisis 1 wacana adab menuntut ilmu satu paragraf tanpa audio, menjawab 5 soal analisis pilihan ganda, dan mencocokkan 3 gambar dengan kosakata.',
+        kitabah:
+          'Siswa mampu menulis 3–5 kalimat sederhana yang padu secara mandiri mengenai cara merawat perlengkapan belajar dan adab meminjam.',
+      },
+      materiTitle: 'Materi Lanjut Peralatan Belajar & Adab Menuntut Ilmu',
+      materiSummary:
+        'Pada tingkat lanjut, tema peralatan sekolah diperkaya ungkapan menjaga amanah ilmu (الْمُحَافَظَةُ عَلَى الْكُتُبِ، الإِعَارَةُ، الاِسْتِفَادَةُ، التَّنْظِيمُ الشَّخْصِيُّ) dalam wacana dan paragraf argumentatif sederhana.',
+      grammar: {
+        title: 'Kaidah Lanjut: Mudhaf-Mudhaf Ilaih, Warna Jama’ & Kalimat Sebab-Akibat',
+        explanation:
+          'Perhatikan penggunaan idhafah pada nama perlengkapan (مِقْلَمَةُ الطَّالِبِ، حَقِيبَةُ الْجِلْدِ) serta huruf sebab (لِأَنَّ، حَتَّى، كَيْ) untuk merangkai alasan merawat peralatan belajar.',
+        examples: [
+          {
+            ar: 'يُحَافِظُ الطَّالِبُ الْمُجْتَهِدُ عَلَى كُتُبِهِ كَيْ تَبْقَى صَالِحَةً لِلْقِرَاءَةِ.',
+            id: 'Siswa yang tekun menjaga buku-bukunya agar tetap layak dibaca.',
+          },
+          {
+            ar: 'التَّنْظِيمُ الْجَيِّدُ لِلْأَدَوَاتِ الْمَدْرَسِيَّةِ يُوَفِّرُ الْوَقْتَ أَثْنَاءَ الدِّرَاسَةِ.',
+            id: 'Penataan perlengkapan sekolah yang baik menghemat waktu selama belajar.',
+          },
+        ],
+      },
+      vocab: [
+        { ar: 'الْمُحَافَظَةُ عَلَى', translit: "Al-muhāfazhatu 'alā", id: 'Menjaga / memelihara', iconKey: 'shield' },
+        { ar: 'وَسِيلَةٌ تَعْلِيمِيَّةٌ', translit: "Wasīlatun ta'līmiyyah", id: 'Media pembelajaran', iconKey: 'layers' },
+        { ar: 'مَرْجِعٌ عِلْمِيٌّ', translit: "Marji'un 'ilmiyyun", id: 'Buku referensi ilmiah', iconKey: 'book' },
+        { ar: 'الْغِلَافُ الْوَاقِي', translit: 'Al-ghilāful-wāqī', id: 'Sampul pelindung buku', iconKey: 'shield' },
+        { ar: 'التَّنْظِيمُ الشَّخْصِيُّ', translit: 'At-tanzhīmusy-syakhshī', id: 'Kerapian / manajemen diri', iconKey: 'sparkles' },
+        { ar: 'إِعَارَةُ الأَدَوَاتِ', translit: "I'āratul-adawāt", id: 'Meminjamkan alat tulis', iconKey: 'hand' },
+        { ar: 'دِقَّةُ الرَّسْمِ', translit: 'Diqqatur-rasm', id: 'Ketelitian menggambar', iconKey: 'compass' },
+        { ar: 'مُزَوَّدٌ بِـ', translit: 'Muzawwadun bi-', id: 'Dibekali / dilengkapi', iconKey: 'check' },
+      ],
+      istima: {
+        objectiveAr: 'أَنْ يُحَلِّلَ الطَّالِبُ حِوَارًا حَوْلَ تَرْتِيبِ الأَدَوَاتِ وَأَدَبِ الْإِعَارَةِ.',
+        objectiveId: 'Siswa mampu menyimak hiwar 6 giliran tentang manajemen alat belajar dan menjawab 5 soal audio berbahasa Arab murni tanpa teks.',
+        instruction:
+          'Putar audio Hiwar 6 giliran terlebih dahulu, kemudian dengarkan setiap soal audio (tanpa teks) dan pilih jawaban أ، ب، atau ج yang tepat.',
+        hiwar: {
+          titleAr: 'حِوَارٌ: أَدَبُ تَنْظِيمِ الأَدَوَاتِ وَإِعَارَتِهَا',
+          titleId: 'Hiwar 6 Giliran: Merapikan Alat Belajar antara Maryam & Aisyah',
+          speaker1Name: 'مَرْيَمُ',
+          speaker2Name: 'عَائِشَةُ',
+          turns: [
+            {
+              speaker: 1,
+              nameAr: 'مَرْيَمُ',
+              textAr: 'مَا شَاءَ اللَّهُ يَا عَائِشَةُ، كُتُبُكِ مُغَلَّفَةٌ وَأَدَوَاتُكِ فِي غَايَةِ التَّرْتِيبِ!',
+            },
+            {
+              speaker: 2,
+              nameAr: 'عَائِشَةُ',
+              textAr: 'جَزَاكِ اللَّهُ خَيْرًا يَا مَرْيَمُ، أَعْتَنِي بِكُتُبِي لِأَنَّهَا أَمَانَةٌ وَمَصْدَرٌ لِلْعِلْمِ.',
+            },
+            {
+              speaker: 1,
+              nameAr: 'مَرْيَمُ',
+              textAr: 'هَلْ نَسِيتِ يَوْمًا أَحَدَ الأَقْلَامِ أَوِ الْمِسْطَرَةَ فِي الْبَيْتِ؟',
+            },
+            {
+              speaker: 2,
+              nameAr: 'عَائِشَةُ',
+              textAr: 'نَادِرًا جِدًّا، لِأَنَّنِي أُرَاجِعُ الْجَدْوَلَ كُلَّ لَيْلَةٍ قَبْلَ أَنْ أَنَامَ، وَأُحْضِرُ قَلَمًا إِضَافِيًّا لِمُسَاعَدَةِ زَمِيلَتِي.',
+            },
+            {
+              speaker: 1,
+              nameAr: 'مَرْيَمُ',
+              textAr: 'فِكْرَةٌ جَمِيلَةٌ! إِحْضَارُ قَلَمٍ إِضَافِيٍّ يُشَجِّعُ عَلَى التَّعَاوُنِ فِي الْفَصْلِ.',
+            },
+            {
+              speaker: 2,
+              nameAr: 'عَائِشَةُ',
+              textAr: 'صَحِيحٌ، وَأَهَمُّ شَيْءٍ عِنْدَ اسْتِعَارَةِ أَيِّ أَدَاةٍ هُوَ رَدُّهَا بِحَالَةٍ سَلِيمَةٍ وَشُكْرُ صَاحِبِهَا.',
+            },
+          ],
+        },
+        questions: [
+          {
+            id: 'd3_h_i1',
+            number: 1,
+            audioTextAr: 'فِي الْحِوَارِ السَّابِقِ، لِمَاذَا تَعْتَنِي عَائِشَةُ بِكُتُبِهَا وَتُغَلِّفُهَا جَيِّدًا؟',
+            optionsAr: [
+              { id: 'a', textAr: 'لِأَنَّهَا لَا تَفْتَحُهَا أَبَدًا' },
+              { id: 'b', textAr: 'لِتَبِيعَهَا فِي نِهَايَةِ الأُسْبُوعِ' },
+              { id: 'c', textAr: 'لِأَنَّهَا أَمَانَةٌ وَمَصْدَرٌ لِلْعِلْمِ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Aisyah merawat buku-bukunya karena menganggapnya amanah dan sumber ilmu.',
+          },
+          {
+            id: 'd3_h_i2',
+            number: 2,
+            audioTextAr: 'حَسَبَ الْحِوَارِ، كَيْفَ تَتَفَادَى عَائِشَةُ نِسْيَانَ الأَدَوَاتِ الْمَدْرَسِيَّةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'تُرَاجِعُ الْجَدْوَلَ الدِّرَاسِيَّ كُلَّ لَيْلَةٍ قَبْلَ النَّوْمِ' },
+              { id: 'b', textAr: 'تَحْمِلُ كُلَّ كُتُبِ الْمَنْزِلِ دُونَ تَرْتِيبٍ' },
+              { id: 'c', textAr: 'تَسْتَعِيرُ دَائِمًا مِنْ أَصْدِقَائِهَا' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Ia memeriksa jadwal pelajaran setiap malam sebelum tidur.',
+          },
+          {
+            id: 'd3_h_i3',
+            number: 3,
+            audioTextAr: 'لِمَاذَا تُحْضِرُ عَائِشَةُ قَلَمًا إِضَافِيًّا إِلَى الْمَدْرَسَةِ فِي الْحِوَارِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'لِأَنَّهَا تُضَيِّعُ أَقْلَامَهَا كُلَّ يَوْمٍ' },
+              { id: 'b', textAr: 'لِمُسَاعَدَةِ زَمِيلَتِهَا عِنْدَ الْحَاجَةِ' },
+              { id: 'c', textAr: 'لِتَبِيعَهُ فِي الْمَقْصَفِ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Ia membawa pulpen cadangan untuk membantu teman saat membutuhkan.',
+          },
+          {
+            id: 'd3_h_i4',
+            number: 4,
+            audioTextAr: 'مَا أَهَمُّ أَدَبٍ ذَكَرَتْهُ عَائِشَةُ عِنْدَ اسْتِعَارَةِ أَدَاةِ الزَّمِيلِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'رَدُّهَا بِحَالَةٍ سَلِيمَةٍ وَشُكْرُ صَاحِبِهَا' },
+              { id: 'b', textAr: 'الِاحْتِفَاظُ بِهَا عِدَّةَ أَشْهُرٍ' },
+              { id: 'c', textAr: 'إِعْطَاؤُهَا لِشَخْصٍ آخَرَ دُونَ إِذْنٍ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Mengembalikan dalam keadaan baik serta berterima kasih kepada pemiliknya.',
+          },
+          {
+            id: 'd3_h_i5',
+            number: 5,
+            audioTextAr: 'مَا الْقِيمَةُ التَّرْبَوِيَّةُ الأَسَاسِيَّةُ الَّتِي يَعْكِسُهَا حِوَارُ مَرْيَمَ وَعَائِشَةَ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'التَّبَاهِي بِكَثْرَةِ الْمُشْتَرَيَاتِ' },
+              { id: 'b', textAr: 'الِاعْتِمَادُ الْكُلِّيُّ عَلَى الْغَيْرِ' },
+              { id: 'c', textAr: 'الِانْضِبَاطُ الذَّاتِيُّ وَالأَمَانَةُ وَالتَّعَاوُنُ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Hiwar menekankan disiplin diri, amanah, dan kerja sama.',
+          },
+        ],
+      },
+      kalam: {
+        objectiveAr: 'أَنْ يُجْرِيَ الطَّالِبُ حِوَارًا تَفَاعُلِيًّا مُتَقَدِّمًا حَوْلَ تَرْتِيبِ الأَدَوَاتِ وَأَدَبِ الْعِلْمِ.',
+        objectiveId:
+          'Siswa mampu melakukan 1 percakapan interaktif 5 giliran secara mandiri mengenai persiapan alat belajar, manfaat kamus/buku, dan adab meminjam.',
+        instruction:
+          'Dengarkan pertanyaan AI dan balas dalam bahasa Arab Fusha yang runtut tanpa teks contoh.',
+        scenarioTitle: 'Percakapan Interaktif Manajemen Alat Belajar & Adab Ilmu',
+        themeAr: 'الْمُحَافَظَةُ عَلَى الأَدَوَاتِ وَأَدَبُ الإِعَارَةِ',
+        themeId: 'Merawat Alat Belajar & Adab Meminjam',
+        openingAiPromptAr: 'أَهْلًا! كَيْفَ تُرَتِّبُ أَدَوَاتِكَ الْمَدْرَسِيَّةَ وَتُحَافِظُ عَلَى كُتُبِكَ؟',
+        openingAiPromptId: 'Halo! Bagaimana kamu merapikan peralatan sekolahmu dan merawat buku-bukumu?',
+        topicContextForAi: 'Dars 3 Adab Merawat Buku, Manajemen Belajar & Saling Meminjamkan (HIGH).',
+        helperVocabAr: [],
+        samplePhrasesAr: [],
+        maxStudentTurns: 5,
+      },
+      qiraah: {
+        objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً مُتَقَدِّمَةً عَنِ الأَدَوَاتِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+        objectiveId:
+          'Siswa mampu menganalisis 1 wacana perawatan perlengkapan belajar satu paragraf tanpa audio, menjawab 5 soal analisis pilihan ganda, dan mencocokkan 3 gambar.',
+        instruction: 'Bacalah wacana satu paragraf berikut dengan saksama, lalu jawab 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+        passage: {
+          id: 'd3_h_p1',
+          titleAr: 'التَّنْظِيمُ الشَّخْصِيُّ وَرِعَايَةُ الْكُتُبِ',
+          titleId: 'Kerapian Diri dan Merawat Buku',
+          paragraphAr:
+            'يَعْتَنِي الطَّالِبُ النَّاجِحُ بِتَرْتِيبِ أَدَوَاتِهِ الْمَدْرَسِيَّةِ قَبْلَ النَّوْمِ كُلَّ لَيْلَةٍ، فَيَضَعُ الْكُتُبَ الْمُغَلَّفَةَ وَالأَطْلَسَ الْمَدْرَسِيَّ فِي حَقِيبَتِهِ وَيَتَأَكَّدُ مِنْ وُجُودِ الْقَلَمِ وَالْمِسْطَرَةِ وَالْمِقَصِّ وَالْمُعْجَمِ كَيْ لَا يَضِيعَ وَقْتُهُ صَبَاحًا. وَمِنْ أَدَبِ الْعِلْمِ أَنْ يَشْكُرَ الطَّالِبُ زَمِيلَهُ إِذَا اسْتَعَارَ مِنْهُ أَدَاةً وَأَنْ يَرُدَّهَا سَلِيمَةً كَمَا أَخَذَهَا، لِأَنَّ الأَمَانَةَ تَزِيدُ الْمَحَبَّةَ بَيْنَ الأَصْدِقَاءِ.',
+        },
+        mcqQuestions: [
+          {
+            id: 'd3_h_q1',
+            number: 1,
+            questionAr: 'مَتَى يُرَتِّبُ الطَّالِبُ النَّاجِحُ أَدَوَاتِهِ حَسَبَ النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'بَعْدَ رَنِينِ جَرَسِ الْمَدْرَسَةِ' },
+              { id: 'b', textAr: 'قَبْلَ النَّوْمِ كُلَّ لَيْلَةٍ' },
+              { id: 'c', textAr: 'فِي نِهَايَةِ الأُسْبُوعِ فَقَطْ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Siswa yang sukses menata perlengkapannya setiap malam sebelum tidur.',
+          },
+          {
+            id: 'd3_h_q2',
+            number: 2,
+            questionAr: 'مَا الْفِكْرَةُ الرَّئِيسِيَّةُ لِلنَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'أَهَمِّيَّةُ تَرْتِيبِ الأَدَوَاتِ وَالأَمَانَةُ عِنْدَ اسْتِعَارَتِهَا' },
+              { id: 'b', textAr: 'أَنْوَاعُ الْأَلْوَانِ فِي حَقِيبَةِ الرَّسْمِ' },
+              { id: 'c', textAr: 'كَيْفِيَّةُ شِرَاءِ الْكُتُبِ مِنَ السُّوقِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Ide pokok teks adalah pentingnya menata alat belajar dan bersikap amanah saat meminjam.',
+          },
+          {
+            id: 'd3_h_q3',
+            number: 3,
+            questionAr: 'لِمَاذَا يَتَأَكَّدُ الطَّالِبُ مِنْ أَدَوَاتِهِ قَبْلَ النَّوْمِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'لِتَثْقُلَ حَقِيبَتُهُ فِي الصَّبَاحِ' },
+              { id: 'b', textAr: 'لِيَشْتَرِيَ كُتُبًا جَدِيدَةً' },
+              { id: 'c', textAr: 'كَيْ لَا يَضِيعَ وَقْتُهُ صَبَاحًا' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Agar waktunya di pagi hari tidak terbuang sia-sia (كَيْ لَا يَضِيعَ وَقْتُهُ صَبَاحًا).',
+          },
+          {
+            id: 'd3_h_q4',
+            number: 4,
+            questionAr: 'مَا مَعْنَى كَلِمَةِ «سَلِيمَةً» فِي قَوْلِهِ «يَرُدَّهَا سَلِيمَةً»؟',
+            optionsAr: [
+              { id: 'a', textAr: 'كَامِلَةً بِدُونِ تَلَفٍ' },
+              { id: 'b', textAr: 'مَكْسُورَةً وَقَدِيمَةً' },
+              { id: 'c', textAr: 'مُتَأَخِّرَةً عَنِ الْمَوْعِدِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'سَلِيمَةً berarti utuh dan tidak rusak (كَامِلَةً بِدُونِ تَلَفٍ).',
+          },
+          {
+            id: 'd3_h_q5',
+            number: 5,
+            questionAr: 'مَا الِاسْتِنْتَاجُ الصَّحِيحُ مِنْ أَدَبِ الِاسْتِعَارَةِ فِي النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'التَّنْظِيمُ يُضَيِّعُ وَقْتَ الطَّالِبِ فِي الصَّبَاحِ' },
+              { id: 'b', textAr: 'الشُّكْرُ وَالْأَمَانَةُ يُقَوِّيَانِ الصَّدَاقَةَ دَاخِلَ الْفَصْلِ' },
+              { id: 'c', textAr: 'الطَّالِبُ لَا يَحْتَاجُ إِلَى مُعْجَمٍ فِي الْمَدْرَسَةِ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Berterima kasih dan menjaga amanah barang pinjaman mempererat persahabatan.',
+          },
+        ],
+        imageMatchQuestions: [
+          {
+            id: 'd3_h_img1',
+            number: 1,
+            imageKey: 'map_atlas',
+            optionsAr: [
+              { id: 'a', textAr: 'مِقْلَمَةٌ' },
+              { id: 'b', textAr: 'طَلَّاسَةٌ' },
+              { id: 'c', textAr: 'الْخَرِيطَةُ وَالأَطْلَسُ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Gambar menunjukkan peta/atlas pembelajaran (الْخَرِيطَةُ وَالأَطْلَسُ).',
+          },
+          {
+            id: 'd3_h_img2',
+            number: 2,
+            imageKey: 'scissors',
+            optionsAr: [
+              { id: 'a', textAr: 'مِقَصٌّ' },
+              { id: 'b', textAr: 'فِرْجَارٌ' },
+              { id: 'c', textAr: 'قَلَمُ الرَّصَاصِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Gambar menunjukkan gunting kertas untuk kerajinan kelas (مِقَصٌّ).',
+          },
+          {
+            id: 'd3_h_img3',
+            number: 3,
+            imageKey: 'textbook',
+            optionsAr: [
+              { id: 'a', textAr: 'حَقِيبَةٌ' },
+              { id: 'b', textAr: 'الْكِتَابُ الْمَدْرَسِيُّ' },
+              { id: 'c', textAr: 'سَاعَةٌ جِدَارِيَّةٌ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Gambar menunjukkan buku pelajaran sekolah (الْكِتَابُ الْمَدْرَسِيُّ).',
+          },
+        ],
+      },
+      kitabah: {
+        objectiveAr: 'أَنْ يَكْتُبَ الطَّالِبُ ثَلَاثَ إِلَى خَمْسِ جُمَلٍ بَسِيطَةٍ مُتَرَابِطَةٍ عَنِ الأَدَوَاتِ الْمَدْرَسِيَّةِ.',
+        objectiveId:
+          'Siswa mampu menulis 3–5 kalimat sederhana yang padu secara mandiri mengenai cara merawat perlengkapan belajar dan adab meminjam.',
+        instruction:
+          'Tuliskan 3–5 kalimat sederhana berbahasa Arab secara mandiri dengan struktur idhafah dan sebab-akibat yang benar.',
+        tasks: [
+          {
+            id: 'd3_h_k1',
+            mode: 'picture-productive',
+            instruction:
+              'Tuliskan 3–5 kalimat sederhana berbahasa Arab secara mandiri mengenai perlengkapan belajarmu yang paling penting, cara merawatnya, dan adab meminjamkan alat tulis kepada teman.',
+            minSentencesHint: 'Tulis 3–5 kalimat sederhana yang padu.',
+            rubricTopic: 'Menulis 3–5 kalimat mandiri tentang peralatan belajar',
+          },
+        ],
+      },
+      evaluasi: {
+        istimaQuestions: [
+          {
+            id: 'd3_h_ev_i1',
+            number: 1,
+            audioPromptAr: 'تَضَعُ سَلْمَى غِلَافًا شَفَّافًا عَلَى كُتُبِهَا لِحِمَايَتِهَا مِنَ الْغُبَارِ وَالْمَاءِ. لِمَاذَا تَضَعُ سَلْمَى غِلَافًا عَلَى كُتُبِهَا؟',
+            options: [
+              { id: 'a', textAr: 'لِإِخْفَاءِ عُنْوَانِ الْكِتَابِ' },
+              { id: 'b', textAr: 'لِحِمَايَتِهَا مِنَ الْغُبَارِ وَالْمَاءِ' },
+              { id: 'c', textAr: 'لِزِيَادَةِ وَزْنِ الْحَقِيبَةِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Sampul transparan melindungi buku dari debu dan air.',
+          },
+          {
+            id: 'd3_h_ev_i2',
+            number: 2,
+            audioPromptAr: 'يَسْتَعْمِلُ طَارِقٌ قَلَمَ التَّحْدِيدِ الأَصْفَرَ لِتَمْيِيزِ الأَفْكَارِ الرَّئِيسِيَّةِ فِي الْمَرْجِعِ. فِيمَ يَسْتَعْمِلُ طَارِقٌ قَلَمَ التَّحْدِيدِ الأَصْفَرَ؟',
+            options: [
+              { id: 'a', textAr: 'لِرَسْمِ الدَّوَائِرِ الْهَنْدَسِيَّةِ' },
+              { id: 'b', textAr: 'لِمَسْحِ الْأَخْطَاءِ فِي الدَّفْتَرِ' },
+              { id: 'c', textAr: 'لِتَمْيِيزِ الأَفْكَارِ الرَّئِيسِيَّةِ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Stabilo kuning digunakan untuk menandai gagasan utama.',
+          },
+          {
+            id: 'd3_h_ev_i3',
+            number: 3,
+            audioPromptAr: 'سَجَّلَتْ نَادِيَةُ مَوَاعِيدَ الِامْتِحَانَاتِ فِي الْمُفَكِّرَةِ الشَّخْصِيَّةِ الصَّغِيرَةِ. أَيْنَ سَجَّلَتْ نَادِيَةُ مَوَاعِيدَ الِامْتِحَانَاتِ؟',
+            options: [
+              { id: 'a', textAr: 'فِي الْمُفَكِّرَةِ الشَّخْصِيَّةِ' },
+              { id: 'b', textAr: 'عَلَى السَّبُّورَةِ الْبَيْضَاءِ' },
+              { id: 'c', textAr: 'عَلَى حَائِطِ الْمَدْرَسَةِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Nadia mencatat jadwal ujian di buku agenda pribadi.',
+          },
+          {
+            id: 'd3_h_ev_i4',
+            number: 4,
+            audioPromptAr: 'أَعَادَ إِبْرَاهِيمُ الْمُعْجَمَ الْمُسْتَعَارَ نَظِيفًا وَخَالِيًا مِنَ التَّمْزِيقِ. كَيْفَ أَعَادَ إِبْرَاهِيمُ الْمُعْجَمَ الْمُسْتَعَارَ؟',
+            options: [
+              { id: 'a', textAr: 'نَاقِصَ الصَّفَحَاتِ' },
+              { id: 'b', textAr: 'نَظِيفًا وَخَالِيًا مِنَ التَّمْزِيقِ' },
+              { id: 'c', textAr: 'بَعْدَ عَامٍ كَامِلٍ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Ibrahim mengembalikan kamus pinjaman dalam keadaan bersih dan utuh.',
+          },
+          {
+            id: 'd3_h_ev_i5',
+            number: 5,
+            audioPromptAr: 'لِإِعْدَادِ خَرِيطَةِ الْعَالَمِ الإِسْلَامِيِّ، احْتَجْنَا إِلَى الأَطْلَسِ الْمَدْرَسِيِّ. إِلَى مَاذَا احْتَاجُوا لِإِعْدَادِ الْخَرِيطَةِ؟',
+            options: [
+              { id: 'a', textAr: 'إِلَى الْمِمْحَاةِ فَقَطْ' },
+              { id: 'b', textAr: 'إِلَى الطَّلَّاسَةِ' },
+              { id: 'c', textAr: 'إِلَى الأَطْلَسِ الْمَدْرَسِيِّ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Mereka membutuhkan atlas sekolah untuk membuat peta.',
+          },
+          {
+            id: 'd3_h_ev_i6',
+            number: 6,
+            audioPromptAr: 'عِنْدَمَا وَجَدَتْ خَدِيجَةُ سَاعَةً مَفْقُودَةً فِي الْفَصْلِ، سَلَّمَتْهَا إِلَى رَئِيسِ الْفَصْلِ. إِلَى مَنْ سَلَّمَتْ خَدِيجَةُ السَّاعَةَ الْمَفْقُودَةَ؟',
+            options: [
+              { id: 'a', textAr: 'إِلَى رَئِيسِ الْفَصْلِ' },
+              { id: 'b', textAr: 'إِلَى أَخِيهَا فِي الْبَيْتِ' },
+              { id: 'c', textAr: 'إِلَى بَائِعِ الْمَقْصَفِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Khadijah menyerahkan jam yang ditemukan kepada ketua kelas.',
+          },
+          {
+            id: 'd3_h_ev_i7',
+            number: 7,
+            audioPromptAr: 'يُسَاهِمُ الطُّلَّابُ فِي جَمْعِ أَقْلَامٍ وَدَفَاتِرَ جَدِيدَةٍ لِتَقْدِيمِهَا لِلأَيْتَامِ. لِمَنْ يُقَدِّمُ الطُّلَّابُ الأَقْلَامَ وَالدَّفَاتِرَ؟',
+            options: [
+              { id: 'a', textAr: 'لِلْمُدِيرِ' },
+              { id: 'b', textAr: 'لِلأَيْتَامِ' },
+              { id: 'c', textAr: 'لِحَارِسِ الْمَدْرَسَةِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Alat tulis tersebut disumbangkan kepada anak-anak yatim.',
+          },
+          {
+            id: 'd3_h_ev_i8',
+            number: 8,
+            audioPromptAr: 'نَصَحَ الطَّبِيبُ الطُّلَّابَ بِعَدَمِ حَمْلِ الْحَقِيبَةِ الثَّقِيلَةِ جِدًّا لِتَجَنُّبِ آلامِ الظَّهْرِ. لِمَاذَا نَصَحَ الطَّبِيبُ بِعَدَمِ حَمْلِ الْحَقِيبَةِ الثَّقِيلَةِ؟',
+            options: [
+              { id: 'a', textAr: 'لِإِضَاعَةِ الْكُتُبِ' },
+              { id: 'b', textAr: 'لِلْجَرْيِ فِي الْفَصْلِ' },
+              { id: 'c', textAr: 'لِتَجَنُّبِ آلامِ الظَّهْرِ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Dokter menasihati demikian untuk menghindari nyeri punggung.',
+          },
+          {
+            id: 'd3_h_ev_i9',
+            number: 9,
+            audioPromptAr: 'يَقُومُ أَمِينُ الأَدَوَاتِ بِجَرْدِ أَقْلَامِ السَّبُّورَةِ الْمُتَبَقِّيَةِ نِهَايَةَ كُلِّ شَهْرٍ. مَتَى يَقُومُ أَمِينُ الأَدَوَاتِ بِجَرْدِ أَقْلَامِ السَّبُّورَةِ؟',
+            options: [
+              { id: 'a', textAr: 'نِهَايَةَ كُلِّ شَهْرٍ' },
+              { id: 'b', textAr: 'كُلَّ سَاعَةٍ' },
+              { id: 'c', textAr: 'أَثْنَاءَ الِاسْتِرَاحَةِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Penanggung jawab alat kelas mendata spidol setiap akhir bulan.',
+          },
+          {
+            id: 'd3_h_ev_i10',
+            number: 10,
+            audioPromptAr: 'إِعْدَادُ الأَدَوَاتِ قَبْلَ الدَّرْسِ يُعِينُ الطَّالِبَ عَلَى الإِنْجَازِ وَالإِتْقَانِ. مَا فَائِدَةُ إِعْدَادِ الأَدَوَاتِ قَبْلَ الدَّرْسِ؟',
+            options: [
+              { id: 'a', textAr: 'يُؤَخِّرُ بِدَايَةَ الدَّرْسِ' },
+              { id: 'b', textAr: 'يُعِينُ عَلَى الإِنْجَازِ وَالإِتْقَانِ' },
+              { id: 'c', textAr: 'يُقَلِّلُ مِنَ التَّرْكِيزِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Menyiapkan perlengkapan sebelum belajar membantu ketuntasan dan mutu kerja.',
+          },
+        ],
+        qiraah: {
+          objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً مُتَقَدِّمَةً عَنِ الأَدَوَاتِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+          objectiveId: 'Bacalah 1 paragraf evaluasi tingkat lanjut berikut tanpa audio, lalu jawab 5 soal analisis pilihan ganda dan 3 soal gambar.',
+          instruction: 'Baca teks satu paragraf secara menyeluruh, lalu kerjakan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+          passage: {
+            id: 'd3_h_ev_p1',
+            titleAr: 'مُبَادَرَةُ صُنْدُوقِ الأَقْلَامِ التَّعَاوُنِيِّ',
+            titleId: 'Gerakan Kotak Pena Gotong Royong',
+            paragraphAr:
+              'أَطْلَقَ طُلَّابُ الصَّفِّ السَّابِعِ مُبَادَرَةً جَمِيلَةً بِاسْمِ «صُنْدُوقِ الأَقْلَامِ التَّعَاوُنِيِّ»، حَيْثُ يُوَفِّرُونَ فِيهِ أَقْلَامًا وَمَسَاطِرَ وَمَمَاحِيَ احْتِيَاطِيَّةً وَمُعْجَمًا عَرَبِيًّا لِمَنْ نَسِيَ أَدَاتَهُ فِي الْبَيْتِ. وَيَشْرَحُ الأُسْتَاذُ أَنَّ هَذِهِ الْمُبَادَرَةَ تُعَلِّمُ الطُّلَّابَ التَّكَافُلَ وَالأَمَانَةَ، فَيَأْخُذُ الطَّالِبُ مَا يَحْتَاجُهُ أَثْنَاءَ الدَّرْسِ ثُمَّ يُعِيدُهُ سَلِيمًا إِلَى الصُّنْدُوقِ بَعْدَ انْتِهَاءِ الْحِصَّةِ.',
+          },
+          mcqQuestions: [
+            {
+              id: 'd3_h_ev_q1',
+              number: 1,
+              questionAr: 'لِمَنْ أُعِدَّ «صُنْدُوقُ الأَقْلَامِ التَّعَاوُنِيِّ»؟',
+              optionsAr: [
+                { id: 'a', textAr: 'لِبَيْعِ الأَدَوَاتِ فِي السُّوقِ' },
+                { id: 'b', textAr: 'لِمَنْ نَسِيَ أَدَاتَهُ فِي الْبَيْتِ' },
+                { id: 'c', textAr: 'لِحِفْظِ مَفَاتِيحِ الْمَدْرَسَةِ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Kotak pena gotong royong disediakan bagi siswa yang lupa membawa alat tulis.',
+            },
+            {
+              id: 'd3_h_ev_q2',
+              number: 2,
+              questionAr: 'مَا الْقِيمَةُ الرَّئِيسِيَّةُ الَّتِي تَهْدِفُ إِلَيْهَا الْمُبَادَرَةُ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'تَعْلِيمُ التَّكَافُلِ وَالأَمَانَةِ بَيْنَ الطُّلَّابِ' },
+                { id: 'b', textAr: 'الْمُنَافَسَةُ عَلَى شِرَاءِ أَغْلَى الْحَقَائِبِ' },
+                { id: 'c', textAr: 'تَرْكُ الْكُتُبِ فِي الْفَصْلِ دَائِمًا' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Tujuan utamanya melatih kepedulian (التَّكَافُلُ) dan sikap amanah.',
+            },
+            {
+              id: 'd3_h_ev_q3',
+              number: 3,
+              questionAr: 'مَتَى يُعِيدُ الطَّالِبُ الأَدَاةَ إِلَى الصُّنْدُوقِ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'بَعْدَ شَهْرٍ كَامِلٍ' },
+                { id: 'b', textAr: 'قَبْلَ بِدَايَةِ الْحِصَّةِ' },
+                { id: 'c', textAr: 'بَعْدَ انْتِهَاءِ الْحِصَّةِ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Siswa mengembalikan alat ke kotak setelah jam pelajaran selesai.',
+            },
+            {
+              id: 'd3_h_ev_q4',
+              number: 4,
+              questionAr: 'مَا مَعْنَى كَلِمَةِ «احْتِيَاطِيَّةً» فِي النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'إِضَافِيَّةً عِنْدَ الْحَاجَةِ' },
+                { id: 'b', textAr: 'مَكْسُورَةً وَغَيْرَ صَالِحَةٍ' },
+                { id: 'c', textAr: 'غَالِيَةَ الثَّمَنِ جِدًّا' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'احْتِيَاطِيَّةً berarti cadangan/tambahan untuk keperluan mendesak.',
+            },
+            {
+              id: 'd3_h_ev_q5',
+              number: 5,
+              questionAr: 'مَا الِاسْتِنْتَاجُ الصَّحِيحُ مِنَ النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'الطَّالِبُ يَحْتَفِظُ بِقَلَمِ الصُّنْدُوقِ فِي بَيْتِهِ' },
+                { id: 'b', textAr: 'الأَدَوَاتُ الْمَدْرَسِيَّةُ وَسِيلَةٌ لِنَشْرِ التَّعَاوُنِ فِي الْفَصْلِ' },
+                { id: 'c', textAr: 'الصُّنْدُوقُ مَمْنُوعٌ عَلَى طُلَّابِ الصَّفِّ السَّابِعِ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Alat tulis dapat menjadi sarana menumbuhkan kepedulian dan amanah di kelas.',
+            },
+          ],
+          imageMatchQuestions: [
+            {
+              id: 'd3_h_ev_img1',
+              number: 1,
+              imageKey: 'fountain_pen',
+              optionsAr: [
+                { id: 'a', textAr: 'مِقَصٌّ' },
+                { id: 'b', textAr: 'قَلَمٌ' },
+                { id: 'c', textAr: 'مَبْرَاةٌ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Gambar menunjukkan pena/pulpen (قَلَمٌ).',
+            },
+            {
+              id: 'd3_h_ev_img2',
+              number: 2,
+              imageKey: 'ruler',
+              optionsAr: [
+                { id: 'a', textAr: 'مِسْطَرَةٌ' },
+                { id: 'b', textAr: 'دَفْتَرٌ' },
+                { id: 'c', textAr: 'خَرِيطَةٌ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Gambar menunjukkan penggaris (مِسْطَرَةٌ).',
+            },
+            {
+              id: 'd3_h_ev_img3',
+              number: 3,
+              imageKey: 'dictionary',
+              optionsAr: [
+                { id: 'a', textAr: 'سَبُّورَةٌ' },
+                { id: 'b', textAr: 'حَقِيبَةٌ' },
+                { id: 'c', textAr: 'مُعْجَمٌ عَرَبِيٌّ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Gambar menunjukkan kamus Arab (مُعْجَمٌ عَرَبِيٌّ).',
+            },
+          ],
+        },
+        kalam: {
+          titleAr: 'الْمُحَادَثَةُ التَّفَاعُلِيَّةُ (التَّقْيِيمُ)',
+          titleId: 'Evaluasi Percakapan Interaktif AI (4 Putaran)',
+          themeAr: 'الأَدَوَاتُ وَأَدَبُ الْعِلْمِ',
+          themeId: 'Evaluasi Peralatan Belajar & Adab Ilmu',
+          instruction: 'Jawab 4 pertanyaan AI secara lisan dan runtut dalam bahasa Arab Fusha.',
+          openingAiPromptAr: 'أَهْلًا! لِمَاذَا يَجِبُ عَلَيْنَا الْمُحَافَظَةُ عَلَى كُتُبِنَا وَأَدَوَاتِنَا الْمَدْرَسِيَّةِ؟',
+          openingAiPromptId: 'Halo! Mengapa kita harus menjaga buku-buku dan peralatan sekolah kita?',
+          topicContextForAi: 'Evaluasi Dars 3 Adab Merawat Alat Belajar (HIGH).',
+          helperVocabAr: [],
+          samplePhrasesAr: [],
+          maxTurns: 4,
+        },
+        kitabahTasks: [
+          {
+            id: 'd3_h_ev_kit1',
+            mode: 'picture-productive',
+            instruction:
+              'Tuliskan 3–4 kalimat sederhana berbahasa Arab secara mandiri tentang cara menjaga buku dan peralatan belajarmu serta manfaatnya.',
+            minSentencesHint: 'Tulis 3–4 kalimat sederhana yang padu.',
+            rubricTopic: 'Menulis 3–4 kalimat mandiri tentang peralatan belajar',
+          },
+        ],
+      },
+    },
+  },
+};

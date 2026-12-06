@@ -1,0 +1,1625 @@
+import { DarsDefinition } from '../types/elkpd';
+
+export const DARS_2: DarsDefinition = {
+  darsNumber: 2,
+  titleAr: 'الْمَرَافِقُ الْمَدْرَسِيَّةُ',
+  titleId: 'Al-Marafiq Al-Madrasiyyah (Fasilitas Sekolah)',
+  subtitle: 'Ruangan dan sarana di lingkungan madrasah beserta kata sifat dan arah lokasinya.',
+  imageUrl: '/src/assets/images/dars2_marafiq_1795087183056.jpg',
+  mahfudzat: {
+    ar: 'النَّظَافَةُ مِنَ الإِيمَانِ',
+    id: 'Kebersihan adalah sebagian dari iman.',
+    moral:
+      'Menjaga kebersihan kelas, masjid, perpustakaan, dan fasilitas sekolah mencerminkan keimanan serta akhlak mulia seorang pelajar.',
+  },
+  tiers: {
+    LOW: {
+      objectivesPerMaharah: {
+        istima:
+          'Siswa mampu menyimak 5 audio tentang fasilitas sekolah tanpa teks dan memilih jawaban berbahasa Arab murni (أ، ب، ج).',
+        kalam:
+          'Siswa mampu melakukan 1 percakapan interaktif sederhana (4 giliran) bersama AI mengenai ruangan yang ada di sekolah.',
+        qiraah:
+          'Siswa mampu membaca 1 teks fasilitas madrasah satu paragraf tanpa audio, lalu menjawab 5 soal pilihan ganda dan 3 soal mencocokkan gambar dengan mufradat.',
+        kitabah:
+          'Siswa mampu melengkapi 1 kata rumpang dan menulis 1–2 kalimat sederhana tentang fasilitas sekolah dengan bantuan kosakata.',
+      },
+      materiTitle: 'Materi Dasar Fasilitas Sekolah (الْمَرَافِقُ وَالصِّفَاتُ)',
+      materiSummary:
+        'Kita mempelajari nama-nama fasilitas madrasah yang paling sering dikunjungi (فَصْلٌ، مَكْتَبَةٌ، مَسْجِدٌ، مَقْصَفٌ، مَلْعَبٌ) beserta kata sifat sederhana seperti كَبِيرٌ/كَبِيرَةٌ dan نَظِيفٌ/نَظِيفَةٌ.',
+      grammar: {
+        title: 'Kaidah Inti: Kata Benda & Kata Sifat (Na’at)',
+        explanation:
+          'Jika nama ruangan berakhiran ta marbuthah (ة), kata sifatnya memakai ة (contoh: مَكْتَبَةٌ نَظِيفَةٌ). Jika tidak, kata sifatnya tanpa ة (contoh: فَصْلٌ كَبِيرٌ).',
+        examples: [
+          { ar: 'هَذَا فَصْلٌ نَظِيفٌ وَجَمِيلٌ.', id: 'Ini kelas yang bersih dan indah.' },
+          { ar: 'هَذِهِ مَكْتَبَةٌ كَبِيرَةٌ وَمُنَظَّمَةٌ.', id: 'Ini perpustakaan yang besar dan rapi.' },
+        ],
+      },
+      vocab: [
+        { ar: 'فَصْلٌ', translit: 'Fashlun', id: 'Ruang kelas', iconKey: 'school' },
+        { ar: 'مَكْتَبَةٌ', translit: 'Maktabatun', id: 'Perpustakaan', iconKey: 'book' },
+        { ar: 'مَسْجِدٌ', translit: 'Masjidun', id: 'Masjid', iconKey: 'home' },
+        { ar: 'مَقْصَفٌ', translit: 'Maqshafun', id: 'Kantin', iconKey: 'utensils' },
+        { ar: 'مَلْعَبٌ', translit: "Mal'abun", id: 'Lapangan bermain', iconKey: 'compass' },
+        { ar: 'حَمَّامٌ', translit: 'Hammāmun', id: 'Kamar mandi / toilet', iconKey: 'droplet' },
+        { ar: 'نَظِيفٌ / نَظِيفَةٌ', translit: 'Nazhīfun / Nazhīfatun', id: 'Bersih', iconKey: 'sparkles' },
+        { ar: 'وَاسِعٌ / وَاسِعَةٌ', translit: "Wāsi'un / Wāsi'atun", id: 'Luas', iconKey: 'maximize' },
+      ],
+      istima: {
+        objectiveAr: 'أَنْ يَسْتَمِعَ الطَّالِبُ إِلَى أَسْمَاءِ الْمَرَافِقِ وَيَخْتَارَ الْإِجَابَةَ الْعَرَبِيَّةَ الصَّحِيحَةَ.',
+        objectiveId:
+          'Siswa mampu menyimak 5 audio fasilitas sekolah secara penuh tanpa teks, lalu memilih jawaban berbahasa Arab yang tepat.',
+        instruction:
+          'Dengarkan audio dengan saksama pada setiap nomor (tanpa teks), lalu pilih jawaban أ، ب، atau ج yang sesuai.',
+        questions: [
+          {
+            id: 'd2_l_i1',
+            number: 1,
+            audioTextAr: 'هَذَا مَسْجِدٌ نَظِيفٌ فِي مَدْرَسَتِي. مَاذَا ذُكِرَ فِي الصَّوْتِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'مَلْعَبٌ وَاسِعٌ', iconKey: 'trophy' },
+              { id: 'b', textAr: 'حَمَّامٌ صَغِيرٌ', iconKey: 'droplet' },
+              { id: 'c', textAr: 'مَسْجِدٌ نَظِيفٌ', iconKey: 'mosque' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Audio menyebutkan مَسْجِدٌ نَظِيفٌ (masjid yang bersih).',
+          },
+          {
+            id: 'd2_l_i2',
+            number: 2,
+            audioTextAr: 'تِلْكَ مَكْتَبَةٌ كَبِيرَةٌ، فِيهَا كُتُبٌ كَثِيرَةٌ. أَيُّ مَكَانٍ ذُكِرَ فِي الصَّوْتِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'مَكْتَبَةٌ كَبِيرَةٌ', iconKey: 'book' },
+              { id: 'b', textAr: 'مَقْصَفٌ جَمِيلٌ', iconKey: 'utensils' },
+              { id: 'c', textAr: 'فَصْلٌ جَدِيدٌ', iconKey: 'school' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Audio menyebutkan مَكْتَبَةٌ كَبِيرَةٌ (perpustakaan yang besar).',
+          },
+          {
+            id: 'd2_l_i3',
+            number: 3,
+            audioTextAr: 'فَصْلِي جَمِيلٌ وَمُرَتَّبٌ. كَيْفَ الْفَصْلُ فِي الصَّوْتِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'صَغِيرٌ جِدًّا', iconKey: 'box' },
+              { id: 'b', textAr: 'جَمِيلٌ وَمُرَتَّبٌ', iconKey: 'school' },
+              { id: 'c', textAr: 'بَعِيدٌ عَنِ الْمَدْرَسَةِ', iconKey: 'map' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Kelasku indah dan tertata rapi (جَمِيلٌ وَمُرَتَّبٌ).',
+          },
+          {
+            id: 'd2_l_i4',
+            number: 4,
+            audioTextAr: 'هَذَا مَقْصَفُ الْمَدْرَسَةِ، فِيهِ طَعَامٌ صِحِّيٌّ. مَاذَا فِي مَقْصَفِ الْمَدْرَسَةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'كُتُبٌ عَرَبِيَّةٌ', iconKey: 'book' },
+              { id: 'b', textAr: 'سَبُّورَةٌ بَيْضَاءُ', iconKey: 'board' },
+              { id: 'c', textAr: 'طَعَامٌ صِحِّيٌّ', iconKey: 'utensils' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Di kantin sekolah terdapat makanan sehat (طَعَامٌ صِحِّيٌّ).',
+          },
+          {
+            id: 'd2_l_i5',
+            number: 5,
+            audioTextAr: 'أَمَامَ الْفَصْلِ مَلْعَبٌ وَاسِعٌ. أَيْنَ الْمَلْعَبُ الْوَاسِعُ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'أَمَامَ الْفَصْلِ', iconKey: 'compass' },
+              { id: 'b', textAr: 'وَرَاءَ الْمَسْجِدِ', iconKey: 'mosque' },
+              { id: 'c', textAr: 'فِي الْحَمَّامِ', iconKey: 'droplet' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Lapangan yang luas berada di depan kelas (أَمَامَ الْفَصْلِ).',
+          },
+        ],
+      },
+      kalam: {
+        objectiveAr: 'أَنْ يُجْرِيَ الطَّالِبُ مُحَادَثَةً تَفَاعُلِيَّةً بَسِيطَةً عَنِ الْمَرَافِقِ الْمَدْرَسِيَّةِ.',
+        objectiveId:
+          'Siswa mampu melakukan 1 percakapan interaktif sederhana (4 giliran) bersama AI mengenai fasilitas yang ada di sekolah.',
+        instruction:
+          'Putar pertanyaan pembuka dari AI, lalu jawab dengan rekaman suara bahasa Arab yang jelas selama 4 giliran.',
+        scenarioTitle: 'Percakapan Interaktif Fasilitas Sekolah Dasar',
+        themeAr: 'الْمَرَافِقُ الْمَدْرَسِيَّةُ',
+        themeId: 'Fasilitas Sekolah Dasar',
+        openingAiPromptAr: 'أَهْلًا! مَاذَا فِي مَدْرَسَتِكَ؟ هَلْ فِيهَا مَسْجِدٌ أَوْ مَكْتَبَةٌ؟',
+        openingAiPromptId: 'Halo! Apa saja yang ada di sekolahmu? Apakah ada masjid atau perpustakaan?',
+        topicContextForAi: 'Dars 2 Fasilitas Sekolah Dasar (LOW): kelas, masjid, perpustakaan, kantin, lapangan.',
+        helperVocabAr: ['فِي مَدْرَسَتِي', 'فَصْلٌ', 'مَكْتَبَةٌ', 'مَسْجِدٌ', 'نَظِيفٌ', 'جَمِيلٌ'],
+        samplePhrasesAr: [
+          'فِي مَدْرَسَتِي مَسْجِدٌ نَظِيفٌ',
+          'هَذِهِ مَكْتَبَةٌ كَبِيرَةٌ',
+          'فَصْلِي جَمِيلٌ وَنَظِيفٌ',
+        ],
+        maxStudentTurns: 4,
+      },
+      qiraah: {
+        objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً وَاحِدَةً عَنِ الْمَرَافِقِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+        objectiveId:
+          'Siswa mampu membaca 1 paragraf tentang fasilitas sekolah secara mandiri tanpa audio, menjawab 5 soal pilihan ganda, dan mencocokkan 3 gambar.',
+        instruction:
+          'Bacalah teks satu paragraf berikut secara mandiri, kemudian selesaikan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+        passage: {
+          id: 'd2_l_p1',
+          titleAr: 'مَدْرَسَتِي جَمِيلَةٌ',
+          titleId: 'Sekolahku Indah',
+          paragraphAr:
+            'هَذِهِ مَدْرَسَتِي، هِيَ كَبِيرَةٌ وَنَظِيفَةٌ. فِي مَدْرَسَتِي فَصْلٌ جَمِيلٌ وَمَكْتَبَةٌ وَاسِعَةٌ فِيهَا كُتُبٌ كَثِيرَةٌ. وَفِي الْمَدْرَسَةِ أَيْضًا مَسْجِدٌ نَظِيفٌ نُصَلِّي فِيهِ الظُّهْرَ وَمَقْصَفٌ صِحِّيٌّ وَمَلْعَبٌ كَبِيرٌ، وَنَحْنُ نُحِبُّ مَدْرَسَتَنَا كَثِيرًا.',
+        },
+        mcqQuestions: [
+          {
+            id: 'd2_l_q1',
+            number: 1,
+            questionAr: 'كَيْفَ الْمَدْرَسَةُ فِي النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'صَغِيرَةٌ وَقَدِيمَةٌ' },
+              { id: 'b', textAr: 'كَبِيرَةٌ وَنَظِيفَةٌ' },
+              { id: 'c', textAr: 'ضَيِّقَةٌ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Teks menyebutkan هِيَ كَبِيرَةٌ وَنَظِيفَةٌ.',
+          },
+          {
+            id: 'd2_l_q2',
+            number: 2,
+            questionAr: 'مَا صِفَةُ الْمَكْتَبَةِ فِي النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'وَاسِعَةٌ' },
+              { id: 'b', textAr: 'صَغِيرَةٌ' },
+              { id: 'c', textAr: 'مُغْلَقَةٌ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Perpustakaan digambarkan luas (وَمَكْتَبَةٌ وَاسِعَةٌ).',
+          },
+          {
+            id: 'd2_l_q3',
+            number: 3,
+            questionAr: 'مَاذَا يُوجَدُ فِي الْمَكْتَبَةِ حَسَبَ النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'طَعَامٌ وَشَرَابٌ' },
+              { id: 'b', textAr: 'حَوَاسِيبُ قَدِيمَةٌ' },
+              { id: 'c', textAr: 'كُتُبٌ كَثِيرَةٌ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Di perpustakaan terdapat banyak buku (فِيهَا كُتُبٌ كَثِيرَةٌ).',
+          },
+          {
+            id: 'd2_l_q4',
+            number: 4,
+            questionAr: 'أَيْنَ يُصَلِّي الطُّلَّابُ الظُّهْرَ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فِي الْمَلْعَبِ' },
+              { id: 'b', textAr: 'فِي الْمَسْجِدِ النَّظِيفِ' },
+              { id: 'c', textAr: 'فِي الْمَقْصَفِ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Siswa shalat Zuhur di masjid yang bersih (مَسْجِدٌ نَظِيفٌ نُصَلِّي فِيهِ الظُّهْرَ).',
+          },
+          {
+            id: 'd2_l_q5',
+            number: 5,
+            questionAr: 'مَا مَعْنَى كَلِمَةِ «نَظِيفٌ»؟',
+            optionsAr: [
+              { id: 'a', textAr: 'طَاهِرٌ وَمُرَتَّبٌ' },
+              { id: 'b', textAr: 'وَسِخٌ' },
+              { id: 'c', textAr: 'قَدِيمٌ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'نَظِيفٌ bermakna bersih dan terawat (طَاهِرٌ وَمُرَتَّبٌ).',
+          },
+        ],
+        imageMatchQuestions: [
+          {
+            id: 'd2_l_img1',
+            number: 1,
+            imageKey: 'mosque',
+            optionsAr: [
+              { id: 'a', textAr: 'فَصْلٌ' },
+              { id: 'b', textAr: 'مَسْجِدٌ' },
+              { id: 'c', textAr: 'مَقْصَفٌ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Gambar menunjukkan bangunan masjid berkubah (مَسْجِدٌ).',
+          },
+          {
+            id: 'd2_l_img2',
+            number: 2,
+            imageKey: 'library',
+            optionsAr: [
+              { id: 'a', textAr: 'مَكْتَبَةٌ' },
+              { id: 'b', textAr: 'مَلْعَبٌ' },
+              { id: 'c', textAr: 'حَمَّامٌ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Gambar menunjukkan ruang perpustakaan dengan rak-rak buku (مَكْتَبَةٌ).',
+          },
+          {
+            id: 'd2_l_img3',
+            number: 3,
+            imageKey: 'canteen',
+            optionsAr: [
+              { id: 'a', textAr: 'حَدِيقَةٌ' },
+              { id: 'b', textAr: 'فَصْلٌ' },
+              { id: 'c', textAr: 'مَقْصَفٌ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Gambar menunjukkan kantin sekolah dengan makanan dan minuman (مَقْصَفٌ).',
+          },
+        ],
+      },
+      kitabah: {
+        objectiveAr: 'أَنْ يَكْمِلَ الطَّالِبُ الْكَلِمَةَ النَّاقِصَةَ وَيَكْتُبَ جُمْلَةً بَسِيطَةً عَنِ الْمَرَافِقِ.',
+        objectiveId: 'Siswa mampu mengisi 1 kata rumpang dan menulis kalimat pendek tentang fasilitas sekolah.',
+        instruction: 'Perhatikan rumpang dan gambar, lalu tuliskan jawabanmu menggunakan papan ketik Arab.',
+        tasks: [
+          {
+            id: 'd2_l_k1',
+            mode: 'picture-guided',
+            instruction: 'Lengkapi 1 kata rumpang yang menjelaskan tempat membaca buku di sekolah.',
+            imageUrl: '/src/assets/images/dars2_marafiq_1795087183056.jpg',
+            imageCaption: 'Lingkungan fasilitas Madrasah Tsanawiyah',
+            blankPrompt: {
+              beforeAr: 'هَذِهِ',
+              afterAr: 'وَاسِعَةٌ وَنَظِيفَةٌ.',
+              blankLabel: 'Ketik: مَكْتَبَةٌ',
+            },
+            helperVocabAr: ['مَكْتَبَةٌ', 'مَدْرَسَةٌ'],
+            exampleAr: 'مَكْتَبَةٌ',
+            expectedAnswersAr: ['مكتبة', 'هذه مكتبة واسعة ونظيفة'],
+            rubricTopic: 'Mengisi kata rumpang fasilitas sekolah',
+          },
+          {
+            id: 'd2_l_k2',
+            mode: 'picture-guided',
+            instruction: 'Salin atau tulis 1 kalimat pendek tentang ruangan yang ada di sekolahmu.',
+            imageUrl: '/src/assets/images/dars2_marafiq_1795087183056.jpg',
+            imageCaption: 'Masjid, kelas, dan lapangan madrasah',
+            helperVocabAr: ['فِي مَدْرَسَتِي', 'مَسْجِدٌ نَظِيفٌ', 'فَصْلٌ جَمِيلٌ'],
+            exampleAr: 'فِي مَدْرَسَتِي مَسْجِدٌ نَظِيفٌ.',
+            expectedAnswersAr: ['في مدرستي مسجد نظيف', 'في مدرستي فصل جميل', 'في مدرستي'],
+            minSentencesHint: 'Cukup 1 kalimat sederhana yang jelas.',
+            rubricTopic: 'Menulis 1 kalimat fasilitas sekolah',
+          },
+        ],
+      },
+      evaluasi: {
+        istimaQuestions: [
+          {
+            id: 'd2_l_ev_i1',
+            number: 1,
+            audioPromptAr: 'هَذِهِ مَكْتَبَةٌ نَظِيفَةٌ، نَقْرَأُ فِيهَا الْكُتُبَ. أَيْنَ نَقْرَأُ الْكُتُبَ؟',
+            options: [
+              { id: 'a', textAr: 'فِي الْمَلْعَبِ' },
+              { id: 'b', textAr: 'فِي الْمَكْتَبَةِ' },
+              { id: 'c', textAr: 'فِي الْحَمَّامِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Kita membaca buku di perpustakaan (فِي الْمَكْتَبَةِ).',
+          },
+          {
+            id: 'd2_l_ev_i2',
+            number: 2,
+            audioPromptAr: 'هَذَا فَصْلٌ كَبِيرٌ، فِيهِ سَبُّورَةٌ وَمَقَاعِدُ. مَاذَا فِي الْفَصْلِ؟',
+            options: [
+              { id: 'a', textAr: 'سَبُّورَةٌ وَمَقَاعِدُ' },
+              { id: 'b', textAr: 'طَعَامٌ وَشَرَابٌ' },
+              { id: 'c', textAr: 'أَشْجَارٌ كَبِيرَةٌ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Di dalam kelas terdapat papan tulis dan bangku-bangku.',
+          },
+          {
+            id: 'd2_l_ev_i3',
+            number: 3,
+            audioPromptAr: 'الْمَسْجِدُ جَانِبَ الْمَكْتَبَةِ، نُصَلِّي فِيهِ الظُّهْرَ. أَيْنَ يَقَعُ الْمَسْجِدُ؟',
+            options: [
+              { id: 'a', textAr: 'أَمَامَ السُّوقِ' },
+              { id: 'b', textAr: 'خَارِجَ الْمَدْرَسَةِ' },
+              { id: 'c', textAr: 'جَانِبَ الْمَكْتَبَةِ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Masjid berada di samping perpustakaan (جَانِبَ الْمَكْتَبَةِ).',
+          },
+          {
+            id: 'd2_l_ev_i4',
+            number: 4,
+            audioPromptAr: 'نَلْعَبُ كُرَةَ الْقَدَمِ فِي الْمَلْعَبِ الْوَاسِعِ. كَيْفَ الْمَلْعَبُ فِي الصَّوْتِ؟',
+            options: [
+              { id: 'a', textAr: 'ضَيِّقٌ' },
+              { id: 'b', textAr: 'وَاسِعٌ' },
+              { id: 'c', textAr: 'صَغِيرٌ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Audio menyebutkan فِي الْمَلْعَبِ الْوَاسِعِ (luas).',
+          },
+          {
+            id: 'd2_l_ev_i5',
+            number: 5,
+            audioPromptAr: 'فِي الْمَقْصَفِ خُبْزٌ وَحَلِيبٌ طَازَجٌ. أَيْنَ الْخُبْزُ وَالْحَلِيبُ؟',
+            options: [
+              { id: 'a', textAr: 'فِي الْمَقْصَفِ' },
+              { id: 'b', textAr: 'فِي الْفَصْلِ' },
+              { id: 'c', textAr: 'فِي الْمَسْجِدِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Roti dan susu segar tersedia di kantin (فِي الْمَقْصَفِ).',
+          },
+          {
+            id: 'd2_l_ev_i6',
+            number: 6,
+            audioPromptAr: 'الْحَمَّامُ نَظِيفٌ، نَتَوَضَّأُ فِيهِ قَبْلَ الصَّلَاةِ. كَيْفَ حَالُ الْحَمَّامِ؟',
+            options: [
+              { id: 'a', textAr: 'وَسِخٌ' },
+              { id: 'b', textAr: 'مُغْلَقٌ' },
+              { id: 'c', textAr: 'نَظِيفٌ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Kamar mandi dalam keadaan bersih (نَظِيفٌ).',
+          },
+          {
+            id: 'd2_l_ev_i7',
+            number: 7,
+            audioPromptAr: 'غُرْفَةُ الأَسَاتِذَةِ أَمَامَ السَّاحَةِ. أَيْنَ غُرْفَةُ الأَسَاتِذَةِ؟',
+            options: [
+              { id: 'a', textAr: 'وَرَاءَ الْمَلْعَبِ' },
+              { id: 'b', textAr: 'أَمَامَ السَّاحَةِ' },
+              { id: 'c', textAr: 'فِي الطَّابَقِ الثَّالِثِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Ruang guru berada di depan halaman (أَمَامَ السَّاحَةِ).',
+          },
+          {
+            id: 'd2_l_ev_i8',
+            number: 8,
+            audioPromptAr: 'يَجْلِسُ الْمُدِيرُ فِي غُرْفَةِ الْمُدِيرِ. مَنْ يَجْلِسُ فِي غُرْفَةِ الْمُدِيرِ؟',
+            options: [
+              { id: 'a', textAr: 'الْمُدِيرُ' },
+              { id: 'b', textAr: 'الْحَارِسُ' },
+              { id: 'c', textAr: 'الطَّبِيبُ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Kepala sekolah (الْمُدِيرُ) duduk di ruang kepala sekolah.',
+          },
+          {
+            id: 'd2_l_ev_i9',
+            number: 9,
+            audioPromptAr: 'فِي مَعْمَلِ الْحَاسُوبِ حَوَاسِيبُ جَدِيدَةٌ. مَاذَا فِي مَعْمَلِ الْحَاسُوبِ؟',
+            options: [
+              { id: 'a', textAr: 'أَزْهَارٌ مُلَوَّنَةٌ' },
+              { id: 'b', textAr: 'أَسِرَّةٌ لِلنَّوْمِ' },
+              { id: 'c', textAr: 'حَوَاسِيبُ جَدِيدَةٌ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Di lab komputer terdapat komputer-komputer baru.',
+          },
+          {
+            id: 'd2_l_ev_i10',
+            number: 10,
+            audioPromptAr: 'نُحَافِظُ عَلَى نَظَافَةِ مَدْرَسَتِنَا كُلَّ يَوْمٍ. عَلَى مَاذَا نُحَافِظُ كُلَّ يَوْمٍ؟',
+            options: [
+              { id: 'a', textAr: 'عَلَى اللَّعِبِ فَقَطْ' },
+              { id: 'b', textAr: 'عَلَى نَظَافَةِ الْمَدْرَسَةِ' },
+              { id: 'c', textAr: 'عَلَى التَّأَخُّرِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Kita menjaga kebersihan sekolah setiap hari.',
+          },
+        ],
+        qiraah: {
+          objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً قَصِيرَةً عَنِ الْمَرَافِقِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+          objectiveId: 'Bacalah 1 paragraf evaluasi fasilitas sekolah berikut tanpa audio, lalu kerjakan 5 soal pilihan ganda dan 3 soal gambar.',
+          instruction: 'Baca teks dengan saksama, lalu jawab 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+          passage: {
+            id: 'd2_l_ev_p1',
+            titleAr: 'فِي مَدْرَسَتِنَا مَرَافِقُ جَمِيلَةٌ',
+            titleId: 'Fasilitas Indah di Sekolah Kami',
+            paragraphAr:
+              'مَدْرَسَتُنَا كَبِيرَةٌ وَجَمِيلَةٌ. فِيهَا فَصْلٌ نَظِيفٌ لِلدِّرَاسَةِ، وَمَكْتَبَةٌ كَبِيرَةٌ فِيهَا كُتُبٌ مُفِيدَةٌ. أَمَامَ الْفَصْلِ مَلْعَبٌ وَاسِعٌ نَلْعَبُ فِيهِ الرِّيَاضَةَ، وَجَانِبَ الْمَكْتَبَةِ مَسْجِدٌ نَظِيفٌ وَحَمَّامٌ طَاهِرٌ نَتَوَضَّأُ فِيهِ قَبْلَ الصَّلَاةِ.',
+          },
+          mcqQuestions: [
+            {
+              id: 'd2_l_ev_q1',
+              number: 1,
+              questionAr: 'مَاذَا فِي الْمَكْتَبَةِ حَسَبَ النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'طَعَامٌ وَعَصِيرٌ' },
+                { id: 'b', textAr: 'كُتُبٌ مُفِيدَةٌ' },
+                { id: 'c', textAr: 'حَوَاسِيبُ قَدِيمَةٌ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Di perpustakaan terdapat buku-buku yang bermanfaat (كُتُبٌ مُفِيدَةٌ).',
+            },
+            {
+              id: 'd2_l_ev_q2',
+              number: 2,
+              questionAr: 'أَيْنَ الْمَلْعَبُ الْوَاسِعُ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'أَمَامَ الْفَصْلِ' },
+                { id: 'b', textAr: 'وَرَاءَ الْمَسْجِدِ' },
+                { id: 'c', textAr: 'دَاخِلَ الْمَكْتَبَةِ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Lapangan yang luas berada di depan kelas (أَمَامَ الْفَصْلِ).',
+            },
+            {
+              id: 'd2_l_ev_q3',
+              number: 3,
+              questionAr: 'أَيْنَ يَقَعُ الْمَسْجِدُ فِي النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'خَارِجَ الْمَدْرَسَةِ' },
+                { id: 'b', textAr: 'فِي الطَّابَقِ الثَّالِثِ' },
+                { id: 'c', textAr: 'جَانِبَ الْمَكْتَبَةِ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Masjid terletak di samping perpustakaan (وَجَانِبَ الْمَكْتَبَةِ مَسْجِدٌ نَظِيفٌ).',
+            },
+            {
+              id: 'd2_l_ev_q4',
+              number: 4,
+              questionAr: 'مَاذَا يَفْعَلُ الطُّلَّابُ فِي الْحَمَّامِ قَبْلَ الصَّلَاةِ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'يَتَوَضَّئُونَ فِيهِ' },
+                { id: 'b', textAr: 'يَقْرَءُونَ الْقِصَصَ' },
+                { id: 'c', textAr: 'يَتَنَاوَلُونَ الْخُبْزَ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Siswa berwudhu sebelum shalat (نَتَوَضَّأُ فِيهِ قَبْلَ الصَّلَاةِ).',
+            },
+            {
+              id: 'd2_l_ev_q5',
+              number: 5,
+              questionAr: 'مَا مَعْنَى كَلِمَةِ «جَانِبَ» فِي النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'بَعِيدٌ جِدًّا' },
+                { id: 'b', textAr: 'بِقُرْبٍ مِنْ طَرَفِ الْمَكَانِ' },
+                { id: 'c', textAr: 'تَحْتَ الأَرْضِ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'جَانِبَ berarti di samping / di sebelah tempat tersebut.',
+            },
+          ],
+          imageMatchQuestions: [
+            {
+              id: 'd2_l_ev_img1',
+              number: 1,
+              imageKey: 'classroom',
+              optionsAr: [
+                { id: 'a', textAr: 'مَقْصَفٌ' },
+                { id: 'b', textAr: 'مَلْعَبٌ' },
+                { id: 'c', textAr: 'فَصْلٌ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Gambar menunjukkan ruang kelas dengan papan tulis dan meja belajar (فَصْلٌ).',
+            },
+            {
+              id: 'd2_l_ev_img2',
+              number: 2,
+              imageKey: 'sports_field',
+              optionsAr: [
+                { id: 'a', textAr: 'مَلْعَبٌ' },
+                { id: 'b', textAr: 'مَسْجِدٌ' },
+                { id: 'c', textAr: 'حَمَّامٌ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Gambar menunjukkan lapangan olahraga sekolah dengan gawang dan bola (مَلْعَبٌ).',
+            },
+            {
+              id: 'd2_l_ev_img3',
+              number: 3,
+              imageKey: 'bathroom',
+              optionsAr: [
+                { id: 'a', textAr: 'مَكْتَبَةٌ' },
+                { id: 'b', textAr: 'حَمَّامٌ' },
+                { id: 'c', textAr: 'حَدِيقَةٌ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Gambar menunjukkan kamar mandi / tempat cuci tangan yang bersih (حَمَّامٌ).',
+            },
+          ],
+        },
+        kalam: {
+          titleAr: 'الْمُحَادَثَةُ التَّفَاعُلِيَّةُ (التَّقْيِيمُ)',
+          titleId: 'Evaluasi Percakapan Interaktif AI (4 Putaran)',
+          themeAr: 'الْمَرَافِقُ الْمَدْرَسِيَّةُ',
+          themeId: 'Evaluasi Fasilitas Sekolah Dasar',
+          instruction: 'Jawab 4 pertanyaan AI secara lisan tentang ruangan dan fasilitas sekolahmu.',
+          openingAiPromptAr: 'أَهْلًا! كَيْفَ مَدْرَسَتُكَ؟ وَمَاذَا يُوجَدُ فِيهَا؟',
+          openingAiPromptId: 'Halo! Bagaimana sekolahmu? Dan apa saja yang ada di dalamnya?',
+          topicContextForAi: 'Evaluasi Dars 2 Fasilitas Sekolah Dasar (LOW).',
+          helperVocabAr: ['مَدْرَسَتِي', 'فَصْلٌ', 'مَسْجِدٌ', 'مَكْتَبَةٌ', 'نَظِيفٌ'],
+          samplePhrasesAr: ['مَدْرَسَتِي جَمِيلَةٌ وَنَظِيفَةٌ', 'فِي مَدْرَسَتِي مَسْجِدٌ كَبِيرٌ'],
+          maxTurns: 4,
+        },
+        kitabahTasks: [
+          {
+            id: 'd2_l_ev_kit1',
+            mode: 'picture-guided',
+            instruction: 'Isi 1 kata yang hilang untuk melengkapi kalimat tentang masjid sekolah.',
+            blankPrompt: {
+              beforeAr: 'فِي مَدْرَسَتِي',
+              afterAr: 'نَظِيفٌ وَكَبِيرٌ.',
+              blankLabel: 'Ketik: مَسْجِدٌ',
+            },
+            helperVocabAr: ['مَسْجِدٌ', 'فَصْلٌ'],
+            exampleAr: 'مَسْجِدٌ',
+            expectedAnswersAr: ['مسجد', 'فصل', 'في مدرستي مسجد نظيف وكبير'],
+            rubricTopic: 'Melengkapi kalimat fasilitas sekolah',
+          },
+          {
+            id: 'd2_l_ev_kit2',
+            mode: 'picture-guided',
+            instruction: 'Tuliskan 1 kalimat sederhana tentang fasilitas sekolah yang kamu sukai.',
+            helperVocabAr: ['أُحِبُّ', 'الْمَكْتَبَةَ', 'الْمَسْجِدَ', 'نَظِيفٌ'],
+            exampleAr: 'أُحِبُّ الْمَكْتَبَةَ لِأَنَّهَا وَاسِعَةٌ.',
+            minSentencesHint: 'Cukup 1 kalimat sederhana.',
+            rubricTopic: 'Menulis 1 kalimat fasilitas favorit',
+          },
+        ],
+      },
+    },
+
+    MIDDLE: {
+      objectivesPerMaharah: {
+        istima:
+          'Siswa mampu menyimak 5 audio tentang posisi dan fungsi fasilitas sekolah tanpa teks lalu memilih jawaban berbahasa Arab murni (أ، ب، ج).',
+        kalam:
+          'Siswa mampu melakukan 1 percakapan interaktif 4 giliran bersama AI tentang lokasi fasilitas madrasah.',
+        qiraah:
+          'Siswa mampu membaca 1 teks menengah satu paragraf tanpa audio, menjawab 5 soal pilihan ganda, dan mencocokkan 3 gambar dengan kosakata fasilitas.',
+        kitabah:
+          'Siswa mampu menulis 2–3 kalimat kontekstual mengenai lokasi dan fungsi fasilitas madrasah.',
+      },
+      materiTitle: 'Materi Menengah Fasilitas Sekolah (ظَرْفُ الْمَكَانِ)',
+      materiSummary:
+        'Pada tingkat menengah, kita menggabungkan nama ruangan madrasah dengan keterangan lokasi (أَمَامَ di depan, وَرَاءَ di belakang, جَانِبَ di samping, بَيْنَ di antara) serta fungsi kegiatannya.',
+      grammar: {
+        title: 'Kaidah Inti: Keterangan Lokasi (Zharaf Makan) + Kasrah',
+        explanation:
+          'Kata benda setelah keterangan tempat (أَمَامَ، وَرَاءَ، جَانِبَ، بَيْنَ) berakhiran kasrah (ـِ), misalnya: أَمَامَ الْفَصْلِ dan جَانِبَ الْمَسْجِدِ.',
+        examples: [
+          { ar: 'تَقَعُ الْمَكْتَبَةُ جَانِبَ غُرْفَةِ الأَسَاتِذَةِ.', id: 'Perpustakaan terletak di samping ruang guru.' },
+          { ar: 'الْمَلْعَبُ الْوَاسِعُ بَيْنَ الْمَقْصَفِ وَالْمَسْجِدِ.', id: 'Lapangan yang luas berada di antara kantin dan masjid.' },
+        ],
+      },
+      vocab: [
+        { ar: 'غُرْفَةُ الْمُدِيرِ', translit: 'Ghurfatul-mudīr', id: 'Ruang kepala madrasah', iconKey: 'briefcase' },
+        { ar: 'غُرْفَةُ الأَسَاتِذَةِ', translit: 'Ghurfatul-asātidzah', id: 'Ruang dewan guru', iconKey: 'users' },
+        { ar: 'مَعْمَلُ الْعُلُومِ', translit: "Ma'malul-'ulūm", id: 'Laboratorium IPA', iconKey: 'flask' },
+        { ar: 'مَعْمَلُ الْحَاسُوبِ', translit: "Ma'malul-hāsūb", id: 'Lab komputer', iconKey: 'laptop' },
+        { ar: 'سَاحَةُ الْمَدْرَسَةِ', translit: 'Sāhatul-madrasah', id: 'Halaman upacara', iconKey: 'compass' },
+        { ar: 'أَمَامَ / وَرَاءَ', translit: 'Amāma / Warā’a', id: 'Di depan / Di belakang', iconKey: 'compass' },
+        { ar: 'جَانِبَ / بَيْنَ', translit: 'Jāniba / Baina', id: 'Di samping / Di antara', iconKey: 'map' },
+        { ar: 'مُكَيَّفٌ / مُرَتَّبٌ', translit: 'Mukayyafun / Murattabun', id: 'Ber-AC / Tertata rapi', iconKey: 'sparkles' },
+      ],
+      istima: {
+        objectiveAr: 'أَنْ يَسْتَمِعَ الطَّالِبُ إِلَى مَوَاقِعِ الْمَرَافِقِ وَوَظَائِفِهَا وَيُجِيبَ بِالْعَرَبِيَّةِ.',
+        objectiveId: 'Siswa mampu menentukan lokasi dan fungsi fasilitas sekolah dari 5 audio berbahasa Arab murni tanpa teks.',
+        instruction:
+          'Putar audio pada setiap nomor (tanpa teks), simak pertanyaannya, lalu pilih jawaban أ، ب، atau ج yang tepat.',
+        questions: [
+          {
+            id: 'd2_m_i1',
+            number: 1,
+            audioTextAr: 'تَقَعُ غُرْفَةُ الأَسَاتِذَةِ بَيْنَ غُرْفَةِ الْمُدِيرِ وَالْمَكْتَبَةِ. أَيْنَ تَقَعُ غُرْفَةُ الأَسَاتِذَةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'وَرَاءَ الْمَلْعَبِ الْكَبِيرِ' },
+              { id: 'b', textAr: 'بَيْنَ غُرْفَةِ الْمُدِيرِ وَالْمَكْتَبَةِ' },
+              { id: 'c', textAr: 'بَعِيدًا عَنِ الْمَدْرَسَةِ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Ruang guru terletak di antara ruang kepala sekolah dan perpustakaan.',
+          },
+          {
+            id: 'd2_m_i2',
+            number: 2,
+            audioTextAr: 'يُجْرِي طُلَّابُ الصَّفِّ السَّابِعِ التَّجَارِبَ الْعِلْمِيَّةَ فِي مَعْمَلِ الْعُلُومِ. أَيْنَ يُجْرِي الطُّلَّابُ التَّجَارِبَ الْعِلْمِيَّةَ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فِي مَعْمَلِ الْعُلُومِ' },
+              { id: 'b', textAr: 'فِي الْمَقْصَفِ الصَّغِيرِ' },
+              { id: 'c', textAr: 'فِي سَاحَةِ الْمَلْعَبِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Eksperimen ilmiah dilakukan di laboratorium IPA (مَعْمَلُ الْعُلُومِ).',
+          },
+          {
+            id: 'd2_m_i3',
+            number: 3,
+            audioTextAr: 'فِي مَكْتَبَتِنَا كُتُبٌ عَرَبِيَّةٌ وَكَرَاسِيُّ مُرَتَّبَةٌ، وَالْقَاعَةُ مُكَيَّفَةٌ وَهَادِئَةٌ. كَيْفَ حَالُ الْمَكْتَبَةِ فِي الصَّوْتِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'حَارَّةٌ وَمُزْدَحِمَةٌ' },
+              { id: 'b', textAr: 'لَيْسَ فِيهَا كَرَاسِيُّ' },
+              { id: 'c', textAr: 'مُكَيَّفَةٌ وَهَادِئَةٌ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Perpustakaan ber-AC dan tenang (مُكَيَّفَةٌ وَهَادِئَةٌ).',
+          },
+          {
+            id: 'd2_m_i4',
+            number: 4,
+            audioTextAr: 'تَقَعُ حَدِيقَةُ الْمَدْرَسَةِ أَمَامَ مَعْمَلِ الْحَاسُوبِ. أَيْنَ حَدِيقَةُ الْمَدْرَسَةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'أَمَامَ مَعْمَلِ الْحَاسُوبِ' },
+              { id: 'b', textAr: 'وَرَاءَ الْحَمَّامِ' },
+              { id: 'c', textAr: 'دَاخِلَ غُرْفَةِ الْمُدِيرِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Taman sekolah terletak di depan lab komputer.',
+          },
+          {
+            id: 'd2_m_i5',
+            number: 5,
+            audioTextAr: 'فِي الْوَحْدَةِ الصِّحِّيَّةِ مُمَرِّضَةٌ تُسَاعِدُ الطُّلَّابَ الْمَرْضَى وَقْتَ الدِّرَاسَةِ. مَا عَمَلُ الْمُمَرِّضَةِ فِي الْوَحْدَةِ الصِّحِّيَّةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'تُدَرِّسُ الرِّيَاضِيَّاتِ' },
+              { id: 'b', textAr: 'تُسَاعِدُ الطُّلَّابَ الْمَرْضَى' },
+              { id: 'c', textAr: 'تَبِيعُ الْكُتُبَ الْمَدْرَسِيَّةَ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Perawat di UKS membantu siswa yang sakit.',
+          },
+        ],
+      },
+      kalam: {
+        objectiveAr: 'أَنْ يَتَحَاوَرَ الطَّالِبُ مَعَ الْمُسَاعِدِ الذَّكِيِّ حَوْلَ مَوَاقِعِ الْمَرَافِقِ وَوَظَائِفِهَا.',
+        objectiveId:
+          'Siswa mampu melakukan 1 percakapan interaktif 4 giliran bersama AI mengenai letak dan fungsi fasilitas di sekolah.',
+        instruction:
+          'Dengarkan pertanyaan AI dan balas menggunakan keterangan tempat (أَمَامَ، وَرَاءَ، جَانِبَ، بَيْنَ) selama 4 giliran.',
+        scenarioTitle: 'Percakapan Interaktif Fasilitas Sekolah Menengah',
+        themeAr: 'الْمَرَافِقُ وَالْمَوَاقِعُ',
+        themeId: 'Fasilitas & Lokasi Sekolah',
+        openingAiPromptAr: 'أَهْلًا! أَيْنَ تَقَعُ الْمَكْتَبَةُ فِي مَدْرَسَتِكَ، وَمَاذَا تَفْعَلُ فِيهَا؟',
+        openingAiPromptId: 'Halo! Di mana letak perpustakaan di sekolahmu, dan apa yang kamu lakukan di sana?',
+        topicContextForAi: 'Dars 2 Fasilitas Sekolah Menengah (MIDDLE): zharaf makan dan fungsi ruangan.',
+        helperVocabAr: ['أَمَامَ', 'وَرَاءَ', 'جَانِبَ', 'بَيْنَ', 'مَعْمَلُ الْحَاسُوبِ'],
+        samplePhrasesAr: [],
+        maxStudentTurns: 4,
+      },
+      qiraah: {
+        objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً مُتَوَسِّطَةً عَنِ الْمَرَافِقِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+        objectiveId:
+          'Siswa mampu membaca 1 paragraf menengah tanpa audio, menjawab 5 soal pilihan ganda, dan mencocokkan 3 gambar dengan kosakata fasilitas.',
+        instruction: 'Bacalah teks satu paragraf berikut dengan teliti, kemudian kerjakan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+        passage: {
+          id: 'd2_m_p1',
+          titleAr: 'جَوْلَةٌ فِي مَدْرَسَتِنَا',
+          titleId: 'Berkeliling di Madrasah Kami',
+          paragraphAr:
+            'مَدْرَسَتُنَا مُنَظَّمَةٌ جِدًّا وَجَمِيلَةٌ. تَقَعُ غُرْفَةُ الْمُدِيرِ أَمَامَ السَّاحَةِ، وَجَانِبَهَا غُرْفَةُ الأَسَاتِذَةِ. فِي الطَّابَقِ الثَّانِي مَعْمَلُ الْحَاسُوبِ وَمَعْمَلُ الْعُلُومِ اللَّذَانِ يُسَاعِدَانِ الطُّلَّابَ فِي الدِّرَاسَةِ الْعَمَلِيَّةِ. وَبَيْنَ الْمَسْجِدِ وَالْمَقْصَفِ مَلْعَبٌ وَاسِعٌ يَتَدَرَّبُ فِيهِ الطُّلَّابُ كُلَّ عَصْرٍ، وَأَمَامَ الْمَبْنَى حَدِيقَةٌ خَضْرَاءُ جَمِيلَةٌ.',
+        },
+        mcqQuestions: [
+          {
+            id: 'd2_m_q1',
+            number: 1,
+            questionAr: 'أَيْنَ تَقَعُ غُرْفَةُ الْمُدِيرِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فِي الطَّابَقِ الثَّانِي' },
+              { id: 'b', textAr: 'بَيْنَ الْمَسْجِدِ وَالْمَقْصَفِ' },
+              { id: 'c', textAr: 'أَمَامَ السَّاحَةِ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Ruang kepala sekolah terletak di depan halaman (أَمَامَ السَّاحَةِ).',
+          },
+          {
+            id: 'd2_m_q2',
+            number: 2,
+            questionAr: 'أَيْنَ يَقَعُ الْمَلْعَبُ الْوَاسِعُ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'بَيْنَ الْمَسْجِدِ وَالْمَقْصَفِ' },
+              { id: 'b', textAr: 'فِي الطَّابَقِ الثَّانِي' },
+              { id: 'c', textAr: 'وَرَاءَ غُرْفَةِ الْمُدِيرِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Lapangan luas berada di antara masjid dan kantin (بَيْنَ الْمَسْجِدِ وَالْمَقْصَفِ).',
+          },
+          {
+            id: 'd2_m_q3',
+            number: 3,
+            questionAr: 'أَكْمِلِ الْجُمْلَةَ حَسَبَ النَّصِّ: مَعْمَلُ الْحَاسُوبِ وَمَعْمَلُ الْعُلُومِ فِي ....',
+            optionsAr: [
+              { id: 'a', textAr: 'أَمَامِ السَّاحَةِ' },
+              { id: 'b', textAr: 'الطَّابَقِ الثَّانِي' },
+              { id: 'c', textAr: 'جَانِبِ الْمَقْصَفِ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Kedua laboratorium berada di lantai dua (فِي الطَّابَقِ الثَّانِي).',
+          },
+          {
+            id: 'd2_m_q4',
+            number: 4,
+            questionAr: 'أَيْنَ تَقَعُ الْحَدِيقَةُ الْخَضْرَاءُ فِي النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'أَمَامَ الْمَبْنَى' },
+              { id: 'b', textAr: 'دَاخِلَ الْمَعْمَلِ' },
+              { id: 'c', textAr: 'وَرَاءَ الْمَقْصَفِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Taman hijau terletak di depan gedung (وَأَمَامَ الْمَبْنَى حَدِيقَةٌ خَضْرَاءُ).',
+          },
+          {
+            id: 'd2_m_q5',
+            number: 5,
+            questionAr: 'أَيُّ عِبَارَةٍ تُطَابِقُ النَّصَّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'يَقَعُ الْمَلْعَبُ فِي الطَّابَقِ الثَّانِي' },
+              { id: 'b', textAr: 'الْمَدْرَسَةُ غَيْرُ مُنَظَّمَةٍ' },
+              { id: 'c', textAr: 'تَقَعُ غُرْفَةُ الأَسَاتِذَةِ جَانِبَ غُرْفَةِ الْمُدِيرِ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Ruang guru memang terletak di samping ruang kepala sekolah.',
+          },
+        ],
+        imageMatchQuestions: [
+          {
+            id: 'd2_m_img1',
+            number: 1,
+            imageKey: 'science_lab',
+            optionsAr: [
+              { id: 'a', textAr: 'مَعْمَلُ الْعُلُومِ' },
+              { id: 'b', textAr: 'الْمَقْصَفُ' },
+              { id: 'c', textAr: 'الْمَلْعَبُ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Gambar menunjukkan laboratorium IPA dengan tabung reaksi dan mikroskop (مَعْمَلُ الْعُلُومِ).',
+          },
+          {
+            id: 'd2_m_img2',
+            number: 2,
+            imageKey: 'computer_lab',
+            optionsAr: [
+              { id: 'a', textAr: 'الْمَسْجِدُ' },
+              { id: 'b', textAr: 'مَعْمَلُ الْحَاسُوبِ' },
+              { id: 'c', textAr: 'الْحَمَّامُ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Gambar menunjukkan laboratorium komputer dengan monitor dan meja komputer (مَعْمَلُ الْحَاسُوبِ).',
+          },
+          {
+            id: 'd2_m_img3',
+            number: 3,
+            imageKey: 'garden',
+            optionsAr: [
+              { id: 'a', textAr: 'الْفَصْلُ' },
+              { id: 'b', textAr: 'الْمَكْتَبَةُ' },
+              { id: 'c', textAr: 'حَدِيقَةُ الْمَدْرَسَةِ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Gambar menunjukkan taman sekolah dengan pepohonan dan bunga (حَدِيقَةُ الْمَدْرَسَةِ).',
+          },
+        ],
+      },
+      kitabah: {
+        objectiveAr: 'أَنْ يَكْتُبَ الطَّالِبُ جُمْلَتَيْنِ إِلَى ثَلَاثِ جُمَلٍ عَنْ مَوَاقِعِ الْمَرَافِقِ الْمَدْرَسِيَّةِ.',
+        objectiveId: 'Siswa mampu menulis 2–3 kalimat kontekstual mengenai lokasi dan ciri fasilitas sekolah.',
+        instruction: 'Kerjakan latihan menulis ringan berikut dengan memakai zharaf makan (أَمَامَ، جَانِبَ، بَيْنَ).',
+        tasks: [
+          {
+            id: 'd2_m_k1',
+            mode: 'stimulus-compose',
+            instruction: 'Tuliskan 2–3 kalimat tentang lokasi dua fasilitas di sekolahmu beserta fungsinya.',
+            helperVocabAr: ['تَقَعُ', 'أَمَامَ', 'جَانِبَ', 'بَيْنَ', 'مَعْمَلُ الْعُلُومِ', 'الْمَكْتَبَةُ'],
+            structureHint: 'Ingat! Kata benda sesudah أَمَامَ / جَانِبَ berharakat kasrah (ـِ).',
+            exampleAr: 'تَقَعُ الْمَكْتَبَةُ جَانِبَ الْفَصْلِ. وَأَمَامَ السَّاحَةِ غُرْفَةُ الْمُدِيرِ.',
+            minSentencesHint: 'Tulis 2–3 kalimat yang jelas dan berurutan.',
+            rubricTopic: 'Menulis 2–3 kalimat letak fasilitas sekolah',
+          },
+        ],
+      },
+      evaluasi: {
+        istimaQuestions: [
+          {
+            id: 'd2_m_ev_i1',
+            number: 1,
+            audioPromptAr: 'بَيْنَ الْفَصْلِ وَالْمَكْتَبَةِ حَدِيقَةٌ صَغِيرَةٌ فِيهَا أَزْهَارٌ مُلَوَّنَةٌ. أَيْنَ تَقَعُ الْحَدِيقَةُ الصَّغِيرَةُ؟',
+            options: [
+              { id: 'a', textAr: 'وَرَاءَ الْمَقْصَفِ' },
+              { id: 'b', textAr: 'بَيْنَ الْفَصْلِ وَالْمَكْتَبَةِ' },
+              { id: 'c', textAr: 'أَمَامَ غُرْفَةِ الْمُدِيرِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Taman kecil terletak di antara kelas dan perpustakaan.',
+          },
+          {
+            id: 'd2_m_ev_i2',
+            number: 2,
+            audioPromptAr: 'يَقَعُ مَعْمَلُ الْحَاسُوبِ جَانِبَ قَاعَةِ الِاجْتِمَاعَاتِ فِي الطَّابَقِ الثَّانِي. فِي أَيِّ طَابَقٍ يَقَعُ مَعْمَلُ الْحَاسُوبِ؟',
+            options: [
+              { id: 'a', textAr: 'الطَّابَقُ الأَوَّلُ' },
+              { id: 'b', textAr: 'الطَّابَقُ الثَّالِثُ' },
+              { id: 'c', textAr: 'الطَّابَقُ الثَّانِي' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Lab komputer terletak di lantai dua (الطَّابَقِ الثَّانِي).',
+          },
+          {
+            id: 'd2_m_ev_i3',
+            number: 3,
+            audioPromptAr: 'نَخْلَعُ النِّعَالَ قَبْلَ دُخُولِ مَسْجِدِ الْمَدْرَسَةِ حِفْظًا عَلَى نَظَافَتِهِ. لِمَاذَا نَخْلَعُ النِّعَالَ قَبْلَ دُخُولِ الْمَسْجِدِ؟',
+            options: [
+              { id: 'a', textAr: 'حِفْظًا عَلَى نَظَافَتِهِ' },
+              { id: 'b', textAr: 'لِلْجَرْيِ السَّرِيعِ' },
+              { id: 'c', textAr: 'لِلَّعِبِ دَاخِلَهُ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Kita melepas alas kaki demi menjaga kebersihan masjid.',
+          },
+          {
+            id: 'd2_m_ev_i4',
+            number: 4,
+            audioPromptAr: 'فِي غُرْفَةِ الْمُدِيرِ اجْتِمَاعٌ مُهِمٌّ مَعَ أَسَاتِذَةِ الصَّفِّ السَّابِعِ. أَيْنَ يُعْقَدُ الِاجْتِمَاعُ الْمُهِمُّ؟',
+            options: [
+              { id: 'a', textAr: 'فِي الْمَقْصَفِ' },
+              { id: 'b', textAr: 'فِي غُرْفَةِ الْمُدِيرِ' },
+              { id: 'c', textAr: 'فِي الْمَلْعَبِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Rapat penting diadakan di ruang kepala madrasah.',
+          },
+          {
+            id: 'd2_m_ev_i5',
+            number: 5,
+            audioPromptAr: 'يُسْتَعْمَلُ جِهَازُ الْعَرْضِ فِي قَاعَةِ الِاجْتِمَاعَاتِ لِعَرْضِ الدُّرُوسِ. فِيمَ يُسْتَعْمَلُ جِهَازُ الْعَرْضِ؟',
+            options: [
+              { id: 'a', textAr: 'لِطَبْخِ الطَّعَامِ' },
+              { id: 'b', textAr: 'لِغَسْلِ الْمَلَابِسِ' },
+              { id: 'c', textAr: 'لِعَرْضِ الدُّرُوسِ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Proyektor digunakan untuk menayangkan materi pelajaran.',
+          },
+          {
+            id: 'd2_m_ev_i6',
+            number: 6,
+            audioPromptAr: 'الْمَقْصَفُ الصِّحِّيُّ يَبِيعُ الْفَوَاكِهَ الطَّازَجَةَ وَالْحَلِيبَ وَالْخُبْزَ. مَاذَا يَبِيعُ الْمَقْصَفُ الصِّحِّيُّ؟',
+            options: [
+              { id: 'a', textAr: 'الْفَوَاكِهَ وَالْحَلِيبَ وَالْخُبْزَ' },
+              { id: 'b', textAr: 'الْأَقْلَامَ وَالْمَسَاطِرَ فَقَطْ' },
+              { id: 'c', textAr: 'الْحَوَاسِيبَ الْمَحْمُولَةَ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Kantin sehat menjual buah segar, susu, dan roti.',
+          },
+          {
+            id: 'd2_m_ev_i7',
+            number: 7,
+            audioPromptAr: 'فِي السَّاحَةِ عَلَمٌ أَحْمَرُ وَأَبْيَضُ يَرْتَفِعُ كُلَّ صَبَاحٍ. مَا لَوْنُ الْعَلَمِ فِي السَّاحَةِ؟',
+            options: [
+              { id: 'a', textAr: 'أَخْضَرُ وَأَزْرَقُ' },
+              { id: 'b', textAr: 'أَحْمَرُ وَأَبْيَضُ' },
+              { id: 'c', textAr: 'أَصْفَرُ وَأَسْوَدُ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Bendera di halaman berwarna merah dan putih.',
+          },
+          {
+            id: 'd2_m_ev_i8',
+            number: 8,
+            audioPromptAr: 'وَرَاءَ الْمَبْنَى الرَّئِيسِيِّ مَوْقِفُ الدَّرَّاجَاتِ الْمُرَتَّبُ لِلطُّلَّابِ. أَيْنَ مَوْقِفُ الدَّرَّاجَاتِ؟',
+            options: [
+              { id: 'a', textAr: 'أَمَامَ الْفَصْلِ السَّابِعِ' },
+              { id: 'b', textAr: 'جَانِبَ الْحَمَّامِ' },
+              { id: 'c', textAr: 'وَرَاءَ الْمَبْنَى الرَّئِيسِيِّ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Parkiran sepeda berada di belakang gedung utama.',
+          },
+          {
+            id: 'd2_m_ev_i9',
+            number: 9,
+            audioPromptAr: 'يَسْتَعِيرُ الطُّلَّابُ الْمَعَاجِمَ الْعَرَبِيَّةَ مِنْ أَمِينِ الْمَكْتَبَةِ. مِمَّنْ يَسْتَعِيرُ الطُّلَّابُ الْمَعَاجِمَ؟',
+            options: [
+              { id: 'a', textAr: 'مِنْ أَمِينِ الْمَكْتَبَةِ' },
+              { id: 'b', textAr: 'مِنْ بَائِعِ الْمَقْصَفِ' },
+              { id: 'c', textAr: 'مِنْ حَارِسِ الْمَدْرَسَةِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Siswa meminjam kamus dari petugas perpustakaan.',
+          },
+          {
+            id: 'd2_m_ev_i10',
+            number: 10,
+            audioPromptAr: 'عَلَى جَمِيعِ التَّلَامِيذِ إِغْلَاقُ الصُّنْبُورِ بَعْدَ اسْتِعْمَالِ الْحَمَّامِ. مَا الْوَاجِبُ بَعْدَ اسْتِعْمَالِ الْحَمَّامِ؟',
+            options: [
+              { id: 'a', textAr: 'تَرْكُ الْمَاءِ مَفْتُوحًا' },
+              { id: 'b', textAr: 'إِغْلَاقُ الصُّنْبُورِ' },
+              { id: 'c', textAr: 'فَتْحُ جَمِيعِ النَّوَافِذِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Siswa wajib menutup keran setelah menggunakan kamar mandi.',
+          },
+        ],
+        qiraah: {
+          objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً مُتَوَسِّطَةً عَنِ الْمَرَافِقِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+          objectiveId: 'Bacalah 1 paragraf evaluasi menengah berikut tanpa audio, lalu jawab 5 soal pilihan ganda dan 3 soal gambar.',
+          instruction: 'Baca teks dengan teliti, lalu selesaikan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+          passage: {
+            id: 'd2_m_ev_p1',
+            titleAr: 'الْيَوْمُ الدِّرَاسِيُّ فِي مَرَافِقِ الْمَدْرَسَةِ',
+            titleId: 'Hari Belajar di Fasilitas Madrasah',
+            paragraphAr:
+              'يَذْهَبُ طُلَّابُ الصَّفِّ السَّابِعِ إِلَى مَعْمَلِ الْعُلُومِ فِي الْحِصَّةِ الثَّانِيَةِ، وَهُوَ يَقَعُ جَانِبَ مَعْمَلِ الْحَاسُوبِ فِي الطَّابَقِ الثَّانِي. وَفِي وَقْتِ الِاسْتِرَاحَةِ يَتَنَاوَلُونَ الطَّعَامَ الصِّحِّيَّ فِي الْمَقْصَفِ النَّظِيفِ، ثُمَّ يَتَوَضَّئُونَ وَيُصَلُّونَ الظُّهْرَ جَمَاعَةً فِي الْمَسْجِدِ. وَبَعْدَ الدَّرْسِ يَأْخُذُونَ دَرَّاجَاتِهِمْ مِنْ مَوْقِفِ الدَّرَّاجَاتِ وَرَاءَ الْمَبْنَى.',
+          },
+          mcqQuestions: [
+            {
+              id: 'd2_m_ev_q1',
+              number: 1,
+              questionAr: 'أَيْنَ يَذْهَبُ الطُّلَّابُ فِي الْحِصَّةِ الثَّانِيَةِ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'إِلَى الْمَلْعَبِ' },
+                { id: 'b', textAr: 'إِلَى مَعْمَلِ الْعُلُومِ' },
+                { id: 'c', textAr: 'إِلَى غُرْفَةِ الْمُدِيرِ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Pada jam kedua mereka pergi ke laboratorium IPA.',
+            },
+            {
+              id: 'd2_m_ev_q2',
+              number: 2,
+              questionAr: 'أَكْمِلِ الْجُمْلَةَ حَسَبَ النَّصِّ: يَقَعُ مَعْمَلُ الْعُلُومِ جَانِبَ ....',
+              optionsAr: [
+                { id: 'a', textAr: 'مَعْمَلِ الْحَاسُوبِ' },
+                { id: 'b', textAr: 'غُرْفَةِ الأَسَاتِذَةِ' },
+                { id: 'c', textAr: 'سَاحَةِ الْمَلْعَبِ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Lab IPA berada di samping lab komputer.',
+            },
+            {
+              id: 'd2_m_ev_q3',
+              number: 3,
+              questionAr: 'أَيْنَ يُصَلِّي الطُّلَّابُ الظُّهْرَ جَمَاعَةً؟',
+              optionsAr: [
+                { id: 'a', textAr: 'فِي السَّاحَةِ' },
+                { id: 'b', textAr: 'فِي الْمَقْصَفِ' },
+                { id: 'c', textAr: 'فِي الْمَسْجِدِ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Siswa shalat Zuhur berjamaah di masjid (فِي الْمَسْجِدِ).',
+            },
+            {
+              id: 'd2_m_ev_q4',
+              number: 4,
+              questionAr: 'أَيْنَ يَقَعُ مَوْقِفُ الدَّرَّاجَاتِ حَسَبَ النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'أَمَامَ الْفَصْلِ' },
+                { id: 'b', textAr: 'وَرَاءَ الْمَبْنَى' },
+                { id: 'c', textAr: 'فِي الطَّابَقِ الثَّانِي' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Parkiran sepeda berada di belakang gedung (وَرَاءَ الْمَبْنَى).',
+            },
+            {
+              id: 'd2_m_ev_q5',
+              number: 5,
+              questionAr: 'أَيُّ مَعْلُومَةٍ صَحِيحَةٌ حَسَبَ النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'يَتَنَاوَلُ الطُّلَّابُ الطَّعَامَ فِي الْمَقْصَفِ وَقْتَ الِاسْتِرَاحَةِ' },
+                { id: 'b', textAr: 'يُصَلِّي الطُّلَّابُ الظُّهْرَ فِي مَعْمَلِ الْعُلُومِ' },
+                { id: 'c', textAr: 'يَقَعُ الْمَقْصَفُ فِي الطَّابَقِ الثَّانِي' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Pada waktu istirahat siswa makan makanan sehat di kantin yang bersih.',
+            },
+          ],
+          imageMatchQuestions: [
+            {
+              id: 'd2_m_ev_img1',
+              number: 1,
+              imageKey: 'parking_area',
+              optionsAr: [
+                { id: 'a', textAr: 'الْمَكْتَبَةُ' },
+                { id: 'b', textAr: 'مَوْقِفُ الدَّرَّاجَاتِ' },
+                { id: 'c', textAr: 'الْوَحْدَةُ الصِّحِّيَّةُ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Gambar menunjukkan area parkir sepeda siswa (مَوْقِفُ الدَّرَّاجَاتِ).',
+            },
+            {
+              id: 'd2_m_ev_img2',
+              number: 2,
+              imageKey: 'canteen',
+              optionsAr: [
+                { id: 'a', textAr: 'الْمَقْصَفُ' },
+                { id: 'b', textAr: 'الْحَمَّامُ' },
+                { id: 'c', textAr: 'الْقَاعَةُ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Gambar menunjukkan kantin sekolah (الْمَقْصَفُ).',
+            },
+            {
+              id: 'd2_m_ev_img3',
+              number: 3,
+              imageKey: 'science_lab',
+              optionsAr: [
+                { id: 'a', textAr: 'الْمَسْجِدُ' },
+                { id: 'b', textAr: 'الْمَلْعَبُ' },
+                { id: 'c', textAr: 'مَعْمَلُ الْعُلُومِ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Gambar menunjukkan laboratorium IPA (مَعْمَلُ الْعُلُومِ).',
+            },
+          ],
+        },
+        kalam: {
+          titleAr: 'الْمُحَادَثَةُ التَّفَاعُلِيَّةُ (التَّقْيِيمُ)',
+          titleId: 'Evaluasi Percakapan Interaktif AI (4 Putaran)',
+          themeAr: 'الْمَرَافِقُ وَالْمَوَاقِعُ',
+          themeId: 'Evaluasi Fasilitas & Lokasi Sekolah',
+          instruction: 'Jawab 4 pertanyaan AI secara lisan mengenai letak dan fungsi fasilitas di sekolahmu.',
+          openingAiPromptAr: 'أَهْلًا! صِفْ لِي مَرْفَقًا مُفَضَّلًا فِي مَدْرَسَتِكَ وَأَيْنَ يَقَعُ؟',
+          openingAiPromptId: 'Halo! Jelaskan kepadaku satu fasilitas favorit di sekolahmu dan di mana letaknya?',
+          topicContextForAi: 'Evaluasi Dars 2 Fasilitas Sekolah Menengah (MIDDLE).',
+          helperVocabAr: ['تَقَعُ', 'أَمَامَ', 'جَانِبَ', 'بَيْنَ', 'نَظِيفٌ'],
+          samplePhrasesAr: [],
+          maxTurns: 4,
+        },
+        kitabahTasks: [
+          {
+            id: 'd2_m_ev_kit1',
+            mode: 'stimulus-compose',
+            instruction: 'Tuliskan 2–3 kalimat tentang fasilitas yang ada di sekolahmu beserta letak dan fungsinya.',
+            helperVocabAr: ['تَقَعُ', 'أَمَامَ', 'بَيْنَ', 'الْمَكْتَبَةُ', 'الْمَسْجِدُ'],
+            structureHint: 'Gunakan zharaf makan (أَمَامَ، جَانِبَ، بَيْنَ) dengan tepat.',
+            exampleAr: 'تَقَعُ الْمَكْتَبَةُ جَانِبَ الْمَسْجِدِ. فِيهَا كُتُبٌ مُفِيدَةٌ لِلطُّلَّابِ.',
+            minSentencesHint: 'Tulis 2–3 kalimat yang jelas.',
+            rubricTopic: 'Menulis 2–3 kalimat letak dan fungsi fasilitas',
+          },
+        ],
+      },
+    },
+
+    HIGH: {
+      objectivesPerMaharah: {
+        istima:
+          'Siswa mampu menyimak hiwar 6 giliran tentang fasilitas modern madrasah dan menjawab 5 soal audio berbahasa Arab murni tanpa teks (أ، ب، ج).',
+        kalam:
+          'Siswa mampu melakukan 1 percakapan interaktif 5 giliran secara mandiri mengenai peran fasilitas madrasah dan cara menjaganya.',
+        qiraah:
+          'Siswa mampu menganalisis 1 wacana madrasah modern satu paragraf tanpa audio, menjawab 5 soal analisis pilihan ganda, dan mencocokkan 3 gambar dengan kosakata.',
+        kitabah:
+          'Siswa mampu menulis 3–5 kalimat sederhana yang padu secara mandiri mengenai fasilitas madrasah dan manfaatnya.',
+      },
+      materiTitle: 'Materi Lanjut Fasilitas Sekolah (الْجُمْلَةُ الِاسْمِيَّةُ وَالْفِعْلِيَّةُ)',
+      materiSummary:
+        'Pada tingkat lanjut, siswa menelaah deskripsi kompleks fasilitas madrasah berwawasan teknologi dan adab (مُتَوَفِّرٌ، مُتَقَدِّمٌ، مُخَصَّصٌ لِـ، يَسْتَفِيدُ مِنْهُ) dalam paragraf utuh.',
+      grammar: {
+        title: 'Kaidah Lanjut: Idhafah, Na’at Bertingkat & Kalimat Tujuan (لِـ / كَيْ)',
+        explanation:
+          'Gunakan huruf jar لِـ atau كَيْ untuk menjelaskan fungsi fasilitas (contoh: جُهِّزَ الْمَعْمَلُ لِتَنْمِيَةِ مَهَارَاتِ الطُّلَّابِ), serta bentuk idhafah untuk merangkai nama ruangan khusus.',
+        examples: [
+          {
+            ar: 'تُعَدُّ الْمَكْتَبَةُ الرَّقْمِيَّةُ مَرْكَزًا حَيَوِيًّا لِلبَحْثِ وَالْمُطَالَعَةِ.',
+            id: 'Perpustakaan digital menjadi pusat vital untuk riset dan membaca.',
+          },
+          {
+            ar: 'يَتَعَاوَنُ جَمِيعُ أَفْرَادِ الْمَدْرَسَةِ كَيْ تَبْقَى الْمَرَافِقُ صَالِحَةً وَمُرِيحَةً.',
+            id: 'Seluruh warga madrasah bekerja sama agar fasilitas tetap layak dan nyaman.',
+          },
+        ],
+      },
+      vocab: [
+        { ar: 'قَاعَةُ الْمُؤْتَمَرَاتِ', translit: "Qā'atul-mu'tamarāt", id: 'Aula pertemuan / auditorium', iconKey: 'building' },
+        { ar: 'الْمَكْتَبَةُ الرَّقْمِيَّةُ', translit: 'Al-maktabatur-raqmiyyah', id: 'Perpustakaan digital', iconKey: 'book' },
+        { ar: 'الْوَحْدَةُ الصِّحِّيَّةُ', translit: 'Al-wahdatush-shihhiyyah', id: 'Unit Kesehatan Sekolah (UKS)', iconKey: 'heart' },
+        { ar: 'مَعْمَلُ اللُّغَةِ', translit: "Ma'malul-lughah", id: 'Laboratorium bahasa', iconKey: 'headphones' },
+        { ar: 'مُجَهَّزٌ بِـ', translit: 'Mujahhazun bi-', id: 'Dilengkapi dengan', iconKey: 'sparkles' },
+        { ar: 'مَصْدَرُ التَّعَلُّمِ', translit: 'Mashdarut-ta’allum', id: 'Sumber belajar', iconKey: 'layers' },
+        { ar: 'الْبِيئَةُ الصِّحِّيَّةُ', translit: 'Al-bī’atush-shihhiyyah', id: 'Lingkungan yang sehat', iconKey: 'shield' },
+        { ar: 'يَسْتَفِيدُ مِنْ', translit: 'Yastafīdu min', id: 'Memanfaatkan / mengambil manfaat dari', iconKey: 'check' },
+      ],
+      istima: {
+        objectiveAr: 'أَنْ يُحَلِّلَ الطَّالِبُ حِوَارًا حَوْلَ مَرَافِقِ الْمَدْرَسَةِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ.',
+        objectiveId: 'Siswa mampu menyimak hiwar 6 giliran tentang fasilitas madrasah modern dan menjawab 5 soal audio berbahasa Arab murni tanpa teks.',
+        instruction:
+          'Putar audio Hiwar 6 giliran terlebih dahulu, kemudian dengarkan setiap soal audio (tanpa teks) dan pilih jawaban أ، ب، atau ج yang tepat.',
+        hiwar: {
+          titleAr: 'حِوَارٌ: دَلِيلُ مَرَافِقِ الْمَدْرَسَةِ',
+          titleId: 'Hiwar 6 Giliran: Panduan Fasilitas Sekolah antara Khalid & Salman',
+          speaker1Name: 'خَالِدٌ',
+          speaker2Name: 'سَلْمَانُ',
+          turns: [
+            {
+              speaker: 1,
+              nameAr: 'خَالِدٌ',
+              textAr: 'أَهْلًا يَا سَلْمَانُ، أُرِيدُ أَنْ أَتَعَرَّفَ إِلَى الْمَرَافِقِ الْحَدِيثَةِ فِي مَدْرَسَتِنَا.',
+            },
+            {
+              speaker: 2,
+              nameAr: 'سَلْمَانُ',
+              textAr: 'مَرْحَبًا يَا خَالِدُ، مَدْرَسَتُنَا مُجَهَّزَةٌ بِمَكْتَبَةٍ رَقْمِيَّةٍ وَمَعْمَلٍ لِلُّغَةِ الْعَرَبِيَّةِ.',
+            },
+            {
+              speaker: 1,
+              nameAr: 'خَالِدٌ',
+              textAr: 'رَائِعٌ! وَمَاذَا عَنْ قَاعَةِ الْمُؤْتَمَرَاتِ وَالْوَحْدَةِ الصِّحِّيَّةِ؟',
+            },
+            {
+              speaker: 2,
+              nameAr: 'سَلْمَانُ',
+              textAr: 'قَاعَةُ الْمُؤْتَمَرَاتِ فِي الطَّابَقِ الثَّانِي لِلنَّدَوَاتِ، أَمَّا الْوَحْدَةُ الصِّحِّيَّةُ فَبِجَانِبِ مَكْتَبِ الإِرْشَادِ.',
+            },
+            {
+              speaker: 1,
+              nameAr: 'خَالِدٌ',
+              textAr: 'كَيْفَ نَسْتَفِيدُ مِنَ الْمَكْتَبَةِ الرَّقْمِيَّةِ بَعْدَ الدَّوَامِ؟',
+            },
+            {
+              speaker: 2,
+              nameAr: 'سَلْمَانُ',
+              textAr: 'تَفْتَحُ الْمَكْتَبَةُ حَتَّى السَّاعَةِ الرَّابِعَةِ مَسَاءً لِلْبَحْثِ وَاسْتِعَارَةِ الْمَرَاجِعِ.',
+            },
+          ],
+        },
+        questions: [
+          {
+            id: 'd2_h_i1',
+            number: 1,
+            audioTextAr: 'بِأَيِّ مِرْفَقَيْنِ حَدِيثَيْنِ جُهِّزَتْ مَدْرَسَةُ خَالِدٍ وَسَلْمَانَ حَسَبَ الْحِوَارِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'بِمَسْبَحٍ أُولِمْبِيٍّ وَمَطْعَمٍ كَبِيرٍ' },
+              { id: 'b', textAr: 'بِمَكْتَبَةٍ رَقْمِيَّةٍ وَمَعْمَلٍ لِلُّغَةِ الْعَرَبِيَّةِ' },
+              { id: 'c', textAr: 'بِسُوقٍ تِجَارِيٍّ وَفُنْدُقٍ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Sekolah dilengkapi perpustakaan digital dan laboratorium Bahasa Arab.',
+          },
+          {
+            id: 'd2_h_i2',
+            number: 2,
+            audioTextAr: 'فِي الْحِوَارِ، أَيْنَ تَقَعُ قَاعَةُ الْمُؤْتَمَرَاتِ وَمَا وَظِيفَتُهَا؟',
+            optionsAr: [
+              { id: 'a', textAr: 'فِي الطَّابَقِ الثَّانِي لِعَقْدِ النَّدَوَاتِ' },
+              { id: 'b', textAr: 'أَمَامَ الْبَوَّابَةِ لِوُقُوفِ السَّيَّارَاتِ' },
+              { id: 'c', textAr: 'وَرَاءَ الْمَقْصَفِ لِتَنَاوُلِ الطَّعَامِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Aula berada di lantai dua untuk kegiatan seminar (لِلنَّدَوَاتِ).',
+          },
+          {
+            id: 'd2_h_i3',
+            number: 3,
+            audioTextAr: 'بِجَانِبِ أَيِّ مَكَانٍ تَقَعُ الْوَحْدَةُ الصِّحِّيَّةُ فِي الْحِوَارِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'بِجَانِبِ الْمَلْعَبِ' },
+              { id: 'b', textAr: 'فِي الطَّابَقِ الثَّالِثِ' },
+              { id: 'c', textAr: 'بِجَانِبِ مَكْتَبِ الإِرْشَادِ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'UKS terletak di samping ruang bimbingan konseling (مَكْتَبِ الإِرْشَادِ).',
+          },
+          {
+            id: 'd2_h_i4',
+            number: 4,
+            audioTextAr: 'إِلَى أَيِّ سَاعَةٍ تَظَلُّ الْمَكْتَبَةُ الرَّقْمِيَّةُ مَفْتُوحَةً بَعْدَ الدَّوَامِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'السَّاعَةَ الثَّانِيَةَ عَشْرَةَ ظُهْرًا' },
+              { id: 'b', textAr: 'السَّاعَةَ الرَّابِعَةَ مَسَاءً' },
+              { id: 'c', textAr: 'السَّاعَةَ التَّاسِعَةَ لَيْلًا' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Perpustakaan buka sampai pukul empat sore (الرَّابِعَةِ مَسَاءً).',
+          },
+          {
+            id: 'd2_h_i5',
+            number: 5,
+            audioTextAr: 'عَلَى مَاذَا يَدُلُّ اهْتِمَامُ خَالِدٍ بِمَوَاعِيدِ الْمَكْتَبَةِ الرَّقْمِيَّةِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'رَغْبَتُهُ فِي الِاسْتِفَادَةِ مِنْ مَصَادِرِ التَّعَلُّمِ' },
+              { id: 'b', textAr: 'رَغْبَتُهُ فِي تَرْكِ الدِّرَاسَةِ مُبَكِّرًا' },
+              { id: 'c', textAr: 'عَدَمُ اهْتِمَامِهِ بِالْقِرَاءَةِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Khalid bersemangat memanfaatkan sumber belajar dan buku referensi.',
+          },
+        ],
+      },
+      kalam: {
+        objectiveAr: 'أَنْ يُجْرِيَ الطَّالِبُ حِوَارًا تَفَاعُلِيًّا مُتَقَدِّمًا حَوْلَ تَطْوِيرِ الْمَرَافِقِ وَالْمُحَافَظَةِ عَلَيْهَا.',
+        objectiveId:
+          'Siswa mampu melakukan 1 percakapan interaktif 5 giliran secara mandiri mengenai manfaat fasilitas sekolah modern dan cara menjaganya.',
+        instruction:
+          'Dengarkan pertanyaan AI dan balas dalam bahasa Arab Fusha yang runtut dan argumentatif tanpa bantuan teks contoh.',
+        scenarioTitle: 'Percakapan Interaktif Fasilitas Modern & Kebersihan Madrasah',
+        themeAr: 'الْمَرَافِقُ الْحَدِيثَةُ وَالْبِيئَةُ الصِّحِّيَّةُ',
+        themeId: 'Fasilitas Modern & Lingkungan Sehat',
+        openingAiPromptAr: 'أَهْلًا! مَا أَهَمُّ الْمَرَافِقِ الْحَدِيثَةِ فِي مَدْرَسَتِكَ، وَكَيْفَ تَسْتَفِيدُ مِنْهَا؟',
+        openingAiPromptId: 'Halo! Apa fasilitas modern terpenting di sekolahmu, dan bagaimana kamu memanfaatkannya?',
+        topicContextForAi: 'Dars 2 Fasilitas Modern & Lingkungan Sehat (HIGH): manfaat fasilitas, tanggung jawab menjaga kebersihan.',
+        helperVocabAr: [],
+        samplePhrasesAr: [],
+        maxStudentTurns: 5,
+      },
+      qiraah: {
+        objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً مُتَقَدِّمَةً عَنِ الْمَرَافِقِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+        objectiveId:
+          'Siswa mampu menganalisis 1 wacana madrasah modern satu paragraf tanpa audio, menjawab 5 soal analisis pilihan ganda, dan mencocokkan 3 gambar.',
+        instruction: 'Bacalah wacana satu paragraf berikut dengan saksama, lalu jawab 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+        passage: {
+          id: 'd2_h_p1',
+          titleAr: 'مَرْكَزُ مَصَادِرِ التَّعَلُّمِ فِي مَدْرَسَتِنَا',
+          titleId: 'Pusat Sumber Belajar di Madrasah Kami',
+          paragraphAr:
+            'تَسْعَى مَدْرَسَتُنَا إِلَى تَوْفِيرِ بِيئَةٍ تَعْلِيمِيَّةٍ صِحِّيَّةٍ وَمُرِيحَةٍ لِجَمِيعِ الطُّلَّابِ. لِذَلِكَ جُهِّزَتِ الْمَكْتَبَةُ الرَّقْمِيَّةُ بِحَوَاسِيبَ حَدِيثَةٍ وَمَرَاجِعَ عِلْمِيَّةٍ مُتَنَوِّعَةٍ، وَأُعِدَّتْ قَاعَةُ الْمُؤْتَمَرَاتِ لِعَقْدِ النَّدَوَاتِ الْعِلْمِيَّةِ. وَبِجَانِبِهَا مَعْمَلُ اللُّغَةِ وَالْوَحْدَةُ الصِّحِّيَّةُ، كَمَا يَتَعَاوَنُ جَمِيعُ أَفْرَادِ الْمَدْرَسَةِ لِتَنْمِيَةِ الْمَهَارَاتِ وَالْمُحَافَظَةِ عَلَى الْمَرَافِقِ كَيْ تَبْقَى نَظِيفَةً وَصَالِحَةً.',
+        },
+        mcqQuestions: [
+          {
+            id: 'd2_h_q1',
+            number: 1,
+            questionAr: 'بِمَاذَا جُهِّزَتِ الْمَكْتَبَةُ الرَّقْمِيَّةُ فِي النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'بِأَطْعِمَةٍ وَمَشْرُوبَاتٍ صِحِّيَّةٍ' },
+              { id: 'b', textAr: 'بِحَوَاسِيبَ حَدِيثَةٍ وَمَرَاجِعَ عِلْمِيَّةٍ مُتَنَوِّعَةٍ' },
+              { id: 'c', textAr: 'بِمَقَاعِدَ رِيَاضِيَّةٍ فَقَطْ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Perpustakaan digital dilengkapi komputer modern dan beragam buku referensi.',
+          },
+          {
+            id: 'd2_h_q2',
+            number: 2,
+            questionAr: 'مَا الْفِكْرَةُ الرَّئِيسِيَّةُ لِلنَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'دَوْرُ الْمَرَافِقِ الْحَدِيثَةِ فِي دَعْمِ التَّعَلُّمِ وَأَهَمِّيَّةُ الْمُحَافَظَةِ عَلَيْهَا' },
+              { id: 'b', textAr: 'طَرِيقَةُ تَنْظِيمِ مُبَارَيَاتِ كُرَةِ الْقَدَمِ' },
+              { id: 'c', textAr: 'أَسْعَارُ الْأَدَوَاتِ الْمَدْرَسِيَّةِ فِي الْمَقْصَفِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Gagasan utama teks adalah peran fasilitas modern dalam belajar dan kewajiban menjaganya.',
+          },
+          {
+            id: 'd2_h_q3',
+            number: 3,
+            questionAr: 'لِأَيِّ غَرَضٍ أُعِدَّتْ قَاعَةُ الْمُؤْتَمَرَاتِ فِي النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'لِبَيْعِ الْمَأْكُولَاتِ' },
+              { id: 'b', textAr: 'لِوُقُوفِ الدَّرَّاجَاتِ' },
+              { id: 'c', textAr: 'لِعَقْدِ النَّدَوَاتِ الْعِلْمِيَّةِ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Aula disiapkan untuk menyelenggarakan seminar ilmiah (لِعَقْدِ النَّدَوَاتِ الْعِلْمِيَّةِ).',
+          },
+          {
+            id: 'd2_h_q4',
+            number: 4,
+            questionAr: 'مَا مَعْنَى كَلِمَةِ «تَنْمِيَة» فِي السِّيَاقِ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'تَطْوِيرٌ وَتَقْوِيَةٌ' },
+              { id: 'b', textAr: 'إِهْمَالٌ وَتَرْكٌ' },
+              { id: 'c', textAr: 'إِغْلَاقٌ تَامٌّ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'تَنْمِيَة berarti mengembangkan dan menguatkan keterampilan (تَطْوِيرٌ وَتَقْوِيَةٌ).',
+          },
+          {
+            id: 'd2_h_q5',
+            number: 5,
+            questionAr: 'مَاذَا نَسْتَنْتِجُ مِنْ تَعَاوُنِ أَفْرَادِ الْمَدْرَسَةِ فِي نِهَايَةِ النَّصِّ؟',
+            optionsAr: [
+              { id: 'a', textAr: 'مَعْمَلُ اللُّغَةِ مَفْتُوحٌ لِلْأَسَاتِذَةِ فَقَطْ' },
+              { id: 'b', textAr: 'بَقَاءُ الْمَرَافِقِ صَالِحَةً يَتَطَلَّبُ مَسْؤُولِيَّةً مُشْتَرَكَةً' },
+              { id: 'c', textAr: 'النَّظَافَةُ مَسْؤُولِيَّةُ الْعُمَّالِ وَحْدَهُمْ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Keberlanjutan fasilitas yang layak membutuhkan tanggung jawab bersama seluruh warga sekolah.',
+          },
+        ],
+        imageMatchQuestions: [
+          {
+            id: 'd2_h_img1',
+            number: 1,
+            imageKey: 'auditorium',
+            optionsAr: [
+              { id: 'a', textAr: 'الْحَمَّامُ' },
+              { id: 'b', textAr: 'الْمَقْصَفُ' },
+              { id: 'c', textAr: 'قَاعَةُ الْمُؤْتَمَرَاتِ' },
+            ],
+            correctOptionId: 'c',
+            explanationId: 'Gambar menunjukkan aula pertemuan dengan panggung dan layar presentasi (قَاعَةُ الْمُؤْتَمَرَاتِ).',
+          },
+          {
+            id: 'd2_h_img2',
+            number: 2,
+            imageKey: 'clinic_uks',
+            optionsAr: [
+              { id: 'a', textAr: 'الْوَحْدَةُ الصِّحِّيَّةُ' },
+              { id: 'b', textAr: 'الْمَلْعَبُ' },
+              { id: 'c', textAr: 'مَوْقِفُ الدَّرَّاجَاتِ' },
+            ],
+            correctOptionId: 'a',
+            explanationId: 'Gambar menunjukkan ruang kesehatan sekolah / UKS dengan tempat tidur dan kotak P3K (الْوَحْدَةُ الصِّحِّيَّةُ).',
+          },
+          {
+            id: 'd2_h_img3',
+            number: 3,
+            imageKey: 'library',
+            optionsAr: [
+              { id: 'a', textAr: 'مَعْمَلُ الْعُلُومِ' },
+              { id: 'b', textAr: 'الْمَكْتَبَةُ' },
+              { id: 'c', textAr: 'الْحَدِيقَةُ' },
+            ],
+            correctOptionId: 'b',
+            explanationId: 'Gambar menunjukkan perpustakaan sekolah dengan rak-rak referensi (الْمَكْتَبَةُ).',
+          },
+        ],
+      },
+      kitabah: {
+        objectiveAr: 'أَنْ يَكْتُبَ الطَّالِبُ ثَلَاثَ إِلَى خَمْسِ جُمَلٍ بَسِيطَةٍ مُتَرَابِطَةٍ عَنِ الْمَرَافِقِ الْمَدْرَسِيَّةِ.',
+        objectiveId:
+          'Siswa mampu menulis 3–5 kalimat sederhana yang padu secara mandiri mengenai fasilitas madrasah, manfaatnya, dan cara menjaganya.',
+        instruction:
+          'Tuliskan 3–5 kalimat sederhana berbahasa Arab secara mandiri dengan kaidah nahwu dan sharaf yang tepat.',
+        tasks: [
+          {
+            id: 'd2_h_k1',
+            mode: 'picture-productive',
+            instruction:
+              'Tuliskan 3–5 kalimat sederhana berbahasa Arab mengenai salah satu fasilitas modern di sekolahmu, manfaatnya bagi siswa, dan kewajiban menjaganya.',
+            minSentencesHint: 'Tulis 3–5 kalimat sederhana yang padu.',
+            rubricTopic: 'Menulis 3–5 kalimat mandiri tentang fasilitas madrasah',
+          },
+        ],
+      },
+      evaluasi: {
+        istimaQuestions: [
+          {
+            id: 'd2_h_ev_i1',
+            number: 1,
+            audioPromptAr: 'تُشْرِفُ لَجْنَةُ النَّظَافَةِ الطُّلَّابِيَّةُ عَلَى تَقْيِيمِ أَجْمَلِ فَصْلٍ كُلَّ شَهْرٍ. مَا مَهَمَّةُ لَجْنَةِ النَّظَافَةِ الطُّلَّابِيَّةِ؟',
+            options: [
+              { id: 'a', textAr: 'بَيْعُ الْأَدَوَاتِ الْمَدْرَسِيَّةِ' },
+              { id: 'b', textAr: 'تَقْيِيمُ أَجْمَلِ فَصْلٍ كُلَّ شَهْرٍ' },
+              { id: 'c', textAr: 'إِغْلَاقُ الْمَكْتَبَةِ الرَّقْمِيَّةِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Komite kebersihan menilai kelas terindah setiap bulan.',
+          },
+          {
+            id: 'd2_h_ev_i2',
+            number: 2,
+            audioPromptAr: 'يَحْتَوِي مَرْكَزُ مَصَادِرِ التَّعَلُّمِ عَلَى مَخْطُوطَاتٍ رَقْمِيَّةٍ وَمَوْسُوعَاتٍ عِلْمِيَّةٍ. مَاذَا يَحْتَوِي مَرْكَزُ مَصَادِرِ التَّعَلُّمِ؟',
+            options: [
+              { id: 'a', textAr: 'طَعَامًا وَمَشْرُوبَاتٍ سَاخِنَةً' },
+              { id: 'b', textAr: 'أَدَوَاتٍ رِيَاضِيَّةً فَقَطْ' },
+              { id: 'c', textAr: 'مَخْطُوطَاتٍ رَقْمِيَّةً وَمَوْسُوعَاتٍ عِلْمِيَّةً' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Pusat sumber belajar memuat naskah digital dan ensiklopedia ilmiah.',
+          },
+          {
+            id: 'd2_h_ev_i3',
+            number: 3,
+            audioPromptAr: 'رَغْمَ كَثْرَةِ الطُّلَّابِ فِي الْمَقْصَفِ، يَلْتَزِمُ الْجَمِيعُ بِالصَّفِّ الْمُنَظَّمِ عِنْدَ الشِّرَاءِ. كَيْفَ يَتَصَرَّفُ الطُّلَّابُ عِنْدَ الشِّرَاءِ فِي الْمَقْصَفِ؟',
+            options: [
+              { id: 'a', textAr: 'يَلْتَزِمُونَ بِالصَّفِّ الْمُنَظَّمِ' },
+              { id: 'b', textAr: 'يَتَسَابَقُونَ دُونَ نِظَامٍ' },
+              { id: 'c', textAr: 'يَخْرُجُونَ مِنَ الْمَدْرَسَةِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Semua siswa tertib mengantre dengan teratur saat membeli.',
+          },
+          {
+            id: 'd2_h_ev_i4',
+            number: 4,
+            audioPromptAr: 'جُهِّزَتْ قَاعَةُ الْمُحَاضَرَاتِ بِمُكَبِّرَاتِ الصَّوْتِ الْوَاضِحَةِ وَالإِضَاءَةِ الْمُرِيحَةِ. بِمَاذَا جُهِّزَتْ قَاعَةُ الْمُحَاضَرَاتِ؟',
+            options: [
+              { id: 'a', textAr: 'بِأَسِرَّةِ الْمَرْضَى' },
+              { id: 'b', textAr: 'بِمُكَبِّرَاتِ الصَّوْتِ وَالإِضَاءَةِ الْمُرِيحَةِ' },
+              { id: 'c', textAr: 'بِمَوْقِفِ الدَّرَّاجَاتِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Ruang kuliah dilengkapi pengeras suara yang jelas dan pencahayaan nyaman.',
+          },
+          {
+            id: 'd2_h_ev_i5',
+            number: 5,
+            audioPromptAr: 'تَسْتَقْبِلُ مُمَرِّضَةُ الْوَحْدَةِ الصِّحِّيَّةِ أَيَّ طَالِبٍ يَشْعُرُ بِالإِرْهَاقِ وَتُقَدِّمُ الإِسْعَافَ الأَوَّلِيَّ. مَاذَا تُقَدِّمُ مُمَرِّضَةُ الْوَحْدَةِ الصِّحِّيَّةِ؟',
+            options: [
+              { id: 'a', textAr: 'دُرُوسَ الْحَاسُوبِ' },
+              { id: 'b', textAr: 'شَهَادَاتِ التَّخَرُّجِ' },
+              { id: 'c', textAr: 'الإِسْعَافَ الأَوَّلِيَّ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Perawat UKS memberikan pertolongan pertama (الإِسْعَافَ الأَوَّلِيَّ).',
+          },
+          {
+            id: 'd2_h_ev_i6',
+            number: 6,
+            audioPromptAr: 'يُسْهِمُ تَزْيِينُ حَدِيقَةِ الْمَدْرَسَةِ بِالأَشْجَارِ الْمُثْمِرَةِ فِي تَلْطِيفِ الْجَوِّ. مَا فَائِدَةُ الأَشْجَارِ فِي حَدِيقَةِ الْمَدْرَسَةِ؟',
+            options: [
+              { id: 'a', textAr: 'تَلْطِيفُ الْجَوِّ' },
+              { id: 'b', textAr: 'إِغْلَاقُ الْمَمَرَّاتِ' },
+              { id: 'c', textAr: 'زِيَادَةُ الْحَرَارَةِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Menanam pohon di taman membantu menyejukkan suasana sekolah.',
+          },
+          {
+            id: 'd2_h_ev_i7',
+            number: 7,
+            audioPromptAr: 'يَجِبُ عَلَى كُلِّ مُسْتَخْدِمٍ لِمَعْمَلِ الْحَاسُوبِ إِطْفَاءُ الْجِهَازِ وَفْقَ الإِرْشَادَاتِ. مَا الْوَاجِبُ بَعْدَ اسْتِخْدَامِ مَعْمَلِ الْحَاسُوبِ؟',
+            options: [
+              { id: 'a', textAr: 'تَرْكُ الْحَاسُوبِ يَعْمَلُ لَيْلًا' },
+              { id: 'b', textAr: 'إِطْفَاءُ الْجِهَازِ وَفْقَ الإِرْشَادَاتِ' },
+              { id: 'c', textAr: 'فَتْحُ الشَّاشَاتِ دُونَ إِذْنٍ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Pengguna wajib mematikan komputer sesuai petunjuk.',
+          },
+          {
+            id: 'd2_h_ev_i8',
+            number: 8,
+            audioPromptAr: 'تُعْقَدُ مُسَابَقَةُ الْخَطَابَةِ الْعَرَبِيَّةِ فِي الْمَسْرَحِ الْمَدْرَسِيِّ نِهَايَةَ الْفَصْلِ الدِّرَاسِيِّ. أَيْنَ تُعْقَدُ مُسَابَقَةُ الْخَطَابَةِ الْعَرَبِيَّةِ؟',
+            options: [
+              { id: 'a', textAr: 'فِي مَوْقِفِ السَّيَّارَاتِ' },
+              { id: 'b', textAr: 'فِي مَعْمَلِ الْعُلُومِ' },
+              { id: 'c', textAr: 'فِي الْمَسْرَحِ الْمَدْرَسِيِّ' },
+            ],
+            correctAnswer: 'c',
+            explanation: 'Lomba pidato Bahasa Arab digelar di panggung/teater sekolah.',
+          },
+          {
+            id: 'd2_h_ev_i9',
+            number: 9,
+            audioPromptAr: 'بَنَتِ الْمَدْرَسَةُ مَمَرًّا خَاصًّا مُغَطًّى بَيْنَ الْمَسْجِدِ وَالْفُصُولِ لِحِمَايَةِ الطُّلَّابِ مِنَ الْمَطَرِ. لِمَاذَا بَنَتِ الْمَدْرَسَةُ الْمَمَرَّ الْمُغَطَّى؟',
+            options: [
+              { id: 'a', textAr: 'لِحِمَايَةِ الطُّلَّابِ مِنَ الْمَطَرِ' },
+              { id: 'b', textAr: 'لِعَقْدِ الِامْتِحَانَاتِ فِيهِ' },
+              { id: 'c', textAr: 'لِبَيْعِ الْمَأْكُولَاتِ' },
+            ],
+            correctAnswer: 'a',
+            explanation: 'Koridor beratap dibangun untuk melindungi siswa dari hujan.',
+          },
+          {
+            id: 'd2_h_ev_i10',
+            number: 10,
+            audioPromptAr: 'نَظَافَةُ الْبِيئَةِ الْمَدْرَسِيَّةِ لَا تَتَحَقَّقُ إِلَّا بِتَعَاوُنِ الطُّلَّابِ وَالْمُعَلِّمِينَ وَالْعُمَّالِ. كَيْفَ تَتَحَقَّقُ نَظَافَةُ الْبِيئَةِ الْمَدْرَسِيَّةِ؟',
+            options: [
+              { id: 'a', textAr: 'بِجُهْدِ الطُّلَّابِ وَحْدَهُمْ دُونَ غَيْرِهِمْ' },
+              { id: 'b', textAr: 'بِتَعَاوُنِ الطُّلَّابِ وَالْمُعَلِّمِينَ وَالْعُمَّالِ' },
+              { id: 'c', textAr: 'بِإِغْلَاقِ جَمِيعِ الْفُصُولِ' },
+            ],
+            correctAnswer: 'b',
+            explanation: 'Kebersihan sekolah terwujud lewat kerja sama semua warga madrasah.',
+          },
+        ],
+        qiraah: {
+          objectiveAr: 'أَنْ يَقْرَأَ الطَّالِبُ فِقْرَةً مُتَقَدِّمَةً عَنِ الْمَرَافِقِ وَيُجِيبَ عَنْ خَمْسَةِ أَسْئِلَةٍ وَيُطَابِقَ ثَلَاثَ صُوَرٍ.',
+          objectiveId: 'Bacalah 1 paragraf evaluasi tingkat lanjut berikut tanpa audio, lalu jawab 5 soal analisis pilihan ganda dan 3 soal gambar.',
+          instruction: 'Baca teks satu paragraf secara menyeluruh, lalu kerjakan 5 soal pilihan ganda dan 3 soal mencocokkan gambar.',
+          passage: {
+            id: 'd2_h_ev_p1',
+            titleAr: 'مَدْرَسَتُنَا بِيئَةٌ صِحِّيَّةٌ وَذَكِيَّةٌ',
+            titleId: 'Sekolah Kami Lingkungan Sehat dan Cerdas',
+            paragraphAr:
+              'تَتَمَيَّزُ مَدْرَسَتُنَا بِحَدِيقَةٍ خَضْرَاءَ تَمْتَدُّ أَمَامَ الْفُصُولِ الدِّرَاسِيَّةِ، وَتُحِيطُ بِهَا أَشْجَارٌ ظَلِيلَةٌ تُلَطِّفُ الْهَوَاءَ. كَمَا يُوجَدُ بِهَا مَمَرٌّ مُغَطًّى يَصِلُ بَيْنَ الْفُصُولِ وَالْمَسْجِدِ لِحِمَايَةِ الطُّلَّابِ مِنَ الْمَطَرِ، وَمَعْمَلُ حَاسُوبٍ حَدِيثٌ لِلْبَحْثِ الْعِلْمِيِّ. وَفِي الْمَقْصَفِ الصِّحِّيِّ يَتَعَوَّدُ الطُّلَّابُ اخْتِيَارَ الأَطْعِمَةِ الْمُفِيدَةِ وَوَضْعَ النُّفَايَاتِ فِي السَّلَّاتِ الْمُخَصَّصَةِ، لِأَنَّ الْحِفَاظَ عَلَى الْمَرَافِقِ عُنْوَانُ رُقِيِّ الطَّالِبِ.',
+          },
+          mcqQuestions: [
+            {
+              id: 'd2_h_ev_q1',
+              number: 1,
+              questionAr: 'مَا فَائِدَةُ الْأَشْجَارِ الظَّلِيلَةِ فِي الْحَدِيقَةِ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'تَمْنَعُ الطُّلَّابَ مِنَ الْمَشْيِ' },
+                { id: 'b', textAr: 'تُغْلِقُ الْمَمَرَّ الْمُغَطَّى' },
+                { id: 'c', textAr: 'تُلَطِّفُ الْهَوَاءَ أَمَامَ الْفُصُولِ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Pepohonan rindang menyejukkan udara di depan ruang kelas.',
+            },
+            {
+              id: 'd2_h_ev_q2',
+              number: 2,
+              questionAr: 'لِمَاذَا بَنَتِ الْمَدْرَسَةُ الْمَمَرَّ الْمُغَطَّى بَيْنَ الْفُصُولِ وَالْمَسْجِدِ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'لِحِمَايَةِ الطُّلَّابِ مِنَ الْمَطَرِ' },
+                { id: 'b', textAr: 'لِتَنَاوُلِ الأَطْعِمَةِ فِيهِ' },
+                { id: 'c', textAr: 'لِوُقُوفِ الدَّرَّاجَاتِ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Koridor beratap dibangun untuk melindungi siswa dari hujan.',
+            },
+            {
+              id: 'd2_h_ev_q3',
+              number: 3,
+              questionAr: 'مَا الْعَادَةُ الصِّحِّيَّةُ الَّتِي يَلْتَزِمُ بِهَا الطُّلَّابُ فِي الْمَقْصَفِ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'تَرْكُ النُّفَايَاتِ عَلَى الطَّاوِلَاتِ' },
+                { id: 'b', textAr: 'اخْتِيَارُ الأَطْعِمَةِ الْمُفِيدَةِ وَوَضْعُ النُّفَايَاتِ فِي السَّلَّاتِ' },
+                { id: 'c', textAr: 'الْجَرْيُ أَثْنَاءَ الِاسْتِرَاحَةِ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Siswa memilih makanan bergizi dan membuang sampah di tempat sampah khusus.',
+            },
+            {
+              id: 'd2_h_ev_q4',
+              number: 4,
+              questionAr: 'مَا مَعْنَى عِبَارَةِ «عُنْوَانُ رُقِيِّ الطَّالِبِ»؟',
+              optionsAr: [
+                { id: 'a', textAr: 'اسْمُ مَدِينَتِهِ وَبَيْتِهِ' },
+                { id: 'b', textAr: 'رَقْمُ فَصْلِهِ الدِّرَاسِيِّ' },
+                { id: 'c', textAr: 'عَلَامَةُ تَقَدُّمِ أَخْلَاقِهِ وَوَعْيِهِ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'عُنْوَانُ رُقِيِّ الطَّالِبِ berarti cermin kemajuan akhlak dan kesadaran siswa.',
+            },
+            {
+              id: 'd2_h_ev_q5',
+              number: 5,
+              questionAr: 'مَا الِاسْتِنْتَاجُ الصَّحِيحُ مِنَ النَّصِّ؟',
+              optionsAr: [
+                { id: 'a', textAr: 'الْبِيئَةُ الصِّحِّيَّةُ تَجْمَعُ بَيْنَ جَمَالِ الْمَرَافِقِ وَسُلُوكِ الطُّلَّابِ' },
+                { id: 'b', textAr: 'الْمَمَرُّ الْمُغَطَّى يَصِلُ بَيْنَ الْبَيْتِ وَالسُّوقِ' },
+                { id: 'c', textAr: 'الطُّلَّابُ لَا يَهْتَمُّونَ بِالسَّلَّاتِ الْمُخَصَّصَةِ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Lingkungan sehat merupakan perpaduan fasilitas tertata dan perilaku baik siswa.',
+            },
+          ],
+          imageMatchQuestions: [
+            {
+              id: 'd2_h_ev_img1',
+              number: 1,
+              imageKey: 'garden',
+              optionsAr: [
+                { id: 'a', textAr: 'الْمَسْجِدُ' },
+                { id: 'b', textAr: 'الْحَدِيقَةُ الْخَضْرَاءُ' },
+                { id: 'c', textAr: 'قَاعَةُ الْمُؤْتَمَرَاتِ' },
+              ],
+              correctOptionId: 'b',
+              explanationId: 'Gambar menunjukkan taman hijau dengan pepohonan dan bunga (الْحَدِيقَةُ الْخَضْرَاءُ).',
+            },
+            {
+              id: 'd2_h_ev_img2',
+              number: 2,
+              imageKey: 'computer_lab',
+              optionsAr: [
+                { id: 'a', textAr: 'مَعْمَلُ الْحَاسُوبِ' },
+                { id: 'b', textAr: 'الْوَحْدَةُ الصِّحِّيَّةُ' },
+                { id: 'c', textAr: 'الْمَلْعَبُ' },
+              ],
+              correctOptionId: 'a',
+              explanationId: 'Gambar menunjukkan laboratorium komputer modern (مَعْمَلُ الْحَاسُوبِ).',
+            },
+            {
+              id: 'd2_h_ev_img3',
+              number: 3,
+              imageKey: 'mosque',
+              optionsAr: [
+                { id: 'a', textAr: 'الْمَقْصَفُ' },
+                { id: 'b', textAr: 'الْفَصْلُ' },
+                { id: 'c', textAr: 'الْمَسْجِدُ' },
+              ],
+              correctOptionId: 'c',
+              explanationId: 'Gambar menunjukkan masjid madrasah (الْمَسْجِدُ).',
+            },
+          ],
+        },
+        kalam: {
+          titleAr: 'الْمُحَادَثَةُ التَّفَاعُلِيَّةُ (التَّقْيِيمُ)',
+          titleId: 'Evaluasi Percakapan Interaktif AI (4 Putaran)',
+          themeAr: 'الْمَرَافِقُ وَالْبِيئَةُ الْمَدْرَسِيَّةُ',
+          themeId: 'Evaluasi Fasilitas & Lingkungan Madrasah',
+          instruction: 'Jawab 4 pertanyaan AI secara lisan dan runtut dalam bahasa Arab Fusha.',
+          openingAiPromptAr: 'أَهْلًا! كَيْفَ نُحَافِظُ عَلَى نَظَافَةِ الْمَرَافِقِ الْمَدْرَسِيَّةِ وَجَمَالِهَا؟',
+          openingAiPromptId: 'Halo! Bagaimana cara kita menjaga kebersihan dan keindahan fasilitas sekolah?',
+          topicContextForAi: 'Evaluasi Dars 2 Fasilitas Modern & Adab Lingkungan (HIGH).',
+          helperVocabAr: [],
+          samplePhrasesAr: [],
+          maxTurns: 4,
+        },
+        kitabahTasks: [
+          {
+            id: 'd2_h_ev_kit1',
+            mode: 'picture-productive',
+            instruction:
+              'Tuliskan 3–4 kalimat sederhana berbahasa Arab secara mandiri tentang fasilitas yang paling bermanfaat di sekolahmu dan cara menjaganya.',
+            minSentencesHint: 'Tulis 3–4 kalimat sederhana yang padu.',
+            rubricTopic: 'Menulis 3–4 kalimat mandiri tentang fasilitas madrasah',
+          },
+        ],
+      },
+    },
+  },
+};
